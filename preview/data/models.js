@@ -135,7 +135,7 @@ const MODELS = [
   {
     id:'odyssey', brand:'ZiiGaat', name:'Odyssey', rank:'B', axis:['atmosphere','edge'], ev:'listened', photoPos:'42% 12%', photoZoom:1.25,
     drivers:'1DD+3BA', spec:'1DD+3BA / 18Ω / 104dB',
-    catch:'果てなき音場を旅する航海者', // 仮
+    catch:'果てなき音場を旅する航海者',
     lead:'Arcadiaの姉妹機。ローで押すArcadiaに対して、こちらは分離と音場で聴かせる万能型。',
     genre:'メロデス・ブラック・ポストブラック',
     good:['疾走するAngel of Deathでも、ギターのエッジが立って抜けが良く、締まって走る',
