@@ -32,7 +32,6 @@ const MODELS = [
     related:[
       ['martilo','厚く包み込むDoscinco、重さと汎用のMartilo'],
       ['cano-cristales','厚く包み込むDoscinco、暴力的なアタックのCano'],
-      ['arcadia','狭く重苦しいArcadia、厚く包み込むDoscinco'],
       ['cincotres','包み込む力のDoscinco、切り分ける技のCincotres'],
     ],
     log:[],
@@ -155,7 +154,6 @@ const MODELS = [
     songs:[],
     setup:'Yongse Sakurple / Velvet Wide Bore / M5 Ultra',
     related:[
-      ['arcadia','分離と音場のOdyssey、狭く重苦しいArcadia'],
     ],
     log:[],
   },
@@ -423,8 +421,6 @@ const MODELS = [
     setup:'SoundsGood Samael / Velvet Wide Bore',
     related:[
       ['martilo','狭く重苦しいArcadia、重さと汎用のMartilo'],
-      ['doscinco','狭く重苦しいArcadia、厚く包み込むDoscinco'],
-      ['odyssey','分離と音場のOdyssey、狭く重苦しいArcadia'],
     ],
     log:[],
   },
