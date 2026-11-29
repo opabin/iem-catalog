@@ -161,11 +161,13 @@ songs: [
 | Odyssey | 分離と音場の | 分離と音場のOdyssey |
 | Himalaya | 広さと力強さの | 広さと力強さのHimalaya |
 | Canon | 勢いと荒削りの | 勢いと荒削りのCanon |
+| Hydro | 近さと厚みの | 近さと厚みのHydro |
 
 ペア専用の言い方：
 - Doscinco ⇔ Cincotres（兄弟機）：`包み込む力のDoscinco、切り分ける技のCincotres`
 - Cano ⇔ Martilo：`アタックのCano` と `重さのMartilo` の対比
 - Lucifer ⇔ Himalaya（どちらもギターが厚いので「厚さ」では差が出ない）：`熱さと刺激のLucifer、広さと力強さのHimalaya`
+- Estrella ⇔ Hydro（音の傾向が近く、違いは音場とヴォーカルの距離）：`広さと歌のEstrella、近さと厚みのHydro`
 
 ### 同じジャンルを複数の機種に書くとき（`genre`）
 好きな音を集めているので、ジャンルが重なるのは自然なこと。ジャンル欄は「その機種で特に気持ちよく聴けるもの」を書く。聴かせ方の違いを言葉にできたものだけ、参考として下の表に残す。
