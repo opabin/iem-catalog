@@ -163,7 +163,7 @@ const MODELS = [
     catch:'鋭い金物を装備した突撃兵',
     lead:'KZ・CCA到達点の一つ。8mmと7mmの異形2DDに8BAを載せたマシマシ10ドライバー機。',
     genre:'ファストブラック・オールドスクールデス・スラッシュ',
-    good:['量感がありつつも、スピード感のあるキックとベースライン',
+    good:['ややウォームながらスピード感のあるキックとベースライン',
           'エッジーなギター',
           'はっきりくっきりの金物'],
     bad:['スイッチ全開（1111）だとミッドベースがボワつく',
@@ -384,7 +384,7 @@ const MODELS = [
     ],
     setup:'SoundsGood Tyrfing / M5 Ultra（vol80〜85）',
     related:[
-      ['cano-cristales','重さのMartilo、アタックのCano'],
+      ['cano-cristales','アタックで殴るCano、重さで沈めるMartilo'],
       ['doscinco','厚く包み込むDoscinco、重さと汎用のMartilo'],
       ['arcadia','狭く重苦しいArcadia、重さと汎用のMartilo'],
     ],

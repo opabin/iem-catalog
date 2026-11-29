@@ -176,7 +176,7 @@ songs: [
 
 ペア専用の言い方：
 - Doscinco ⇔ Cincotres（兄弟機）：`包み込む力のDoscinco、切り分ける技のCincotres`
-- Cano ⇔ Martilo：`アタックのCano` と `重さのMartilo` の対比
+- Cano ⇔ Martilo：`アタックで殴るCano、重さで沈めるMartilo`
 - Lucifer ⇔ Himalaya（どちらもギターが厚いので「厚さ」では差が出ない）：`熱さと刺激のLucifer、広さと力強さのHimalaya`
 - Estrella ⇔ Hydro（音の傾向が近く、違いは音場とヴォーカルの距離）：`広さと歌のEstrella、近さと厚みのHydro`
 
