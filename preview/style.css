@@ -137,7 +137,7 @@ h3.label{margin-bottom:14px}
 .tier{scroll-margin-top:calc(var(--tabs-h) + 4px)}
 .tier > .wrap{padding-top:52px;padding-bottom:52px}
 .tier + .tier > .wrap{border-top:var(--line)}
-.tier__head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-bottom:36px}
+.tier__head{display:flex;align-items:baseline;flex-wrap:wrap;gap:18px 24px;margin-bottom:36px}
 .tier__rank{font-family:var(--f-disp);font-weight:400;font-size:120px;line-height:.8;text-shadow:5px 5px 0 var(--rk,var(--power))}
 .tier--S .tier__rank{text-shadow:3px 3px 0 var(--power),6px 6px 0 var(--edge),9px 9px 0 var(--atmosphere),12px 12px 0 var(--none)}
 .tier--BP .tier__rank,.tier--B .tier__rank{font-size:88px}
@@ -198,7 +198,7 @@ h3.label{margin-bottom:14px}
 .card .name{font-size:26px}
 .card .catch{margin-top:10px;font-size:19px}
 .card .genre{margin-top:10px}
-.tier--BP .card .name{font-size:18px}
+.tier--BP .card .name{font-size:20px}
 .tier--BP .card .catch{font-size:16px;font-weight:700}
 .tier--BP .card .meta{font-size:13px}
 .tier--BP .namerow .chips{font-size:13px}
@@ -215,7 +215,7 @@ a.card__link:hover .name,a.srow__link:hover .name,a.lrow__link:hover .lrow__name
 a.lrow__link{position:relative}
 a.lrow__link::after{content:'→';position:absolute;right:8px;top:50%;transform:translateY(-50%);font-weight:700;color:var(--ink)}
 .lrow__no,.lrow__drv{font-family:var(--f-mono);font-size:14px;color:var(--sub);font-weight:500}
-.lrow__name{font-family:var(--f-en);font-weight:600;font-size:16px;letter-spacing:.01em}
+.lrow__name{font-family:var(--f-en);font-weight:600;font-size:18px;letter-spacing:.01em}
 .lrow__brand{color:var(--sub);font-weight:500;font-size:16px}
 .lrow__catch{font-weight:700;font-size:16px}
 .lrow__catch.is-empty{color:var(--sub);font-weight:400}
@@ -443,7 +443,7 @@ button.vs__item{cursor:pointer}
   .ranktab .n{display:none}
 
   .tier > .wrap{padding-top:28px;padding-bottom:28px}
-  .tier__head{gap:6px 14px;margin-bottom:26px}
+  .tier__head{gap:16px 14px;margin-bottom:26px}
   .tier__rank{font-size:72px;text-shadow:4px 4px 0 var(--rk,var(--power))}
   .tier--S .tier__rank{text-shadow:2px 2px 0 var(--power),4px 4px 0 var(--edge),6px 6px 0 var(--atmosphere),8px 8px 0 var(--none)}
   .tier--BP .tier__rank,.tier--B .tier__rank{font-size:56px;text-shadow:3px 3px 0 var(--rk)}
@@ -457,7 +457,7 @@ button.vs__item{cursor:pointer}
   .srow .ph{--ar:1}
   .srow .meta{font-size:13px}
   .srow .meta span + span{display:none}
-  .srow .name{margin-top:0;font-size:19px}
+  .srow .name{margin-top:0;font-size:21px}
   .srow .catch{margin-top:4px;font-size:16px}
   .srow__lead{margin-top:4px;font-size:14px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .srow .genre{display:none}
@@ -474,7 +474,7 @@ button.vs__item{cursor:pointer}
   .tier--A .mat::after{background-image:none}
   .tier--A .card .meta{margin-top:0;font-size:13px}
   .tier--A .card .meta span + span{display:none}
-  .tier--A .card .name{font-size:19px}
+  .tier--A .card .name{font-size:21px}
   .tier--A .card .catch{margin-top:4px;font-size:16px}
   .tier--A .card .genre{display:none}
 
@@ -488,7 +488,7 @@ button.vs__item{cursor:pointer}
   .tier--BP .badge{--bp:3px;font-size:13px;padding:0 4px}
   .tier--BP .card .meta{margin-top:0}
   .tier--BP .card .meta span + span{display:none}
-  .tier--BP .card .name{font-size:16px}
+  .tier--BP .card .name{font-size:18px}
   .tier--BP .card .catch{margin-top:2px;font-size:15px}
   .tier--BP .card .genre{display:none}
 
@@ -497,7 +497,7 @@ button.vs__item{cursor:pointer}
   .lrow__link{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name drv" "catch catch";gap:0 8px;padding:10px 32px 10px 0}
   .lrow{border-top:1px solid var(--rule)}
   .lrow__no,.lrow__brand{display:none}
-  .lrow__name{grid-area:name;font-size:16px}
+  .lrow__name{grid-area:name;font-size:18px}
   .lrow__drv{grid-area:drv;font-size:13px}
   .lrow__catch{grid-area:catch;font-size:15px}
 
