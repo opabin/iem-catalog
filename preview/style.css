@@ -221,6 +221,7 @@ a.lrow__link::after{content:'→';position:absolute;right:8px;top:50%;transform:
 .mini li{break-inside:avoid;margin-bottom:6px}
 .mini b{font-family:var(--f-en);font-weight:600;font-size:15px;letter-spacing:.03em}
 .mini span{color:var(--sub)}
+.mini .mini__meta{margin-left:6px;font-size:12px}
 
 /* ---------- wishlist ---------- */
 .wish-intro{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding-top:24px;padding-bottom:24px;border-top:var(--line)}
