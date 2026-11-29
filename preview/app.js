@@ -37,6 +37,7 @@
   const roleOf = m => (m.axis || []).slice(0, 2); // 役割は最大2つ（主→副）
   // C・D・評価外は詳細を作らない（一覧の一言で完結）。B は簡易版の詳細、B+ 以上はフルの詳細
   const NO_DETAIL = ['C', 'D', 'X'];
+  const LIGHT_DETAIL = ['B'];
   // プレビュー（アーティファクト）でだけ、B+ 以上の下書き（pending）も詳細を開ける。公開用の index.html では開かない
   const SHOW_DRAFTS = !!window.SHOW_DRAFTS;
   const isDraftOpen = m => SHOW_DRAFTS && m.pending && ['S', 'A', 'BP'].includes(m.rank);
@@ -423,6 +424,8 @@
     return `<a href="#${t.id}" data-goto="${t.id}" class="${dir}" style="--rc:var(--${main || 'ink'})"><span class="p-label">${label}${chips}</span><b>${nameHtml(t)}</b></a>`;
   }
   function detailHtml(m) {
+    // B は簡易版：キャッチ・リード・役割・ジャンル・総評だけ。それ以外の項目はデータにあっても出さない
+    if (LIGHT_DETAIL.includes(m.rank)) m = { ...m, tone: null, tempo: null, good: [], bad: [], fit: null, songs: [], related: [], setup: null, log: [] };
     const r = rankOf(m.rank), n = numbering[m.id];
     const [main] = roleOf(m);
     const prev = stepModel(m, -1), next = stepModel(m, 1);
