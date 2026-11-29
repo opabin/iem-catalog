@@ -161,7 +161,7 @@ const MODELS = [
   {
     id:'hydro', pending:true, tempo:{ range:[3,5], best:4 }, brand:'CCA', name:'Hydro', rank:'BP', axis:['power','edge'], ev:'listened', photoPos:'50% 12%', photoZoom:1.25,
     drivers:'2DD+8BA', spec:'2DD+8BA',
-    catch:'ウェットなローと攻撃的なハイ',
+    catch:'鋭い金物を装備した突撃兵',
     lead:'CCAの最高峰。2DD+8BAの10ドライバー機。',
     genre:'ファストブラック・オールドスクールデス・スラッシュ',
     good:['量感がありつつも、スピード感のあるキックとベースライン',
