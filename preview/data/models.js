@@ -129,6 +129,7 @@ const MODELS = [
     related:[
       ['cincotres','華やかさと見通しのEstrella、冷たく精密なCincotres'],
       ['lucifer','華やかさと見通しのEstrella、熱さと厚さのLucifer'],
+      ['hydro','広さと歌のEstrella、近さと厚みのHydro'],
     ],
     log:[],
   },
@@ -182,7 +183,9 @@ const MODELS = [
       ['Voivod - Killing Technology','https://youtu.be/bAQj4r0fKPM'],
     ],
     setup:'SoundsGood Doors / Velvet / M5 Ultra（スイッチ：1011）',
-    related:[],
+    related:[
+      ['estrella','広さと歌のEstrella、近さと厚みのHydro'],
+    ],
     log:[],
   },
   {
