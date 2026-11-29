@@ -215,7 +215,20 @@
     });
   }
   window.addEventListener('scroll', () => { if (!tabTicking) { tabTicking = true; requestAnimationFrame(updateActiveTab); } }, { passive: true });
+  // ランクタブが横にはみ出しているかを見て、右端の「›」を出し入れする
+  function updateTabMore() {
+    const l = $('#rankTabs');
+    $('#rankWrap').classList.toggle('has-more', l.scrollLeft + l.clientWidth < l.scrollWidth - 2);
+  }
   function bindTabs() {
+    $('#rankTabs').addEventListener('scroll', updateTabMore, { passive: true });
+    window.addEventListener('resize', updateTabMore);
+    $('#rankMore').addEventListener('click', () => {
+      const l = $('#rankTabs');
+      l.scrollBy({ left: Math.max(80, l.clientWidth * 0.6), behavior: 'smooth' });
+    });
+    updateTabMore();
+    if (document.fonts) document.fonts.ready.then(updateTabMore);
     $('#rankTabs').addEventListener('click', e => {
       const t = e.target.closest('.ranktab');
       if (!t || t.disabled) return;

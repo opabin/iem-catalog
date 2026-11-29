@@ -73,7 +73,10 @@
 <main id="viewOwned">
   <nav class="ranktabs" aria-label="ランク">
     <div class="ranktabs__inner wrap">
-      <div class="ranktabs__list" id="rankTabs"></div>
+      <div class="ranktabs__wrap" id="rankWrap">
+        <div class="ranktabs__list" id="rankTabs"></div>
+        <button type="button" class="ranktabs__more" id="rankMore" aria-label="ランクの続きを表示" tabindex="-1"><svg aria-hidden="true" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 2l6 6-6 6"/></svg></button>
+      </div>
       <button type="button" class="icon-btn search-btn" id="searchBtn" aria-label="機種を検索" aria-expanded="false" aria-controls="searchRow"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.5" cy="7.5" r="5.5"/><path d="M12 12l4.5 4.5"/></svg></button>
       <div class="searchrow" id="searchRow" role="search" hidden>
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.5" cy="7.5" r="5.5"/><path d="M12 12l4.5 4.5"/></svg>
