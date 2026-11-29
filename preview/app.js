@@ -130,13 +130,12 @@
     const inner = `<span class="lrow__no">${n.no}</span><span class="lrow__name">${esc(m.name)}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>`;
     return `<li class="lrow item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'lrow__link', inner)}</li>`;
   }
-  // C はひとことを置かず、メーカーとドライバ構成だけ。D・評価外はひとこと（理由）を出す
-  const MINI_META = ['C'];
+  // C・D はメーカーとドライバ構成を出す。C はひとことなし、D は合わない理由をひとこと添える。評価外はひとことだけ
+  const MINI_META = ['C', 'D'];
   function miniHtml(m) {
-    const tail = MINI_META.includes(m.rank)
-      ? ` <span class="mini__meta">${esc(m.brand)}・${esc(m.drivers)}</span>`
-      : (m.catch ? ` <span>— ${esc(m.catch)}</span>` : '');
-    return `<li class="item" ${dataAttrs(m)}><b>${esc(m.name)}</b>${tail}</li>`;
+    const meta = MINI_META.includes(m.rank) ? ` <span class="mini__meta">${esc(m.brand)}・${esc(m.drivers)}</span>` : '';
+    const reason = m.rank !== 'C' && m.catch ? ` <span>— ${esc(m.catch)}</span>` : '';
+    return `<li class="item" ${dataAttrs(m)}><b>${esc(m.name)}</b>${meta}${reason}</li>`;
   }
 
   function renderTiers() {
