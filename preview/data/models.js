@@ -318,7 +318,7 @@ const MODELS = [
     ],
     log:[
       ['Meshuggah「Bleed」（Doscinco比較）','アタック・エッジ・ハイの出方はCanoが上、胴鳴りの量感はDoscincoが上。同じ量感型でも、サブベース型とミッドベース型で中身がまるで違う。'],
-      ['Annihilation Order（Lucifer比較）','808ドロップは音域全体を飲み込むレベル。ハーモニクスは気持ち悪く映えて良い。ローがこれだけ強いのにガテラルははっきり聴こえる。スラムやデスコアは圧力が絶対正義。'],
+      ['Extermination Dismemberment「Annihilation Order」（Lucifer比較）','808ドロップは音域全体を飲み込むレベル。ハーモニクスは気持ち悪く映えて良い。ローがこれだけ強いのにガテラルははっきり聴こえる。スラムやデスコアは圧力が絶対正義。'],
     ],
   },
   {
@@ -352,7 +352,7 @@ const MODELS = [
       ['estrella','華やかさと見通しのEstrella、熱さと厚さのLucifer'],
     ],
     log:[
-      ['Annihilation Order（Cano Cristales比較）','ギター優位でエッジも立ち、ハーモニクスは肉厚。808ドロップの減衰が早い。キック・ベースの量感とガテラルの深さはCanoに譲る。'],
+      ['Extermination Dismemberment「Annihilation Order」（Cano Cristales比較）','ギター優位でエッジも立ち、ハーモニクスは肉厚。808ドロップの減衰が早い。キック・ベースの量感とガテラルの深さはCanoに譲る。'],
       ['Alcest「Komorebi」','序盤のスローパートは温かくムーディだけど、ドラムが走り出した瞬間にマッシブに転じる。静では雰囲気を作れるが、動で塗り替える。'],
     ],
   },
@@ -389,7 +389,7 @@ const MODELS = [
       ['arcadia','狭く重苦しいArcadia、重さと汎用のMartilo'],
     ],
     log:[
-      ['Annihilation Order','曲全体の重さ・圧は3機種中随一。808ドロップでは「キックが空間をこじ開けてくる」感覚。ただ、殴られてる感はCanoの方が強い。'],
+      ['Extermination Dismemberment「Annihilation Order」','曲全体の重さ・圧は3機種中随一。808ドロップでは「キックが空間をこじ開けてくる」感覚。ただ、殴られてる感はCanoの方が強い。'],
       ['Meshuggah「Bleed」','サブベースが強烈でも8弦リフが濁らない。キックは「アタックのCano／重さのMartilo」という棲み分け。'],
     ],
   },
