@@ -342,7 +342,7 @@ const MODELS = [
     songs:[
       ['Thousand Eyes - One Thousand Eyes','https://youtu.be/A7rWTwgdW2s',true,'フック満載の爆走デスラッシュから繋がる、感情むき出しのギターソロ。'],
       ['At The Gates - Blinded By Fear','https://youtu.be/nCtjAmtIGf0',false,'泣き叫ぶ咆哮と共に、爆走するリフとドラム。R.I.P. Tomas Lindberg.'],
-      ['Testament - Over The Wall','https://youtu.be/V8Hr6S_uzCw'],
+      ['Testament - Over The Wall','https://youtu.be/V8Hr6S_uzCw',false,'ベイエリアクランチきっての名リフが分厚い壁となり押し寄せる。'],
       ['As I Lay Dying - Parallels','https://youtu.be/nLd6h5td8G4',false,'メロディアスで熱いリフに呼応する、スクリームとクリーンの掛け合い。'],
     ],
     setup:'TRKAPLST Ink / M5 Ultra（vol70で十分）',
