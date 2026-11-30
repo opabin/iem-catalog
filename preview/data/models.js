@@ -379,7 +379,7 @@ const MODELS = [
     songs:[
       ['Spiritbox - Circle With Me','https://youtube.com/watch?v=I0WzT0OJ-E0',true,'潰れずに共存する、重く分厚い音の壁と気だるく神秘的な歌声。'],
       ['Bloodywood - Gaddaar','https://youtube.com/watch?v=7iKjSCTxke8',false,'ドールが刻むインドの熱気を、もたつかない重いグルーヴで押し出す。'],
-      ['Opeth - The Grand Conjuration','https://youtu.be/AY5LRReFYus',false,'重く踏み込むツーバスと沈むリフ、崩れないゴシカルで耽美な空気。'],
+      ['Opeth - The Grand Conjuration','https://youtu.be/AY5LRReFYus',false,'重く踏み込むツーバスと沈むリフ、崩れないゴシックで耽美な空気。'],
       ['Korn - Freak On A Leash','https://youtu.be/jRGrNDV2mKc',false,'7弦ダウンチューンのリフの底で、どこまでも沈み込む極太ベース。'],
     ],
     setup:'SoundsGood Tyrfing / M5 Ultra（vol80〜85）',
