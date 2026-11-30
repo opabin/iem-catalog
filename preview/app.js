@@ -570,6 +570,21 @@
       if (e.target.closest('[data-zoom]')) { const cur = byId[location.hash.slice(1)]; if (cur) openLightbox(cur); }
     });
     document.addEventListener('keydown', e => {
+      // Tab のフォーカスを、いちばん手前に開いているダイアログの中で循環させる（背面の一覧へ抜けないように）
+      if (e.key === 'Tab') {
+        const box = !$('#copyBox').hidden ? $('#copyBox') : !$('#lightbox').hidden ? $('#lightbox')
+          : !$('#sheet').hidden ? $('.sheet__panel') : !$('#modal').hidden ? $('#modalPanel') : null;
+        if (box) {
+          const items = [...box.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select, textarea, summary, [tabindex]:not([tabindex="-1"])')]
+            .filter(x => x.offsetParent !== null || x === document.activeElement);
+          if (!items.length) { e.preventDefault(); box.focus(); return; }
+          const first = items[0], last = items[items.length - 1];
+          if (!box.contains(document.activeElement)) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+          else if (e.shiftKey && (document.activeElement === first || document.activeElement === box)) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+          return;
+        }
+      }
       // ← / → で前後の機種へ（詳細だけが開いているとき）
       if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !$('#modal').hidden &&
           $('#lightbox').hidden && $('#sheet').hidden && $('#copyBox').hidden &&
