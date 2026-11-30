@@ -34,7 +34,7 @@ app = app.replace(' srcset="${srcset}"', '')
 app = re.sub(r'src="(img/[^"]*?\.webp)"', r'src="${IMG(`\1`)}"', app)
 
 html = html.replace('<link rel="stylesheet" href="style.css">', '<style>\n' + css + '\n</style>')
-for name in ['data/models.js', 'data/wishlist.js']:
+for name in ['data/models.js', 'data/wishlist.js', 'data/artists.js']:
     html = html.replace(f'<script src="{name}"></script>', '<script>\n' + read(name) + '\n</script>')
 html = html.replace('<script src="app.js"></script>', '<script>\n' + img_js + app + '\n</script>')
 

@@ -40,6 +40,8 @@
   const LIGHT_DETAIL = ['B'];
   // 音の印象（tone）は表示しない（好き・気になると内容が重なるため）。データは残しているので、true に戻せば再表示できる
   const SHOW_TONE = false;
+  // バンド紹介の辞書（data/artists.js）。読み込まれていなければ空として扱う
+  const ARTIST_NOTE = typeof ARTISTS === 'object' ? ARTISTS : {};
   // プレビュー（アーティファクト）でだけ、B+ 以上の下書き（pending）も詳細を開ける。公開用の index.html では開かない
   const SHOW_DRAFTS = !!window.SHOW_DRAFTS;
   const isDraftOpen = m => SHOW_DRAFTS && m.pending && ['S', 'A', 'BP'].includes(m.rank);
@@ -458,7 +460,7 @@
       const title = rest.length ? rest.join(' - ') : t;
       const by = rest.length ? artist : '';
       const ext = u ? '<span class="song__ext" aria-hidden="true">↗</span><span class="sr">（外部サイトで開く）</span>' : '';
-      const inner = `<div class="song__head"><b class="song__title">${esc(title)}</b>${ext}<span class="song__row"><span class="song__by">${esc(by)}</span>${pick ? '<span class="song__pick">イチオシ</span>' : ''}</span></div>${note ? `<p class="song__note">${esc(note)}</p>` : ''}`;
+      const inner = `<div class="song__head"><b class="song__title">${esc(title)}</b>${ext}<span class="song__row"><span class="song__by">${esc(by)}</span>${pick ? '<span class="song__pick">イチオシ</span>' : ''}</span>${by && ARTIST_NOTE[by] ? `<span class="song__about">${esc(ARTIST_NOTE[by])}</span>` : ''}</div>${note ? `<p class="song__note">${esc(note)}</p>` : ''}`;
       return `<li class="song" style="--c:var(--${SONG_COLORS[i % 4]})">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>` : `<div>${inner}</div>`}</li>`;
     }).join('');
     return `

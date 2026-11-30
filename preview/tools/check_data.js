@@ -14,7 +14,8 @@ vm.runInContext(
   ctx
 );
 vm.runInContext(fs.readFileSync(path.join(root, 'data/wishlist.js'), 'utf8') + ';this.WISHLIST=WISHLIST;', ctx);
-const { MODELS, PHOTOS, WISHLIST } = ctx;
+vm.runInContext(fs.readFileSync(path.join(root, 'data/artists.js'), 'utf8') + ';this.ARTISTS=ARTISTS;', ctx);
+const { MODELS, PHOTOS, WISHLIST, ARTISTS } = ctx;
 
 const errors = [];
 const warns = [];
@@ -131,6 +132,14 @@ for (const m of MODELS) {
   }
 }
 for (const id of Object.keys(PHOTOS)) if (!byId[id]) err({ id }, 'PHOTOS にあるが MODELS にない');
+
+// ---- バンド紹介 ----
+const usedArtists = new Set();
+MODELS.forEach(m => (m.songs || []).forEach(s => { const t = Array.isArray(s) ? s[0] : s; if (String(t).includes(' - ')) usedArtists.add(String(t).split(' - ')[0]); }));
+for (const [a, t] of Object.entries(ARTISTS)) {
+  if (!isStr(t)) err({ id: a }, 'バンド紹介：一言が空');
+  if (!usedArtists.has(a)) warn({ id: a }, 'バンド紹介：どの曲にも出てこないバンド（表記ゆれ？）');
+}
 
 // ---- 欲しいもの ----
 const seen = new Set();
