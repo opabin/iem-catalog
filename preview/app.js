@@ -38,6 +38,8 @@
   // C・D・評価外は詳細を作らない（一覧の一言で完結）。B は簡易版の詳細、B+ 以上はフルの詳細
   const NO_DETAIL = ['C', 'D', 'X'];
   const LIGHT_DETAIL = ['B'];
+  // 音の印象（tone）は表示しない（好き・気になると内容が重なるため）。データは残しているので、true に戻せば再表示できる
+  const SHOW_TONE = false;
   // プレビュー（アーティファクト）でだけ、B+ 以上の下書き（pending）も詳細を開ける。公開用の index.html では開かない
   const SHOW_DRAFTS = !!window.SHOW_DRAFTS;
   const isDraftOpen = m => SHOW_DRAFTS && m.pending && ['S', 'A', 'BP'].includes(m.rank);
@@ -482,7 +484,7 @@
         </div>
       </section>
 
-      ${m.tone ? `<section class="dsec"><h3 class="label">音の印象</h3><div class="tone">${TONE.map(([k, h, c, sub]) => `<div style="--c:var(--${c})"><h3><span class="tone__tag">${h}<span class="tone__sub">${sub}</span></span></h3>${toneBody(m.tone[k])}</div>`).join('')}</div></section>` : ''}
+      ${SHOW_TONE && m.tone ? `<section class="dsec"><h3 class="label">音の印象</h3><div class="tone">${TONE.map(([k, h, c, sub]) => `<div style="--c:var(--${c})"><h3><span class="tone__tag">${h}<span class="tone__sub">${sub}</span></span></h3>${toneBody(m.tone[k])}</div>`).join('')}</div></section>` : ''}
 
       ${tempoHtml(m)}
 
