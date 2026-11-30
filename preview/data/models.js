@@ -254,7 +254,7 @@ const MODELS = [
   },
   {"id": "canon-pro", "pending": true, "brand": "Yanyin", "name": "Canon Pro", "rank": "B", "axis": [], "drivers": "1DD+6BA", "catch": "やんちゃを卒業した優等生", "genre": ""},
   {"id": "shell", "pending": true, "brand": "TRN", "name": "Shell", "rank": "B", "axis": [], "drivers": "3DD+1Pla", "catch": "物理的に重い強ドンシャリ", "genre": ""},
-  {"id": "castor-bass", "pending": true, "brand": "KZ", "name": "Castor Bass", "rank": "B", "axis": [], "drivers": "2DD", "catch": "双子座の低音番長", "genre": ""},
+  {"id": "castor-bass", "pending": true, "brand": "KZ", "name": "Castor Bass", "rank": "B", "axis": [], "drivers": "2DD", "catch": "自分を沼に沈めた張本人", "genre": ""},
   {"id": "vibe-x", "pending": true, "brand": "KZ", "name": "Vibe X", "rank": "B", "axis": [], "drivers": "1DD+1Vib", "catch": "鼓膜より先に頭蓋が揺れる", "genre": ""},
   {"id": "wan-er-s-g-2-red-lion", "pending": true, "brand": "Tangzu", "name": "Wan'er S.G 2 Red Lion", "rank": "B", "axis": [], "drivers": "1DD", "catch": "婉児の低音マシマシ版", "genre": ""},
   {"id": "arete", "pending": true, "brand": "ZiiGaat", "name": "Arete", "rank": "B", "axis": [], "drivers": "1DD+4BA", "catch": "バランスは良いが、熱量は控えめ", "genre": ""},
