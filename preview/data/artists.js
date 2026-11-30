@@ -5,5 +5,5 @@ const ARTISTS = {
   'Anaal Nathrakh': 'イギリスが生んだハイパーブラスト発狂ブラック',
   'Crown Magnetar': 'コロラド発、ブルータルな速さで畳みかけるテクニカル・デスコア',
   'Alex Terrible': 'Slaughter to Prevail の野獣系フロントマン。ロシアのムツゴロウさん',
-  'Sanguisugabogg': 'まとわりつく重圧のオハイオのB級ホラースラミングデス',
+  'Sanguisugabogg': 'まとわりつく重圧のオハイオ産B級ホラースラミングデス',
 };
