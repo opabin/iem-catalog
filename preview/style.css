@@ -78,7 +78,7 @@ h3.label{margin-bottom:14px}
 
 .panel{margin:0}
 .panel__type{position:relative;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;background-color:var(--c);background-image:radial-gradient(rgba(20,20,20,.16) 1.2px,transparent 1.6px);background-size:7px 7px}
-.panel__glyph{font-family:var(--f-disp);font-size:clamp(44px,9vw,128px);line-height:1;color:#141414;text-shadow:5px 5px 0 rgba(251,250,247,.55)}
+.panel__glyph{font-family:var(--f-disp);font-size:clamp(44px,9vw,128px);line-height:1;color:#141414;text-shadow:5px 5px 0 rgba(251,250,247,.55);transform:translate(-2px,calc(-.06em - 2px))} /* 字面がやや下に出るフォントなので上へ、影の分だけ左上へ寄せて見た目の中心を合わせる */
 .panel figcaption{margin-top:6px;font-size:14px;line-height:1.4;text-align:center}
 
 .about{border:var(--line)}
