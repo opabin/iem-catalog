@@ -305,7 +305,7 @@ const MODELS = [
       stage:['空間表現はやや荒め', '分離は特化機に一歩譲る'],
     },
     songs:[
-      ['Anaal Nathrakh - In the Constellation of the Black Widow','https://youtu.be/eqx_IPPM_YE',true],
+      ['Anaal Nathrakh - In the Constellation of the Black Widow','https://youtu.be/eqx_IPPM_YE',true,'打ち込みによる暴力的なブラストの洪水と非人間的な叫び、それに相反する荘厳なコーラス。'],
       ['Crown Magnetar - The Level Beneath','https://youtu.be/dPg5MvQcXbA'],
       ['Brand of Sacrifice - Dynasty','https://youtu.be/YeAJQtmrJ-s'],
       ['Sanguisugabogg - Abhorrent Contraception','https://youtu.be/moaTy4vQ2BY'],
