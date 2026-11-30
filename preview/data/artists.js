@@ -6,4 +6,5 @@ const ARTISTS = {
   'Crown Magnetar': 'ブルータルで正確無比なコロラドの重戦車',
   'Alex Terrible': 'Slaughter to Prevail の野獣系フロントマン。ロシアのムツゴロウさん',
   'Sanguisugabogg': 'まとわりつく重圧のオハイオ産B級ホラースラミングデス',
+  'Thousand Eyes': '国内屈指の実力派メロデス/デスラッシュバンド',
 };
