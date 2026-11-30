@@ -404,6 +404,8 @@
     ? `<ul class="tone__kw">${v.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`
     : `<p>${esc(v || '')}</p>`;
   // 合う曲の速さ（1=遅い〜5=速い）。range=[合う範囲の端, 端]、best=いちばん合う段階（2つの山があるときは [2,4] のように配列）
+  // テンポ5段階の BPM の目安（README と同じ）
+  const TEMPO_BPM = ['–90', '90–130', '130–180', '180–230', '230–'];
   function tempoHtml(m) {
     const t = m.tempo;
     if (!t || !Array.isArray(t.range)) return '';
@@ -419,7 +421,8 @@
     return `<section class="dsec"><h3 class="label">合う曲の速さ</h3>
       <div class="tempo" role="img" aria-label="${desc}">
         <div class="tempo__bar">${cells}</div>
-        <div class="tempo__ends" aria-hidden="true"><span>遅い</span><span>速い</span></div>
+        <div class="tempo__bpm" aria-hidden="true">${TEMPO_BPM.map(x => `<span>${x}</span>`).join('')}</div>
+        <div class="tempo__ends" aria-hidden="true"><span>遅い</span><span class="tempo__unit">BPMの目安</span><span>速い</span></div>
         <div class="tempo__legend" aria-hidden="true">${bests.length ? `<span><i class="lg-best"></i>${bestWord}</span>` : ''}<span><i class="lg-on"></i>合う</span></div>
       </div>${t.note ? `<p class="tempo__note">${esc(t.note)}</p>` : ''}</section>`;
   }
