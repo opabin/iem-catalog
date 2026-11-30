@@ -340,7 +340,7 @@ const MODELS = [
       stage:['定位は正確', '横に広い', '高さは普通'],
     },
     songs:[
-      ['Thousand Eyes - One Thousand Eyes','https://youtu.be/A7rWTwgdW2s',true,'フック満載の爆走デスラッシュから繋がる魂揺さぶる慟哭のギターソロ。'],
+      ['Thousand Eyes - One Thousand Eyes','https://youtu.be/A7rWTwgdW2s',true,'フック満載の爆走デスラッシュから繋がる、感情むき出しのギターソロ。'],
       ['At The Gates - Blinded By Fear','https://youtu.be/nCtjAmtIGf0'],
       ['Arch Enemy - Silverwing','https://youtu.be/rxrQbC9C6ls'],
       ['As I Lay Dying - Parallels','https://youtu.be/nLd6h5td8G4'],
