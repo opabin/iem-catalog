@@ -460,7 +460,7 @@
       const title = rest.length ? rest.join(' - ') : t;
       const by = rest.length ? artist : '';
       const ext = u ? '<span class="song__ext" aria-hidden="true">↗</span><span class="sr">（外部サイトで開く）</span>' : '';
-      const inner = `<div class="song__head"><b class="song__title">${esc(title)}</b>${ext}<span class="song__row"><span class="song__by">${esc(by)}</span>${pick ? '<span class="song__pick">イチオシ</span>' : ''}</span>${by && ARTIST_NOTE[by] ? `<span class="song__about">${esc(ARTIST_NOTE[by])}</span>` : ''}</div>${note ? `<p class="song__note">${esc(note)}</p>` : ''}`;
+      const inner = `<div class="song__head"><b class="song__title">${esc(title)}</b>${ext}<span class="song__row"><span class="song__by">${esc(by)}</span>${pick ? '<span class="song__pick">イチオシ</span>' : ''}</span>${by && ARTIST_NOTE[by] ? `<span class="song__about">${esc(ARTIST_NOTE[by])}</span>` : ''}</div>${note ? `<p class="song__note"><span class="song__label">聴きどころ</span>${esc(note)}</p>` : ''}`;
       return `<li class="song" style="--c:var(--${SONG_COLORS[i % 4]})">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>` : `<div>${inner}</div>`}</li>`;
     }).join('');
     return `
