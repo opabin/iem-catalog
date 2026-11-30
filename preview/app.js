@@ -22,7 +22,7 @@
   };
   const ROLE_ORDER = ['power', 'edge', 'atmosphere']; // 圧 → 鋭 → 響（一覧の並び・トップの色見本と同じ）
   const HERO = ['power', 'edge', 'atmosphere', 'none'];
-  const TONE = [['low', 'リズム隊', 'power', 'ドラム・ベース'], ['mid', '上モノ', 'none', 'ギター・ヴォーカル・シンセ'], ['stage', '空間', 'edge', '定位・広さ・残響']];
+  const TONE = [['low', 'リズム隊', 'power', 'ドラム・ベース'], ['mid', '上モノ', 'none', 'ギター・ヴォーカル・シンセ'], ['stage', '空間', 'atmosphere', '定位・広さ・残響']];
   const SONG_COLORS = ['power', 'edge', 'none', 'atmosphere'];
   const MAKER_TOP = 8;
 
