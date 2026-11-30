@@ -377,7 +377,7 @@ const MODELS = [
       stage:['残響の描写は得意', '微細なダイナミクスも拾う'],
     },
     songs:[
-      ['Spiritbox - Circle With Me','https://youtube.com/watch?v=I0WzT0OJ-E0',true,'重く分厚い楽器隊に乗る、気だるくも神秘的な女性ヴォーカル。'],
+      ['Spiritbox - Circle With Me','https://youtube.com/watch?v=I0WzT0OJ-E0',true,'潰れずに共存する、重く分厚い音の壁と気だるく神秘的な歌声。'],
       ['Bloodywood - Gaddaar','https://youtube.com/watch?v=7iKjSCTxke8'],
       ['Opeth - The Grand Conjuration','https://youtu.be/AY5LRReFYus'],
       ['Korn - Freak On A Leash','https://youtu.be/jRGrNDV2mKc'],
