@@ -343,7 +343,7 @@ const MODELS = [
       ['Thousand Eyes - One Thousand Eyes','https://youtu.be/A7rWTwgdW2s',true,'フック満載の爆走デスラッシュから繋がる、感情むき出しのギターソロ。'],
       ['At The Gates - Blinded By Fear','https://youtu.be/nCtjAmtIGf0',false,'泣き叫ぶ咆哮と共に、爆走するリフとドラム。R.I.P. Tomas Lindberg.'],
       ['Testament - Over The Wall','https://youtu.be/V8Hr6S_uzCw',false,'ベイエリアの名手たちによる、分厚くクランチーなリフが壁となり押し寄せる。'],
-      ['All That Remains - This Calling','https://youtu.be/raRHUG0PkQU'],
+      ['All That Remains - This Calling','https://youtu.be/raRHUG0PkQU',false,'こもりやすい刻みも分厚いまま抜け、スクリームとクリーンがエモく切り替わる。'],
     ],
     setup:'TRKAPLST Ink / M5 Ultra（vol70で十分）',
     related:[
