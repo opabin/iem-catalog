@@ -9,5 +9,5 @@ const ARTISTS = {
   'Thousand Eyes': '国内屈指の実力派メロデス/デスラッシュバンド',
   'At The Gates': 'メロディック・デスメタルの雛形を作ったヨーテボリの始祖',
   'Testament': 'メンバーの難病を乗り越え活動を続けるベイエリアの中核バンド',
-  'All That Remains': '故Oli Herbertの流麗なギターを擁した、マサチューセッツのメロディック・メタルコア',
+  'All That Remains': '故Oli Herbertの流麗なギターを擁したメタルコアの雄',
 };
