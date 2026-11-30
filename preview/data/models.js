@@ -307,7 +307,7 @@ const MODELS = [
     songs:[
       ['Anaal Nathrakh - In the Constellation of the Black Widow','https://youtu.be/eqx_IPPM_YE',true,'打ち込みによる暴力的なブラストの洪水と非人間的な叫び、それに相反する荘厳なコーラス。'],
       ['Crown Magnetar - Godkiller','https://youtu.be/KGOuQh6co3g',false,'高速ブラストから急落するブレイクダウンの致死的圧力。'],
-      ['Alex Terrible - BFG Division (Doom)','https://youtu.be/ak8-Mpb54JM'],
+      ['Alex Terrible - BFG Division (Doom)','https://youtu.be/ak8-Mpb54JM',false,'インダストリアルな不穏さと重圧。そこに乗る獣の咆哮。'],
       ['Sanguisugabogg - Abhorrent Contraception','https://youtu.be/moaTy4vQ2BY'],
     ],
     setup:'SoundsGood Nyx / Eletech BAROQUE / M5 Ultra',
