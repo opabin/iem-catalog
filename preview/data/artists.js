@@ -3,7 +3,7 @@
 // 書いていないバンドは何も出ない。知名度の低いバンドから少しずつ足していく。
 const ARTISTS = {
   'Anaal Nathrakh': 'イギリスが生んだハイパーブラスト発狂ブラック',
-  'Crown Magnetar': 'コロラド発、ブルータルな速さで畳みかけるテクニカル・デスコア',
+  'Crown Magnetar': 'ブルータルで正確無比なコロラドの重戦車',
   'Alex Terrible': 'Slaughter to Prevail の野獣系フロントマン。ロシアのムツゴロウさん',
   'Sanguisugabogg': 'まとわりつく重圧のオハイオ産B級ホラースラミングデス',
 };
