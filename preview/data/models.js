@@ -341,7 +341,7 @@ const MODELS = [
     },
     songs:[
       ['Thousand Eyes - One Thousand Eyes','https://youtu.be/A7rWTwgdW2s',true,'フック満載の爆走デスラッシュから繋がる、感情むき出しのギターソロ。'],
-      ['At The Gates - Blinded By Fear','https://youtu.be/nCtjAmtIGf0',false,'Tomas Lindbergの咆哮と共に、爆走するリフとドラム。'],
+      ['At The Gates - Blinded By Fear','https://youtu.be/nCtjAmtIGf0',false,'泣き叫ぶ咆哮と共に、爆走するリフとドラム。R.I.P. Tomas Lindberg.'],
       ['Arch Enemy - Silverwing','https://youtu.be/rxrQbC9C6ls'],
       ['As I Lay Dying - Parallels','https://youtu.be/nLd6h5td8G4'],
     ],
