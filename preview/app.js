@@ -451,14 +451,15 @@
     const r = rankOf(m.rank), n = numbering[m.id];
     const [main] = roleOf(m);
     const prev = stepModel(m, -1), next = stepModel(m, 1);
+    // おすすめ曲：色枠のカード。見出しの帯に曲名とアーティスト（イチオシはラベル）、本文に聞き所
     const songs = (m.songs || []).map((s, i) => {
       const [t, u, pick, note] = Array.isArray(s) ? s : [s];
       const [artist, ...rest] = String(t).split(' - ');
       const title = rest.length ? rest.join(' - ') : t;
       const by = rest.length ? artist : '';
-      const body = `<span class="sq" aria-hidden="true" style="background:var(--${SONG_COLORS[i % 4]})"></span><span><b>${esc(title)}</b> <span class="by">${by ? '— ' + esc(by) : ''}</span>${note ? `<span class="song-note">${esc(note)}</span>` : ''}</span>${pick ? '<span class="pick">いちばん推し</span>' : '<span></span>'}`;
-      const ext = '<span class="ext" aria-hidden="true">↗</span><span class="sr">（外部サイトで開く）</span>';
-      return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${body.replace('</b>', '</b>' + ext)}</a>` : `<a>${body}</a>`}</li>`;
+      const ext = u ? '<span class="song__ext" aria-hidden="true">↗</span><span class="sr">（外部サイトで開く）</span>' : '';
+      const inner = `<div class="song__head"><b class="song__title">${esc(title)}</b>${ext}<span class="song__row"><span class="song__by">${esc(by)}</span>${pick ? '<span class="song__pick">イチオシ</span>' : ''}</span></div>${note ? `<p class="song__note">${esc(note)}</p>` : ''}`;
+      return `<li class="song" style="--c:var(--${SONG_COLORS[i % 4]})">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>` : `<div>${inner}</div>`}</li>`;
     }).join('');
     return `
       <div class="dlg__bar">
@@ -496,11 +497,12 @@
 
       ${m.verdict ? `<section class="verdict"><h3 class="label">ひとことで言うと</h3><p><span>${verdictHtml(m.verdict)}</span></p></section>` : ''}
 
-      ${songs || (m.related || []).length || m.setup || (m.log || []).length ? `<div class="dlg__lists">
-        ${songs ? `<div><h3 class="label">これで聴いてほしい</h3><ol class="playlist" style="margin-top:12px">${songs}</ol></div>` : ''}
+      ${songs ? `<section class="dsec songs"><h3 class="label">これで聴いてほしい</h3><ol class="songs__list">${songs}</ol></section>` : ''}
+
+      ${(m.related || []).length || m.setup || (m.log || []).length ? `<div class="dlg__lists">
+        ${(m.related || []).length ? `<div><h3 class="label">比べるなら</h3><div class="vs" style="margin-top:12px">${m.related.map(relatedHtml).join('')}</div></div>` : ''}
         <div>
-          ${(m.related || []).length ? `<h3 class="label">比べるなら</h3><div class="vs" style="margin-top:12px">${m.related.map(relatedHtml).join('')}</div>` : ''}
-          ${m.setup ? `<h3 class="label" style="margin-top:28px">試聴環境</h3><p class="setup" style="margin-top:8px">${esc(m.setup)}</p>` : ''}
+          ${m.setup ? `<h3 class="label">試聴環境</h3><p class="setup" style="margin-top:8px">${esc(m.setup)}</p>` : ''}
           ${(m.log || []).length ? `<details class="log"><summary>検証ログ（リファレンス曲での比較）</summary><div class="log__body">${m.log.map(([h, t]) => `<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}</div></details>` : ''}
         </div>
       </div>` : ''}

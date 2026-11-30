@@ -102,8 +102,8 @@ for (const m of MODELS) {
     if (u && !/^https:\/\/(youtu\.be\/[\w-]{11}|(www\.|m\.)?youtube\.com\/watch\?v=[\w-]{11})/.test(u)) warn(m, `曲のURLが YouTube の形ではない（${u}）`);
     if (pick) picks++;
   });
-  if (picks > 1) err(m, 'いちばん推しの曲が2つ以上ある');
-  if (full && songs.length && !picks) warn(m, 'いちばん推しの曲がない');
+  if (picks > 1) err(m, 'イチオシの曲が2つ以上ある');
+  if (full && songs.length && !picks) warn(m, 'イチオシの曲がない');
 
   // ---- 比較 ----
   const rel = m.related || [];

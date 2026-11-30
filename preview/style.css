@@ -560,3 +560,16 @@ button.vs__item{cursor:pointer}
 /* プレビューで下書きを開いたときの目印 */
 .dlg__draft{padding:2px 8px;border:1.5px dashed var(--ink);font-family:var(--f-jp);font-weight:700;font-size:14px;color:var(--ink);white-space:nowrap}
 
+
+/* おすすめ曲：カード型（PC 2列・スマホ 1列） */
+.songs__list{list-style:none;margin-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.song > a,.song > div{display:block;height:100%;border:4px solid var(--c);background:var(--bg);color:inherit;text-decoration:none}
+.song__head{padding:10px 14px;background:var(--bg);background:color-mix(in srgb,var(--c) 30%,var(--bg))}
+.song__title{font-family:var(--f-en);font-weight:600;font-size:17px;letter-spacing:.02em}
+.song__ext{margin-left:6px;font-weight:700}
+.song__row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:2px}
+.song__by{font-family:var(--f-en);font-size:14px;font-weight:500}
+.song__pick{flex:0 0 auto;font-size:13px;font-weight:900;padding:0 8px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);box-shadow:2px 2px 0 var(--c)}
+.song__note{padding:12px 14px 14px;font-size:16px;line-height:1.7}
+.song > a:hover .song__title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+@media (max-width:720px){.songs__list{grid-template-columns:minmax(0,1fr);gap:12px}}
