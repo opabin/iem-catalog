@@ -483,7 +483,7 @@
           <h2 class="name dlg__name" id="dlgTitle">${nameHtml(m)}</h2>
           <p class="dlg__catch">${esc(m.catch)}</p>
           ${m.lead ? `<p class="dlg__lead">${esc(m.lead)}</p>` : ''}
-          ${m.genre ? `<p class="genre dlg__genre">${esc(m.genre)}</p>` : ''}
+          ${m.genre ? `<p class="genre dlg__genre"><span class="dlg__genre-label">この子でよく聴くジャンル</span>${esc(m.genre)}</p>` : ''}
         </div>
       </section>
 

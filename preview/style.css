@@ -281,6 +281,7 @@ a.lrow__link::after{content:'→';position:absolute;right:8px;top:50%;transform:
 .dlg__catch{margin-top:18px;font-weight:900;font-size:28px;line-height:1.5}
 .dlg__lead{margin-top:14px;font-size:16px}
 .dlg__genre{margin-top:20px;font-size:16px}
+.dlg__genre-label{display:block;margin-bottom:2px;font-size:13px;font-weight:900;letter-spacing:.04em;color:var(--ink)}
 
 .dsec{padding:36px 0 40px;border-top:var(--line)}
 .tone{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
