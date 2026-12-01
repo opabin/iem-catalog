@@ -413,7 +413,7 @@ const MODELS = [
       stage:['近く押しつぶすような音場', '分離は甘め'],
     },
     songs:[
-      ['Shining - Ytterligare Ett Steg Närmare Total Jävla Utfrysning','https://youtu.be/SPOTvY95vLE',true],
+      ['Shining - Ytterligare Ett Steg Närmare Total Jävla Utfrysning','https://youtu.be/SPOTvY95vLE',true,'陰鬱で悲壮な弦楽器と、それに絡みつくGhoulの痛哭。'],
       ['人間椅子 - 相剋の家','https://youtu.be/HSOiae-xkEA',false,'和嶋・鈴木両名による激重極太酩酊リフが生む、閉塞感と圧迫感、そして無常感。'],
       ['Eyehategod - Blank','https://youtu.be/SqSKTUJvFIE'],
       ['Sunn O))) - Aghartha','https://youtu.be/T5P7bo5hKgQ'],
