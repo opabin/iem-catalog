@@ -56,7 +56,7 @@ const MODELS = [
       stage:['定位は正確', '解像感重視', '分析的な音場'],
     },
     songs:[
-      ['The Dillinger Escape Plan - Hollywood Squares','https://youtu.be/UlePCA4w1cI',true],
+      ['The Dillinger Escape Plan - Hollywood Squares','https://youtu.be/UlePCA4w1cI',true,'寸分の狂いなく描写する、万華鏡のような狂気の世界とMike Pattonの異常性。'],
       ['Animals As Leaders - CAFO','https://youtu.be/q0ZrF7taMHA'],
       ['Prong - Controller','https://youtu.be/7Fc3GC30b64'],
       ['Origin - The Aftermath','https://youtu.be/-sQw3J7Pu2Y'],

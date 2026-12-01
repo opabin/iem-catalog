@@ -22,4 +22,5 @@ const ARTISTS = {
   'Gojira': 'パリ五輪でも演奏したフランスのVIPメタルバンド',
   'Mastodon': 'アトランタ発、変幻自在なスタイルの曲芸師',
   'Within Temptation': 'オランダの歌姫Sharon den Adelを擁する耽美系ゴシックバンド',
+  'The Dillinger Escape Plan': 'マスコアの何たるかを世に示したニュージャージーの狂犬',
 };
