@@ -416,7 +416,7 @@ const MODELS = [
       ['Shining - Ytterligare Ett Steg Närmare Total Jävla Utfrysning','https://youtu.be/SPOTvY95vLE',true,'陰鬱で悲壮な弦楽器の重圧と、鼓膜をつんざくGhoulの痛哭。'],
       ['人間椅子 - 相剋の家','https://youtu.be/HSOiae-xkEA',false,'和嶋・鈴木両名による激重極太酩酊リフが生む、閉塞感と圧迫感、そして無常感。'],
       ['Eyehategod - Blank','https://youtu.be/SqSKTUJvFIE',false,'ブルース由来の汚く重い泥濘リフと、キック・タム回しから生まれるグルーヴ感。'],
-      ['Sunn O))) - Aghartha','https://youtu.be/T5P7bo5hKgQ'],
+      ['Sunn O))) - Aghartha','https://youtu.be/T5P7bo5hKgQ',false,'リズムもメロディも捨て去り、持続する低音だけが支配する暗黒重圧空間。'],
     ],
     setup:'SoundsGood Samael / Velvet Wide Bore',
     related:[
