@@ -23,7 +23,7 @@ const MODELS = [
       stage:['包み込まれる音場', '量感の割に見通しがよい'],
     },
     songs:[
-      ['Isis - Dulcinea','https://youtu.be/rhp-s9G9APA',true,'分厚く築き上げたグルーヴィーな轟音に乗る、有機的なクリーントーンの調べ。'],
+      ['Isis - Dulcinea','https://youtu.be/NobK0zUvKLM',true,'分厚く築き上げたグルーヴィーな轟音に乗る、有機的なクリーントーンの調べ。'],
       ['Gojira - Flying Whales','https://youtu.be/eg_OyqkITSE',false,'重いタム回しと広がるベースラインが築く、空飛ぶクジラの様なグルーヴ感。'],
       ['Mastodon - Oblivion','https://youtu.be/amagrxXDBdk',false,'轟音バンドアンサンブルによる浮遊感と、ドラマチックな起伏をもたらすトリプルヴォーカル。'],
       ['Within Temptation - Stand My Ground','https://youtu.be/98xh5Hb9QAM',false,'重厚なバンドサウンドに支えられる、映画音楽のような壮大なオーケストラ。'],
