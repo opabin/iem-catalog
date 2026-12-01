@@ -59,7 +59,7 @@ const MODELS = [
       ['The Dillinger Escape Plan - Hollywood Squares','https://youtu.be/UlePCA4w1cI',true,'寸分の狂いなく描写する、万華鏡のような狂気の世界とMike Pattonの異常性。'],
       ['Animals As Leaders - CAFO','https://youtu.be/q0ZrF7taMHA',false,'8弦が紡ぐ人間離れしたテクニカルフレーズを、一音残らず俯瞰して見通せる分離感。'],
       ['Prong - Controller','https://youtu.be/7Fc3GC30b64',false,'ソリッドなリフとエッジーなハーモニクス、タイトなキックが織りなすメカニカルサウンド。'],
-      ['Origin - The Aftermath','https://youtu.be/-sQw3J7Pu2Y'],
+      ['Origin - The Aftermath','https://youtu.be/-sQw3J7Pu2Y',false,'超弩級のグラヴィティブラストとスウィープの嵐の中、何故か自然に聴こえてくるベースライン。'],
     ],
     setup:'SoundsGood Livyatan / Velvet Wide Bore / M5 Ultra',
     related:[

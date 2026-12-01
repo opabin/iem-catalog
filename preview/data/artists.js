@@ -25,4 +25,5 @@ const ARTISTS = {
   'The Dillinger Escape Plan': 'マスコアの何たるかを世に示したニュージャージーの狂犬',
   'Animals As Leaders': 'Tosin Abasi率いる超絶技巧インスト集団',
   'Prong': '他にはない個性で時代を築いたグルーヴメタル職人',
+  'Origin': '人類を超越した圧倒的音数を叩き出すテクデスの暴君',
 };
