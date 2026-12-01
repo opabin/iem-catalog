@@ -24,7 +24,7 @@ const MODELS = [
     },
     songs:[
       ['Isis - Dulcinea','https://youtu.be/rhp-s9G9APA',true,'分厚く築き上げたグルーヴィーな轟音に乗る、有機的なクリーントーンの調べ。'],
-      ['Gojira - Flying Whales','https://youtu.be/eg_OyqkITSE'],
+      ['Gojira - Flying Whales','https://youtu.be/eg_OyqkITSE',false,'重いタム回しと広がるベースラインが築く、空飛ぶクジラの様なグルーヴ感。'],
       ['Mastodon - Oblivion','https://youtu.be/amagrxXDBdk'],
       ['Within Temptation - Stand My Ground','https://youtu.be/98xh5Hb9QAM'],
     ],
