@@ -23,7 +23,7 @@ const MODELS = [
       stage:['包み込まれる音場', '量感の割に見通しがよい'],
     },
     songs:[
-      ['Isis - Dulcinea','https://youtu.be/rhp-s9G9APA',true],
+      ['Isis - Dulcinea','https://youtu.be/rhp-s9G9APA',true,'分厚く築き上げたグルーヴィーな轟音に乗る、有機的なクリーントーンの調べ。'],
       ['Gojira - Flying Whales','https://youtu.be/eg_OyqkITSE'],
       ['Mastodon - Oblivion','https://youtu.be/amagrxXDBdk'],
       ['Within Temptation - Stand My Ground','https://youtu.be/98xh5Hb9QAM'],
