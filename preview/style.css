@@ -622,3 +622,4 @@ button.vs__item{cursor:pointer}
   .panel__glyph{transform:translate(-2px,calc(-.06em - 2px - 13px))}
 }
 .about__body > *{max-width:760px} /* 全幅になったので、本文の1行が長くなりすぎないように */
+@media (min-width:901px){.ledger{width:min(100%,560px);justify-self:center}} /* PC：所持／ほしいのタブは中央寄せで、間延びしない幅に */
