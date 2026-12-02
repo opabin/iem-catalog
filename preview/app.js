@@ -653,6 +653,8 @@
 
   // ---------- 写真の拡大表示 ----------
   let zoomReturn = null;
+  // 履歴を積んで戻るとき、ブラウザがスクロール位置を勝手に復元して画面がずれないようにする（スクロールはこちらで管理している）
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (_) {}
   // 開くときに履歴を1段積み（URL は変えない）、ブラウザの「戻る」で拡大表示だけ閉じられるようにする
   const isLbState = () => !!(history.state && history.state.lightbox);
   let lbCloseTimer = 0;
@@ -666,7 +668,7 @@
     img.alt = `${m.brand} ${m.name}`;
     zoomReturn = document.activeElement;
     $('#lightbox').hidden = false;
-    $('#lightbox').focus();
+    $('#lightbox').focus({ preventScroll: true });
     try { history.pushState({ lightbox: true }, '', location.href); } catch (_) {}
   }
   function hideLightbox() {
@@ -677,7 +679,7 @@
       lb.hidden = true;
       $('#lightboxImg').removeAttribute('src');
       const back = zoomReturn && document.contains(zoomReturn) ? zoomReturn : $('.zoom-btn');
-      if (back) back.focus();
+      if (back) back.focus({ preventScroll: true });
     };
     if (reduceMotion()) return done();
     // 閉じるアニメーション（フェードと縮小）が終わってから非表示にする
