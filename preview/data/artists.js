@@ -4,7 +4,7 @@
 const ARTISTS = {
   'Anaal Nathrakh': 'イギリスが生んだハイパーブラスト発狂ブラック',
   'Crown Magnetar': 'ブルータルで正確無比なコロラドの重戦車',
-  'Alex Terrible': 'Slaughter to Prevailの野獣系フロントマン。ロシアのムツゴロウさん',
+  'Alex Terrible': 'Slaughter to Prevailの野獣系ムツゴロウさん',
   'Sanguisugabogg': 'まとわりつく重圧のオハイオ産B級ホラースラミングデス',
   'Thousand Eyes': '国内屈指の実力派メロデス/デスラッシュバンド',
   'At The Gates': 'メロディック・デスメタルの雛形を作ったヨーテボリの始祖',
