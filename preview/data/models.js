@@ -90,7 +90,7 @@ const MODELS = [
     songs:[
       ['明日の叙景 - 歌姫とそこにあれ','https://youtu.be/uW_ZR35oL80',true,'夏を思わせる眩しいギターの調べと、クライマックスで静から動へ転じる開放感。'],
       ['Deafheaven - Dream House','https://youtu.be/RWyVhIBmdGw',false,'温かく包み込むトレモロリフによる多幸感と、クリーントーンが生む夢心地の空間。'],
-      ['Pain Of Salvation - Dryad of the Woods','https://youtu.be/7GWjDt2r_8E',false,'どこか懐かしさを感じるアコギやピアノの音色と、感情へ訴求するバンドアンサンブル。'],
+      ['Pain Of Salvation - Dryad of the Woods','https://youtu.be/ByQ1GEdUZP0',false,'どこか懐かしさを感じるアコギやピアノの音色と、感情へ訴求するバンドアンサンブル。'],
       ['Yes - Siberian Khatru','https://youtu.be/fM6Vi3fP-vs'],
     ],
     setup:'NiceHCK 5ASakura / Velvet Wide Bore / M5 Ultra',
