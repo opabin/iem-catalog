@@ -63,7 +63,7 @@ h3.label{margin-bottom:14px}
 .theme-btn__sw{width:14px;height:14px;border:1.5px solid var(--ink);background:linear-gradient(135deg,var(--ink) 50%,var(--bg) 50%)}
 
 /* ---------- hero ---------- */
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto auto auto 1fr;grid-template-areas:"panels text" "panels about" "panels ledger" "panels .";column-gap:48px;row-gap:18px;align-items:start;padding-top:48px;padding-bottom:48px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto auto auto;grid-template-areas:"panels text" "about about" "ledger ledger";column-gap:48px;row-gap:18px;align-items:start;padding-top:48px;padding-bottom:48px}
 .hero__text{grid-area:text}
 .hero__panels{grid-area:panels;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .about{grid-area:about}
@@ -106,7 +106,7 @@ h3.label{margin-bottom:14px}
 .about__roles dt:nth-of-type(4){background:var(--none-l)}
 .about__note{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
 
-.ledger{display:grid;grid-template-columns:repeat(2,minmax(0,160px));border:var(--line);width:max-content;max-width:100%}
+.ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:var(--line);width:auto}
 .ledger button{min-height:44px;padding:0 18px;background:var(--bg);color:var(--ink);border:0;font-weight:900;font-size:16px;cursor:pointer}
 .ledger button + button{border-left:var(--line)}
 .ledger button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
@@ -621,3 +621,4 @@ button.vs__item{cursor:pointer}
   .panel__cap{left:8px;right:8px;bottom:8px;padding:3px 6px;font-size:13px;letter-spacing:.04em}
   .panel__glyph{transform:translate(-2px,calc(-.06em - 2px - 13px))}
 }
+.about__body > *{max-width:760px} /* 全幅になったので、本文の1行が長くなりすぎないように */
