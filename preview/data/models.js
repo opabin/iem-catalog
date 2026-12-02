@@ -88,7 +88,7 @@ const MODELS = [
       stage:['程よい残響', '立体的な音場', '分離と定位は秀逸'],
     },
     songs:[
-      ['明日の叙景 - 歌姫とそこにあれ','https://youtu.be/uW_ZR35oL80',true,'夏を思わせる眩しいギターの調べと、静から動に転じた際の開放感。'],
+      ['明日の叙景 - 歌姫とそこにあれ','https://youtu.be/uW_ZR35oL80',true,'夏を思わせる眩しいギターの調べと、クライマックスで静から動へ転じる開放感。'],
       ['Deafheaven - Dream House','https://youtu.be/RWyVhIBmdGw',false,'温かく包み込むトレモロリフによる多幸感と、クリーントーンが生む夢心地の空間。'],
       ['Pain Of Salvation - Dryad of the Woods','https://youtu.be/7GWjDt2r_8E'],
       ['Yes - Siberian Khatru','https://youtu.be/fM6Vi3fP-vs'],
