@@ -640,6 +640,13 @@ button.vs__item{cursor:pointer}
   .lightbox:not([hidden]) img{animation:zoom-in .24s cubic-bezier(.2,.7,.2,1)}
   .lightbox.is-closing{animation:fade-out .18s ease-in forwards}
   .lightbox.is-closing img{animation:zoom-out .18s ease-in forwards}
+  /* 絞り込みシート：背景はフェード、パネルは画面の下からせり上がる */
+  .sheet:not([hidden]) .sheet__scrim{animation:fade-in .2s ease-out}
+  .sheet:not([hidden]) .sheet__panel{animation:sheet-up .26s cubic-bezier(.2,.8,.2,1)}
+  .sheet.is-closing .sheet__scrim{animation:fade-out .22s ease-in forwards}
+  .sheet.is-closing .sheet__panel{animation:sheet-down .22s ease-in forwards}
 }
+@keyframes sheet-up{from{transform:translate(-50%,100%)}to{transform:translate(-50%,0)}}
+@keyframes sheet-down{from{transform:translate(-50%,0)}to{transform:translate(-50%,100%)}}
 @keyframes zoom-in{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
 @keyframes zoom-out{from{opacity:1;transform:none}to{opacity:0;transform:scale(.96)}}

@@ -309,18 +309,30 @@
     $('#filterApply').disabled = n === 0;
     $('#roleNote').hidden = !draft.roles.size;
   }
+  let sheetCloseTimer = 0;
   function openSheet() {
+    const sh = $('#sheet');
+    if (sh.classList.contains('is-closing')) { clearTimeout(sheetCloseTimer); sh.classList.remove('is-closing'); }
     draft = { roles: new Set(filter.roles), makers: new Set(filter.makers) };
     makersExpanded = [...draft.makers].some(b => makerCounts.findIndex(([x]) => x === b) >= MAKER_TOP);
     renderSheet();
     $('#sheet').hidden = false;
     lock(true);
-    $('.sheet__panel').focus();
+    $('.sheet__panel').focus({ preventScroll: true });
   }
   function closeSheet() {
-    $('#sheet').hidden = true;
-    if ($('#modal').hidden) lock(false);
-    $('#filterBtn').focus();
+    const sh = $('#sheet');
+    if (sh.hidden || sh.classList.contains('is-closing')) return;
+    const done = () => {
+      sh.classList.remove('is-closing');
+      sh.hidden = true;
+      if ($('#modal').hidden) lock(false);
+      $('#filterBtn').focus({ preventScroll: true });
+    };
+    if (reduceMotion()) return done();
+    // 下へ戻っていくアニメーションが終わってから非表示にする
+    sh.classList.add('is-closing');
+    sheetCloseTimer = setTimeout(done, 220);
   }
   function applyFilter() {
     const on = narrowing();
