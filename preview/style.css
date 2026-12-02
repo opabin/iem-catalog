@@ -595,3 +595,15 @@ button.vs__item{cursor:pointer}
 /* ランク見出しの「?」：押すと「はじめに」のランクの説明へ */
 .tier__help{display:inline-grid;place-items:center;width:22px;height:22px;margin-left:8px;padding:0;border:1.5px solid var(--ink);border-radius:50%;background:var(--bg);color:var(--ink);font-family:var(--f-en);font-weight:700;font-size:13px;line-height:1;cursor:pointer;vertical-align:2px}
 .tier__help:hover{background:var(--ink);color:var(--bg)}
+
+/* 「はじめに」の入口：黒いタグ＋太字の見出し、上辺に4色の帯（役割の色） */
+.about{position:relative}
+.about::before{content:'';position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(to right,var(--power) 0 25%,var(--edge) 25% 50%,var(--atmosphere) 50% 75%,var(--none) 75%)}
+.about summary{min-height:60px;padding-top:5px}
+.about__head{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.about__tag{padding:1px 8px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:900;letter-spacing:.06em}
+.about__title{font-size:18px;font-weight:900;color:var(--ink)}
+.about__time{margin-left:0}
+.about summary::after{content:'＋';display:grid;place-items:center;flex:0 0 auto;width:30px;height:30px;border:1.5px solid var(--ink);border-radius:50%;background:var(--power-l);color:#141414;font-weight:700;font-size:16px}
+.about[open] summary::after{content:'－'}
+@media (max-width:720px){.about__title{font-size:16px}}
