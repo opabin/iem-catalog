@@ -766,7 +766,16 @@
   }
 
   // ---------- スクロール固定 ----------
-  function lock(on) { document.documentElement.classList.toggle('is-locked', on); }
+  // 背面のスクロールを止める。PC でスクロールバーが消える分だけ右に余白を足して、一覧が横にずれないようにする
+  function lock(on) {
+    const html = document.documentElement;
+    if (on && !html.classList.contains('is-locked')) {
+      const sbw = window.innerWidth - html.clientWidth;
+      html.style.paddingRight = sbw > 0 ? sbw + 'px' : '';
+    }
+    if (!on) html.style.paddingRight = '';
+    html.classList.toggle('is-locked', on);
+  }
 
   // ---------- 台帳の切り替え・ルーティング ----------
   function showLedger(which) {
