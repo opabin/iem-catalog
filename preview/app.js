@@ -568,8 +568,17 @@
     // 閉じるアニメーションの途中で開き直したら、閉じる処理を取り消す
     if (modal.classList.contains('is-closing')) { clearTimeout(modalCloseTimer); modal.classList.remove('is-closing'); }
     const wasHidden = modal.hidden;
+    if (wasHidden) panel.classList.remove('swap-in');
     if (wasHidden) lastFocus = document.activeElement;
     panel.innerHTML = detailHtml(m);
+    // 開いたまま別の機種へ移ったときは、中身をフェードで入れ替える（前後の移動は、向きに合わせて横から）
+    if (!wasHidden && !reduceMotion()) {
+      panel.style.setProperty('--dx', `${navDir * 24}px`);
+      panel.classList.remove('swap-in');
+      void panel.offsetWidth;
+      panel.classList.add('swap-in');
+    }
+    navDir = 0;
     panel.setAttribute('aria-label', `${m.name} の詳細`);
     // 強調（色の影）はその機種の主の役割の色。役割なしは未分類の色
     panel.style.setProperty('--emph', `var(--${roleOf(m)[0] || 'none'})`);
@@ -611,7 +620,9 @@
       clearHash();
     }
   }
-  function gotoModel(id) {
+  let navDir = 0; // 前後の移動の向き（次へ＝1、前へ＝-1、比較リンクなど向きのない移動＝0）
+  function gotoModel(id, dir = 0) {
+    navDir = dir;
     history.replaceState(null, '', '#' + id);
     route();
   }
@@ -624,7 +635,7 @@
       if (e.target === e.currentTarget) return closeModal();
       if (e.target.closest('[data-close-modal]')) return closeModal();
       const g = e.target.closest('[data-goto]');
-      if (g) { e.preventDefault(); return gotoModel(g.dataset.goto); }
+      if (g) { e.preventDefault(); return gotoModel(g.dataset.goto, g.classList.contains('next') ? 1 : g.classList.contains('prev') ? -1 : 0); }
       if (e.target.closest('[data-share]')) return share();
       if (e.target.closest('[data-zoom]')) { const cur = byId[location.hash.slice(1)]; if (cur) openLightbox(cur); }
     });
@@ -651,7 +662,7 @@
         const cur = byId[location.hash.slice(1)];
         if (cur) {
           e.preventDefault();
-          gotoModel(stepModel(cur, e.key === 'ArrowRight' ? 1 : -1).id);
+          gotoModel(stepModel(cur, e.key === 'ArrowRight' ? 1 : -1).id, e.key === 'ArrowRight' ? 1 : -1);
         }
         return;
       }
@@ -669,7 +680,7 @@
       const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
       if (Date.now() - st > 600 || Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx) * 0.6) return;
       const m = byId[location.hash.slice(1)]; if (!m) return;
-      gotoModel(stepModel(m, dx < 0 ? 1 : -1).id);
+      gotoModel(stepModel(m, dx < 0 ? 1 : -1).id, dx < 0 ? 1 : -1);
     }, { passive: true });
   }
 
