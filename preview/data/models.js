@@ -447,7 +447,7 @@ const MODELS = [
       ['Born Of Osiris - Follow The Sign','https://youtu.be/jy2MLw_JMJk',true,'スペーシーで浮遊感のある神秘的なシンセと、Djent由来の硬質で細く刻むリフ。'],
       ['Cynic - Veil of Maya','https://youtu.be/-p0X7_zQEng',false,'ボコーダーによる幻惑的な空気感と、綿密に組まれたバンドアンサンブル。'],
       ['Fear Factory - Replica','https://youtu.be/7RJsRQOneMY',false,'冷徹でマシーナリーなリフとビート、それに呼応する有機的なクリーンヴォーカルのコントラスト。'],
-      ['DragonForce - Through The Fire And Flames','https://youtu.be/0jgrCKhxE1s'],
+      ['DragonForce - Through The Fire And Flames','https://youtu.be/0jgrCKhxE1s',false,'みんな大好き8bit的ピコピコギターソロ、タイトに激走するツーバスの疾走感。'],
     ],
     setup:'SoundsGood Bit / Eletech BAROQUE Stage / M5 Ultra',
     related:[
