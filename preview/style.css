@@ -650,3 +650,6 @@ button.vs__item{cursor:pointer}
 @keyframes sheet-down{from{transform:translate(-50%,0)}to{transform:translate(-50%,100%)}}
 @keyframes zoom-in{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
 @keyframes zoom-out{from{opacity:1;transform:none}to{opacity:0;transform:scale(.96)}}
+/* 開閉ボタンの＋／－：文字だとフォントによって中心がずれるので、線で描く */
+.about summary::after{content:'';background:linear-gradient(#141414,#141414) center/12px 2px no-repeat,linear-gradient(#141414,#141414) center/2px 12px no-repeat,var(--power-l)}
+.about[open] summary::after{content:'';background:linear-gradient(#141414,#141414) center/12px 2px no-repeat,var(--power-l)}
