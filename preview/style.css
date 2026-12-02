@@ -610,3 +610,14 @@ button.vs__item{cursor:pointer}
 
 /* リード文：灰色より本文寄りの濃さにして読みやすく（黒地では明るく） */
 .hero__lead,.hero__short{color:var(--ink);color:color-mix(in srgb,var(--ink) 82%,var(--bg))}
+
+/* PC の役割パネル：説明をタイルの中に浮かせたラベルとして置く（スマホはタイルの下のまま） */
+@media (min-width:721px){
+  .panel{position:relative}
+  .panel__cap{position:absolute;left:14px;right:14px;bottom:14px;margin:0;padding:5px 8px;background:#141414;color:#fbfaf7;font-size:15px;font-weight:700;letter-spacing:.08em;line-height:1.4;text-align:center;box-shadow:3px 3px 0 rgba(251,250,247,.55)}
+  .panel__glyph{transform:translate(-2px,calc(-.06em - 2px - 22px))}
+}
+@media (min-width:721px) and (max-width:1000px){
+  .panel__cap{left:8px;right:8px;bottom:8px;padding:3px 6px;font-size:13px;letter-spacing:.04em}
+  .panel__glyph{transform:translate(-2px,calc(-.06em - 2px - 13px))}
+}
