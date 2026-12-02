@@ -444,7 +444,7 @@ const MODELS = [
       stage:['高さのある立体感', '解像感は十分', '定位はやや甘め'],
     },
     songs:[
-      ['Born Of Osiris - Follow The Sign','https://youtu.be/jy2MLw_JMJk',true],
+      ['Born Of Osiris - Follow The Sign','https://youtu.be/jy2MLw_JMJk',true,'スペーシーで浮遊感のあるシンセと、Djent由来の硬質で細く刻むリフ。'],
       ['Cynic - Veil of Maya','https://youtu.be/-p0X7_zQEng'],
       ['Fear Factory - Demanufacture','https://youtu.be/XcjIgEjtJz0'],
       ['DragonForce - Through The Fire And Flames','https://youtu.be/0jgrCKhxE1s'],

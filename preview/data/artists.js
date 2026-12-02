@@ -26,4 +26,5 @@ const ARTISTS = {
   'Animals As Leaders': 'Tosin Abasi率いる超絶技巧インスト集団',
   'Prong': '他にはない個性で時代を築いたグルーヴメタル職人',
   'Origin': '人類を超越した圧倒的音数を叩き出すテクデスの暴君',
+  'Born Of Osiris': 'イリノイ州出身、神秘的な宇宙系プログレッシブデスコア/Djent',
 };
