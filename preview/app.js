@@ -655,8 +655,11 @@
   let zoomReturn = null;
   // 開くときに履歴を1段積み（URL は変えない）、ブラウザの「戻る」で拡大表示だけ閉じられるようにする
   const isLbState = () => !!(history.state && history.state.lightbox);
+  let lbCloseTimer = 0;
   function openLightbox(m) {
     const p = PHOTOS[m.id]; if (!p) return;
+    const lb = $('#lightbox');
+    if (lb.classList.contains('is-closing')) { clearTimeout(lbCloseTimer); lb.classList.remove('is-closing'); }
     const w = p.full[p.full.length - 1];
     const img = $('#lightboxImg');
     img.src = `img/${m.id}-full-${w}.webp`;
@@ -667,14 +670,23 @@
     try { history.pushState({ lightbox: true }, '', location.href); } catch (_) {}
   }
   function hideLightbox() {
-    if ($('#lightbox').hidden) return;
-    $('#lightbox').hidden = true;
-    $('#lightboxImg').removeAttribute('src');
-    const back = zoomReturn && document.contains(zoomReturn) ? zoomReturn : $('.zoom-btn');
-    if (back) back.focus();
+    const lb = $('#lightbox');
+    if (lb.hidden || lb.classList.contains('is-closing')) return;
+    const done = () => {
+      lb.classList.remove('is-closing');
+      lb.hidden = true;
+      $('#lightboxImg').removeAttribute('src');
+      const back = zoomReturn && document.contains(zoomReturn) ? zoomReturn : $('.zoom-btn');
+      if (back) back.focus();
+    };
+    if (reduceMotion()) return done();
+    // 閉じるアニメーション（フェードと縮小）が終わってから非表示にする
+    lb.classList.add('is-closing');
+    lbCloseTimer = setTimeout(done, 180);
   }
   // ×・背景・Esc で閉じるときは、積んだ履歴を戻して取り消す
   function closeLightbox() {
+    if ($('#lightbox').classList.contains('is-closing')) return; // 閉じている途中の連打で、履歴を2回戻さない
     hideLightbox();
     if (isLbState()) history.back();
   }
