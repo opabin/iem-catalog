@@ -102,7 +102,7 @@ const MODELS = [
   {
     id:'estrella', tempo:{ range:[3,5], best:4 }, brand:'ZiiGaat', name:'Estrella', rank:'BP', axis:['edge','power'], ev:'listened', photoPos:'50% 8%', photoZoom:1.25,
     drivers:'2DD+4BA', spec:'2DD+4BA / 7Ω / 108dB',
-    catch:'夜空に輝くミラーボール',
+    catch:'夜空に煌々と輝くミラーボール',
     lead:'ZiiGaatを集めるきっかけになった一台。技のCincotres、力のDoscincoに続くV3。',
     genre:'Djent・メタルコア・シンセ系デスコア',
     good:['電子音優位で展開が多く、音数も多い曲と噛み合う',
