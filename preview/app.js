@@ -180,6 +180,7 @@
   // 「はじめに」を開いて、該当する説明（ランク／役割）までスクロールする。役割パネルとランクの「?」から呼ぶ
   function openAbout(target) {
     const d = $('#about');
+    d.classList.remove('is-closing'); // 閉じる途中なら取り消して開いたままにする
     d.open = true;
     const h = document.getElementById('about-' + target);
     if (!h) return;
@@ -187,6 +188,15 @@
     window.scrollTo({ top, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     h.focus({ preventScroll: true });
   }
+  // 閉じるときは、中身がフェードアウトしてから閉じる（開くときは CSS のアニメーションで現れる）
+  $('#about summary').addEventListener('click', e => {
+    const d = $('#about');
+    if (!d.open || reduceMotion()) return;
+    e.preventDefault();
+    if (d.classList.contains('is-closing')) return;
+    d.classList.add('is-closing');
+    setTimeout(() => { if (!d.classList.contains('is-closing')) return; d.classList.remove('is-closing'); d.open = false; }, 160);
+  });
   document.addEventListener('click', e => {
     const t = e.target.closest('[data-about]');
     if (!t) return;
