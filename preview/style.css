@@ -623,3 +623,16 @@ button.vs__item{cursor:pointer}
 }
 .about__body > *{max-width:760px} /* 全幅になったので、本文の1行が長くなりすぎないように */
 @media (min-width:901px){.ledger{width:min(100%,560px);justify-self:center}} /* PC：所持／ほしいのタブは中央寄せで、間延びしない幅に */
+
+/* ===== 開閉のアニメーション（動きを減らす設定の人には付けない） ===== */
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+@keyframes fade-out{from{opacity:1}to{opacity:0}}
+@keyframes rise-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes sink-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(18px)}}
+@media (prefers-reduced-motion:no-preference){
+  /* 詳細画面：背景はフェード、パネルは少し下から上がってくる */
+  .modal:not([hidden]){animation:fade-in .2s ease-out}
+  .modal:not([hidden]) .modal__panel{animation:rise-in .24s cubic-bezier(.2,.7,.2,1)}
+  .modal.is-closing{animation:fade-out .2s ease-in forwards}
+  .modal.is-closing .modal__panel{animation:sink-out .2s ease-in forwards}
+}

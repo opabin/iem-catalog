@@ -538,8 +538,13 @@
       </div>`;
   }
 
+  // 動きを減らす設定の人には、開閉のアニメーションを付けない（閉じるのも待たない）
+  const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let modalCloseTimer = 0;
   function showModal(m) {
     const modal = $('#modal'), panel = $('#modalPanel');
+    // 閉じるアニメーションの途中で開き直したら、閉じる処理を取り消す
+    if (modal.classList.contains('is-closing')) { clearTimeout(modalCloseTimer); modal.classList.remove('is-closing'); }
     const wasHidden = modal.hidden;
     if (wasHidden) lastFocus = document.activeElement;
     panel.innerHTML = detailHtml(m);
@@ -554,14 +559,21 @@
   }
   function hideModal() {
     const modal = $('#modal');
-    if (modal.hidden) return;
+    if (modal.hidden || modal.classList.contains('is-closing')) return;
     const id = location.hash.slice(1);
-    modal.hidden = true;
-    $('#modalPanel').innerHTML = '';
-    lock(false);
     document.title = 'メタル脳 — オパビのイヤホン帳';
     const back = (id && $(`[data-open="${CSS.escape(id)}"]`)) || lastFocus;
-    if (back && back.focus) back.focus({ preventScroll: false });
+    const done = () => {
+      modal.classList.remove('is-closing');
+      modal.hidden = true;
+      $('#modalPanel').innerHTML = '';
+      lock(false);
+      if (back && back.focus) back.focus({ preventScroll: false });
+    };
+    if (reduceMotion()) return done();
+    // 閉じるアニメーション（背景のフェードとパネルの沈み込み）が終わってから非表示にする
+    modal.classList.add('is-closing');
+    modalCloseTimer = setTimeout(done, 200);
   }
   // 先に画面を閉じてから履歴を整える（埋め込み表示などで back が外側に吸われても1回で閉じる）
   const clearHash = () => history.replaceState(null, '', location.pathname + location.search);
