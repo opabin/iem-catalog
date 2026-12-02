@@ -607,3 +607,6 @@ button.vs__item{cursor:pointer}
 .about summary::after{content:'＋';display:grid;place-items:center;flex:0 0 auto;width:30px;height:30px;border:1.5px solid var(--ink);border-radius:50%;background:var(--power-l);color:#141414;font-weight:700;font-size:16px}
 .about[open] summary::after{content:'－'}
 @media (max-width:720px){.about__title{font-size:16px}}
+
+/* リード文：灰色より本文寄りの濃さにして読みやすく（黒地では明るく） */
+.hero__lead,.hero__short{color:var(--ink);color:color-mix(in srgb,var(--ink) 82%,var(--bg))}
