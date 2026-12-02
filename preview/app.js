@@ -155,7 +155,7 @@
       else body = `<ul class="mini">${list.map(miniHtml).join('')}</ul>`;
       return `<section class="tier tier--${r.key}" id="rank-${r.key}" data-rank="${r.key}" aria-labelledby="rh-${r.key}">
         <div class="wrap">
-          <div class="tier__head"><h2 class="tier__rank" id="rh-${r.key}">${r.label}</h2><span class="tier__desc">${r.desc}</span><span class="tier__count" data-count></span></div>
+          <div class="tier__head"><h2 class="tier__rank" id="rh-${r.key}">${r.label}</h2><span class="tier__desc">${r.desc}<button type="button" class="tier__help" data-about="ranks" aria-label="ランクの意味を見る">?</button></span><span class="tier__count" data-count></span></div>
           ${body}
         </div></section>`;
     }).join('');
@@ -173,9 +173,26 @@
     $('#heroPanels').innerHTML = HERO.map(role => {
       const glyph = role === 'none' ? '未' : ROLES[role].label;
       const cap = role === 'none' ? '未分類' : ROLES[role].desc;
-      return `<figure class="panel"><div class="panel__type" style="--c:var(--${role})"><span class="panel__glyph" aria-hidden="true">${glyph}</span></div><figcaption>${cap}</figcaption></figure>`;
+      return `<a class="panel" href="#about-roles" data-about="roles" aria-label="役割「${glyph}」（${cap}）の説明を見る"><div class="panel__type" style="--c:var(--${role})"><span class="panel__glyph" aria-hidden="true">${glyph}</span></div><span class="panel__cap">${cap}</span></a>`;
     }).join('');
   }
+
+  // 「はじめに」を開いて、該当する説明（ランク／役割）までスクロールする。役割パネルとランクの「?」から呼ぶ
+  function openAbout(target) {
+    const d = $('#about');
+    d.open = true;
+    const h = document.getElementById('about-' + target);
+    if (!h) return;
+    const top = Math.max(0, Math.round(h.getBoundingClientRect().top + window.scrollY - 16));
+    window.scrollTo({ top, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    h.focus({ preventScroll: true });
+  }
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-about]');
+    if (!t) return;
+    e.preventDefault();
+    openAbout(t.dataset.about);
+  });
 
   // ---------- ほしい台帳 ----------
   function renderWish() {

@@ -79,12 +79,17 @@ h3.label{margin-bottom:14px}
 .panel{margin:0}
 .panel__type{position:relative;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;background-color:var(--c);background-image:radial-gradient(rgba(20,20,20,.16) 1.2px,transparent 1.6px);background-size:7px 7px}
 .panel__glyph{font-family:var(--f-disp);font-size:clamp(44px,9vw,128px);line-height:1;color:#141414;text-shadow:5px 5px 0 rgba(251,250,247,.55);transform:translate(-2px,calc(-.06em - 2px))} /* 字面がやや下に出るフォントなので上へ、影の分だけ左上へ寄せて見た目の中心を合わせる */
+.panel{display:block;color:inherit;text-decoration:none}
+.panel:hover .panel__type{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.panel__type{transition:transform .15s,box-shadow .15s}
+.panel__cap{display:block;margin-top:6px;font-size:14px;line-height:1.4;text-align:center}
 .panel figcaption{margin-top:6px;font-size:14px;line-height:1.4;text-align:center}
 
-.about{border:var(--line)}
+.about{border:var(--line);box-shadow:4px 4px 0 var(--power)}
 .about summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 16px;font-weight:700;font-size:16px}
 .about summary::-webkit-details-marker{display:none}
 .about summary::after{content:'＋';font-weight:400}
+.about__time{display:inline-block;margin-left:10px;font-size:13px;font-weight:500;color:var(--sub)}
 .about[open] summary::after{content:'－'}
 .about__body{padding:4px 16px 18px;font-size:16px;color:var(--sub);font-weight:500;border-top:1px solid var(--rule)}
 .about__body h2{margin:14px 0 4px;font-size:15px;font-weight:900;color:var(--ink)}
@@ -444,7 +449,7 @@ button.vs__item{cursor:pointer}
   .hero__lead{display:none}
   .hero__short{display:block;margin-top:10px;font-size:14px;color:var(--sub);font-weight:500}
   .hero__panels{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:4px}
-  .panel figcaption{font-size:13px}
+  .panel__cap{font-size:13px}
   .about summary{font-size:15px;padding:0 12px}
   .ledger{width:auto;grid-template-columns:repeat(2,minmax(0,1fr))}
   .ledger button{font-size:16px}
@@ -586,3 +591,7 @@ button.vs__item{cursor:pointer}
 .song > a:hover .song__title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 @media (max-width:720px){.songs__list{grid-template-columns:minmax(0,1fr);gap:12px}}
 .nobr{white-space:nowrap}
+
+/* ランク見出しの「?」：押すと「はじめに」のランクの説明へ */
+.tier__help{display:inline-grid;place-items:center;width:22px;height:22px;margin-left:8px;padding:0;border:1.5px solid var(--ink);border-radius:50%;background:var(--bg);color:var(--ink);font-family:var(--f-en);font-weight:700;font-size:13px;line-height:1;cursor:pointer;vertical-align:2px}
+.tier__help:hover{background:var(--ink);color:var(--bg)}
