@@ -60,7 +60,7 @@ for (const m of MODELS) {
     if (!(m.bad || []).length) err(m, 'bad が空');
     if (!(m.songs || []).length) err(m, 'songs が空');
     if (!m.tempo) err(m, 'tempo がない');
-    if (!m.tone) err(m, 'tone がない');
+    // tone（音の印象）は今は表示しないので必須にしない
   }
   if (m.rank === 'B' && !isStr(m.catch)) err(m, 'B なのに catch が空');
   if (m.rank === 'C' && isStr(m.catch)) warn(m, 'C は catch を書かない決まり（一覧に出ない）');

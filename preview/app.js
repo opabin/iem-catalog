@@ -40,6 +40,8 @@
   const LIGHT_DETAIL = ['B'];
   // 音の印象（tone）は表示しない（好き・気になると内容が重なるため）。データは残しているので、true に戻せば再表示できる
   const SHOW_TONE = false;
+  // 検証ログ（log）も表示しない（評価の根拠は「比べるなら」と曲の聴きどころに移したため）。データは残している
+  const SHOW_LOG = false;
   // バンド紹介の辞書（data/artists.js）。読み込まれていなければ空として扱う
   const ARTIST_NOTE = typeof ARTISTS === 'object' ? ARTISTS : {};
   // プレビュー（アーティファクト）でだけ、B+ 以上の下書き（pending）も詳細を開ける。公開用の index.html では開かない
@@ -501,11 +503,11 @@
 
       ${songs ? `<section class="dsec songs"><h3 class="label">これで聴いてほしい</h3><ol class="songs__list">${songs}</ol></section>` : ''}
 
-      ${(m.related || []).length || m.setup || (m.log || []).length ? `<div class="dlg__lists">
+      ${(m.related || []).length || m.setup || (SHOW_LOG && (m.log || []).length) ? `<div class="dlg__lists">
         ${(m.related || []).length ? `<div><h3 class="label">比べるなら</h3><div class="vs" style="margin-top:12px">${m.related.map(relatedHtml).join('')}</div></div>` : ''}
         <div>
           ${m.setup ? `<h3 class="label">試聴環境</h3><p class="setup" style="margin-top:8px">${esc(m.setup)}</p>` : ''}
-          ${(m.log || []).length ? `<details class="log"><summary>検証ログ（リファレンス曲での比較）</summary><div class="log__body">${m.log.map(([h, t]) => `<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}</div></details>` : ''}
+          ${SHOW_LOG && (m.log || []).length ? `<details class="log"><summary>検証ログ（リファレンス曲での比較）</summary><div class="log__body">${m.log.map(([h, t]) => `<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}</div></details>` : ''}
         </div>
       </div>` : ''}
 
