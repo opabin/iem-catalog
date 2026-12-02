@@ -648,7 +648,10 @@ button.vs__item{cursor:pointer}
   /* 「はじめに」：中身が少し下りながらフェードで現れる／消える */
   .about[open] .about__body{animation:drop-in .22s ease-out}
   .about.is-closing .about__body{animation:lift-out .16s ease-in forwards}
+  /* 所持／ほしいの切り替え：新しい一覧がフェードで現れる */
+  .view-in{animation:view-in .24s ease-out}
 }
+@keyframes view-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes drop-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @keyframes lift-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-6px)}}
 @keyframes sheet-up{from{transform:translate(-50%,100%)}to{transform:translate(-50%,0)}}

@@ -760,8 +760,16 @@
   // ---------- 台帳の切り替え・ルーティング ----------
   function showLedger(which) {
     const wish = which === 'wish';
+    const show = wish ? $('#viewWish') : $('#viewOwned');
+    const switched = show.hidden; // 実際に切り替わるときだけ動かす（詳細の開閉などで呼ばれたときは何もしない）
     $('#viewOwned').hidden = wish;
     $('#viewWish').hidden = !wish;
+    if (switched && !reduceMotion()) {
+      show.classList.remove('view-in');
+      void show.offsetWidth; // アニメーションを最初からやり直す
+      show.classList.add('view-in');
+      show.addEventListener('animationend', () => show.classList.remove('view-in'), { once: true });
+    }
     $('#tabOwned').setAttribute('aria-selected', String(!wish));
     $('#tabWish').setAttribute('aria-selected', String(wish));
     if (wish) document.dispatchEvent(new Event('wishshown'));
