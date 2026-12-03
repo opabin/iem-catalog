@@ -539,7 +539,7 @@
 
       ${m.verdict ? `<section class="verdict"><h3 class="label">ひとことで言うと</h3><p><span>${verdictHtml(m.verdict)}</span></p></section>` : ''}
 
-      ${songs ? `<section class="dsec songs"><h3 class="label">これで聴いてほしい</h3><ol class="songs__list">${songs}</ol></section>` : ''}
+      ${songs ? `<section class="dsec songs"><h3 class="label">これで聴いてほしい</h3><p class="songs__note">カードを押すとYouTubeで開きます。動画によっては広告が入ることがあります。</p><ol class="songs__list">${songs}</ol></section>` : ''}
 
       ${(m.related || []).length || m.setup || (SHOW_LOG && (m.log || []).length) ? `<div class="dlg__lists">
         ${(m.related || []).length ? `<div><h3 class="label">比べるなら</h3><div class="vs" style="margin-top:12px">${m.related.map(relatedHtml).join('')}</div></div>` : ''}

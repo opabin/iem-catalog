@@ -576,6 +576,7 @@ button.vs__item{cursor:pointer}
 
 
 /* おすすめ曲：カード型（PC 2列・スマホ 1列） */
+.songs__note{margin-top:8px;font-size:13px;font-weight:500;color:var(--sub)}
 .songs__list{list-style:none;margin-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .song > a,.song > div{display:block;height:100%;border:4px solid var(--c);background:var(--bg);color:inherit;text-decoration:none}
 .song__head{padding:10px 14px;background:var(--bg);background:color-mix(in srgb,var(--c) 30%,var(--bg))}
