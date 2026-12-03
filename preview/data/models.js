@@ -120,7 +120,7 @@ const MODELS = [
     },
     songs:[
       ['Earthists - HYPERHELL','https://youtu.be/KWwGSCjXQy4',true,'忙しなく駆け回る煌びやかなギター＆シンセと、ボカロ楽曲のように矢継ぎ早な展開。'],
-      ['Darko US - Insects','https://youtu.be/J3xJ9cbOF_Y'],
+      ['Darko US - Insects','https://youtu.be/J3xJ9cbOF_Y',false,'神経を逆撫でる不穏な電子音と、エフェクトを用いて地の底まで落とすブレイクダウン。'],
       ['Electric Callboy - We Got The Moves','https://youtu.be/D1NdGBldg3w'],
       ['Veil Of Maya - Red Fur','https://youtu.be/_KEdxh2FdwI'],
     ],
