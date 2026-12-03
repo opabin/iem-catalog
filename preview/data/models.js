@@ -207,7 +207,7 @@ const MODELS = [
     },
     songs:[
       ['Nightwish - Ghost Love Score (Live)','https://youtu.be/JYjIlHWBAVo',true,'あまりに荘厳なオーケストラに力強いバンドサウンド、そして魂震わす歌姫渾身の歌唱。'],
-      ['Dark Tranquillity - Atoma','https://youtu.be/C_voh9WFbsM'],
+      ['Dark Tranquillity - Atoma','https://youtu.be/C_voh9WFbsM',false,'分厚くどっしりとしたバンドサウンドに漂う、メランコリーなシンセ。'],
       ['Sodom - Agent Orange','https://youtu.be/CjP2HZ4-5ps'],
       ['Manowar - Warriors of the World United','https://youtu.be/16M6ZDbZRUg'],
     ],
