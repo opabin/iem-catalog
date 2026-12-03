@@ -119,7 +119,7 @@ const MODELS = [
       stage:['広い音場', '見通しが良い', '音数が多くても崩れない分離'],
     },
     songs:[
-      ['Earthists - HYPERHELL','https://youtu.be/KWwGSCjXQy4',true],
+      ['Earthists - HYPERHELL','https://youtu.be/KWwGSCjXQy4',true,'忙しなく駆け回る煌びやかなギター＆シンセと、ボカロ楽曲のように矢継ぎ早な展開。'],
       ['Darko US - Insects','https://youtu.be/J3xJ9cbOF_Y'],
       ['Electric Callboy - We Got The Moves','https://youtu.be/D1NdGBldg3w'],
       ['Veil Of Maya - Red Fur','https://youtu.be/_KEdxh2FdwI'],
