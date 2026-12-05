@@ -244,7 +244,7 @@ const MODELS = [
       ['Forbidden - Through Eyes of Glass','https://youtu.be/CPufxljtQng',true,'ベイエリアクランチを体現するザックザクのリフと、超人Paul Bostaphのドラミングに支えられた疾走感。'],
       ['Pig Destroyer - Trojan Whore','https://youtu.be/I1NBcNaQpyA',false,'Scott Hullによる暴力的かつキャッチーなリフと、わずか95秒に濃縮された圧倒的疾走感。'],
       ['Entombed - Living Dead','https://youtu.be/zaUusanRC-M',false,'ジャンルの象徴たるHM-2のバズソーサウンドが生む、ジャリジャリしつつも重厚なリフ。'],
-      ['Mayhem - Funeral Fog','https://youtu.be/q5TiZO6Na_M'],
+      ['Mayhem - Funeral Fog','https://youtu.be/q5TiZO6Na_M',false,'人間味を感じさせない凍てついたトレモロリフと、破壊的ブラストが生む荒涼なる暗黒世界。'],
     ],
     setup:'SoundsGood Anthracite / Radius Deep Mount Zone / M5 Ultra（スイッチ：101）',
     related:[
