@@ -178,7 +178,7 @@ const MODELS = [
       ['Marduk - With Satan and Victorious Weapons','https://youtu.be/xoMwNR9U2i4',true,'全てを薙ぎ払い進み続けるブラストビートと、鋭く攻撃的なトレモロリフの応酬。'],
       ['Death - 1,000 Eyes','https://youtu.be/ViLWGP7cqbI',false,'Gene Hoglanによる重く正確無比なドラミングと、神経質かつ流暢なギタープレイ。R.I.P. Chuck Schuldiner.'],
       ['Megadeth - Peace Sells','https://youtu.be/rdEupVsL07E',false,'太くグルーヴィーに跳ねる象徴的なベースラインと、スラッシュらしからぬ変則的なリズム展開。'],
-      ['Voivod - Killing Technology','https://youtu.be/bAQj4r0fKPM',false,'往年SFのようなSEと、全編に渡り神経を逆撫でする不協和音リフによる狂気の世界観。R.I.P. Piggy.'],
+      ['Voivod - Killing Technology','https://youtu.be/bAQj4r0fKPM',false,'往年SFのようなSEと、全編に渡り神経を逆撫でする不協和音リフによる異形の世界観。R.I.P. Piggy.'],
     ],
     setup:'SoundsGood Doors / Velvet / M5 Ultra（スイッチ：1011）',
     related:[
@@ -244,7 +244,7 @@ const MODELS = [
       ['Forbidden - Through Eyes of Glass','https://youtu.be/CPufxljtQng',true,'ベイエリアクランチを体現するザックザクのリフと、超人Paul Bostaphのドラミングに支えられた疾走感。'],
       ['Pig Destroyer - Trojan Whore','https://youtu.be/I1NBcNaQpyA',false,'Scott Hullによる暴力的かつキャッチーなリフと、わずか95秒に濃縮された圧倒的疾走感。'],
       ['Entombed - Living Dead','https://youtu.be/zaUusanRC-M',false,'ジャンルの象徴たるHM-2のバズソーサウンドが生む、ジャリジャリしつつも重厚なリフ。'],
-      ['Mayhem - Funeral Fog','https://youtu.be/q5TiZO6Na_M',false,'人間味を感じさせない凍てついたトレモロリフと、破壊的ブラストが生む荒涼なる暗黒世界。'],
+      ['Mayhem - Funeral Fog','https://youtu.be/q5TiZO6Na_M',false,'人間味を感じさせない凍てついたトレモロリフと、破壊的ブラストが生む荒涼たる暗黒世界。'],
     ],
     setup:'SoundsGood Anthracite / Radius Deep Mount Zone / M5 Ultra（スイッチ：101）',
     related:[
