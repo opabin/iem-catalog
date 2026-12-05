@@ -241,7 +241,7 @@ const MODELS = [
       stage:['音は近い', '広さは普通〜やや狭め'],
     },
     songs:[
-      ['Forbidden - Through Eyes of Glass','https://youtu.be/CPufxljtQng',true],
+      ['Forbidden - Through Eyes of Glass','https://youtu.be/CPufxljtQng',true,'ベイエリアクランチを体現するザックザクのリフと、名手のドラミングに支えられた疾走感。'],
       ['Pig Destroyer - Trojan Whore','https://youtu.be/I1NBcNaQpyA'],
       ['Entombed - Living Dead','https://youtu.be/zaUusanRC-M'],
       ['Mayhem - Funeral Fog','https://youtu.be/q5TiZO6Na_M'],
