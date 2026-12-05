@@ -176,7 +176,7 @@ const MODELS = [
     },
     songs:[
       ['Marduk - With Satan and Victorious Weapons','https://youtu.be/xoMwNR9U2i4',true,'全てを薙ぎ払い進み続けるブラストビートと、鋭く攻撃的なトレモロリフの応酬。'],
-      ['Death - 1,000 Eyes','https://youtu.be/ViLWGP7cqbI',false,'Gene Hoglanによる重く正確無比なドラミングと、神経質かつ流暢なギタープレイ。'],
+      ['Death - 1,000 Eyes','https://youtu.be/ViLWGP7cqbI',false,'Gene Hoglanによる重く正確無比なドラミングと、神経質かつ流暢なギタープレイ。R.I.P. Chuck Schuldiner.'],
       ['Megadeth - Peace Sells','https://youtu.be/rdEupVsL07E'],
       ['Voivod - Killing Technology','https://youtu.be/bAQj4r0fKPM'],
     ],
