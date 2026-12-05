@@ -242,7 +242,7 @@ const MODELS = [
     },
     songs:[
       ['Forbidden - Through Eyes of Glass','https://youtu.be/CPufxljtQng',true,'ベイエリアクランチを体現するザックザクのリフと、超人Paul Bostaphのドラミングに支えられた疾走感。'],
-      ['Pig Destroyer - Trojan Whore','https://youtu.be/I1NBcNaQpyA'],
+      ['Pig Destroyer - Trojan Whore','https://youtu.be/I1NBcNaQpyA',false,'Scott Hullによる暴力的かつキャッチーなリフと、わずか95秒に濃縮された圧倒的疾走感。'],
       ['Entombed - Living Dead','https://youtu.be/zaUusanRC-M'],
       ['Mayhem - Funeral Fog','https://youtu.be/q5TiZO6Na_M'],
     ],
