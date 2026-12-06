@@ -237,6 +237,7 @@ a.lrow__link::after{content:'→';position:absolute;right:8px;top:50%;transform:
 /* C / D / 評価外 */
 .mini{list-style:none;columns:2;column-gap:40px;font-size:16px}
 .mini li{break-inside:avoid;margin-bottom:6px}
+.tier--D .mini{columns:1} /* D は理由の説明が長くなるので1カラムで読ませる */
 .mini b{font-family:var(--f-en);font-weight:600;font-size:16px;letter-spacing:.03em}
 .mini span{color:var(--sub);font-weight:500}
 .mini .mini__meta{margin-left:6px;font-size:14px}
