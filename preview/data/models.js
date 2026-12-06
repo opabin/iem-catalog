@@ -276,7 +276,7 @@ const MODELS = [
   },
   {"id": "shell", "brand": "TRN", "name": "Shell", "rank": "BM", "ev": "listened", "axis": [], "drivers": "3DD+1Planar", "catch": "物理的に重い強ドンシャリ", "genre": ""},
   {"id": "castor-bass", "brand": "KZ", "name": "Castor Bass", "rank": "BM", "axis": [], "drivers": "2DD", "catch": "イヤホン沼に沈めた張本人", "genre": ""},
-  {"id": "vibe-x", "brand": "KZ", "name": "Vibe X", "rank": "BM", "axis": [], "drivers": "1DD+1Vib", "catch": "鼓膜より先に頭蓋が揺れる", "genre": ""},
+  {"id": "vibe-x", "brand": "KZ", "name": "Vibe X", "rank": "BM", "axis": [], "drivers": "1DD+1Vib", "catch": "物理的に外耳を揺らす驚異の振動ユニット", "genre": ""},
   {"id": "wan-er-s-g-2-red-lion", "brand": "Tangzu", "name": "Wan'er S.G 2 Red Lion", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "婉児の低音マシマシ版", "genre": ""},
   {
     id:'arete', brand:'ZiiGaat', name:'Arete', rank:'B', axis:['atmosphere'], ev:'listened',
