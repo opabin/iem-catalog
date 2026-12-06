@@ -285,6 +285,7 @@ a.lrow__link::after{content:'→';position:absolute;right:8px;top:50%;transform:
 .dlg__photo{flex:1 1 480px;min-width:0;max-width:600px}
 .dlg__photo .ph{--ar:1}
 .dlg__info{flex:1 1 340px;min-width:0;display:flex;flex-direction:column}
+.dlg__hero--nophoto .dlg__info{max-width:720px} /* 写真がない機種（B の一部など）は、文字が横に伸びすぎないよう幅を抑える */
 .dlg__rankrow{display:flex;align-items:flex-end;gap:20px}
 .dlg__rank{font-family:var(--f-disp);font-weight:400;font-size:120px;line-height:.8;text-shadow:6px 6px 0 var(--rk,var(--power))}
 .dlg__rank.is-S{text-shadow:3px 3px 0 var(--power),6px 6px 0 var(--edge),9px 9px 0 var(--atmosphere),12px 12px 0 var(--none)}
@@ -543,6 +544,7 @@ button.vs__item{cursor:pointer}
   .dlg__photo .mat{--gap:10px}
   .zoom-btn{right:30px;bottom:30px;min-height:36px;padding:0 10px}
   .dlg__info{flex-basis:100%;padding-top:24px}
+  .dlg__hero--nophoto .dlg__info{padding-top:0}
   .dlg__rank{font-size:80px;text-shadow:4px 4px 0 var(--rk,var(--power))}
   .dlg__rank.is-S{text-shadow:2px 2px 0 var(--power),4px 4px 0 var(--edge),6px 6px 0 var(--atmosphere),8px 8px 0 var(--none)}
   .dlg__name{margin-top:22px;font-size:34px}

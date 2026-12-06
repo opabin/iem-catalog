@@ -504,9 +504,9 @@
         </div>
       </div>
 
-      <section class="dlg__hero">
-        <div class="dlg__photo" data-zoom>${matHtml(m, 'full', { dots: true, eager: true, sizes: '(max-width:720px) 100vw, 600px' })}
-          ${PHOTOS[m.id] ? `<button type="button" class="zoom-btn" data-zoom aria-label="写真を拡大して表示"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2H14v4.5M14 2l-5 5M6.5 14H2V9.5M2 14l5-5"/></svg><span>拡大</span></button>` : ''}</div>
+      <section class="dlg__hero${PHOTOS[m.id] ? '' : ' dlg__hero--nophoto'}">
+        ${PHOTOS[m.id] ? `<div class="dlg__photo" data-zoom>${matHtml(m, 'full', { dots: true, eager: true, sizes: '(max-width:720px) 100vw, 600px' })}
+          <button type="button" class="zoom-btn" data-zoom aria-label="写真を拡大して表示"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2H14v4.5M14 2l-5 5M6.5 14H2V9.5M2 14l5-5"/></svg><span>拡大</span></button></div>` : ''}
         <div class="dlg__info">
           <div class="dlg__rankrow">
             <div class="dlg__rank${m.rank === 'S' ? ' is-S' : ''}${r.label.length > 2 ? ' is-sm' : ''}" style="--rk:var(--${main || 'none'})">${r.label}</div>
