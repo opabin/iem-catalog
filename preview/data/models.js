@@ -290,10 +290,10 @@ const MODELS = [
   {
     id:'rumba', brand:'ZiiGaat', name:'RUMBA', rank:'B', axis:['power','atmosphere'], ev:'listened',
     drivers:'1DD',
-    catch:'重低音で踊るルンバ',
-    lead:'ZiiGaatのお手頃1DD。ミッドベースにピークのある丸く豊かな量感で、低価格ながら圧の機種の系譜に入る子。',
+    catch:'ほの暗いフロアで踊るルンバ',
+    lead:'ZiiGaatの1DD。ミッドベースにピークのある丸く豊かな量感に、ハイを抑えたほの暗い音色。',
     genre:'ドゥーム・ストーナー・グルーヴメタル',
-    verdict:'ブラストや疾走は任せられないけど、ミッドテンポのグルーヴと温かい雰囲気なら上々。**ゆったり重低音に揺られたい**時に。',
+    verdict:'ミッドテンポのグルーヴと、ほの暗く温かい空気ならお任せ。**ゆったり重低音に揺られたい**時に。',
   },
   {"id": "rinko", "brand": "SeeAudio", "name": "Rinko", "rank": "BM", "ev": "listened", "axis": [], "drivers": "1DD+1Planar", "catch": "ひと回り小さなミラーボール", "genre": ""},
   {"id": "conch-v12", "brand": "ivipQ", "name": "Conch V12", "rank": "BM", "axis": [], "drivers": "2DD+6BA", "catch": "大きなほら貝の厚い響き", "genre": ""},
