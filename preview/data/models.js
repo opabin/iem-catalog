@@ -160,7 +160,7 @@ const MODELS = [
     log:[],
   },
   {
-    id:'hydro', tempo:{ range:[3,5], best:4 }, brand:'CCA', name:'Hydro', rank:'BP', axis:['power','edge'], ev:'listened', photoPos:'50% 12%', photoZoom:1.25,
+    id:'hydro', tempo:{ range:[3,5], best:5 }, brand:'CCA', name:'Hydro', rank:'BP', axis:['edge','power'], ev:'listened', photoPos:'50% 12%', photoZoom:1.25,
     drivers:'2DD+8BA', spec:'2DD+8BA',
     catch:'鋭い刃を振りかざす突撃兵',
     lead:'KZ・CCA到達点の一つ。8mmと7mmの異形2DDに8BAを載せたマシマシ10ドライバー機。',
