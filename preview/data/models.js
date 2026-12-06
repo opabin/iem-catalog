@@ -232,7 +232,7 @@ const MODELS = [
     genre:'スラッシュ・シンフォニック・プログレ',
     verdict:'暴力やグルーヴは出せないけど、速弾きもシンフォも変則スラッシュも軽快に捌く。メインの畑から**ちょっと寄り道**する時の相棒。',
   },
-  {"id": "halcyon", "brand": "Kiwi Ears", "name": "Halcyon", "rank": "BM", "axis": [], "drivers": "1DD+3BA+1MEMS", "catch": "爽やか細マッチョ", "genre": ""},
+  {"id": "halcyon", "brand": "Kiwi Ears", "name": "Halcyon", "rank": "BM", "axis": [], "drivers": "1DD+3BA+1MEMS", "catch": "MEMS搭載の爽やか細マッチョ", "genre": ""},
   {"id": "ember", "brand": "Kiwi Ears", "name": "Ember（× ふぐみかん）", "rank": "BM", "ev": "listened", "axis": [], "drivers": "2DD+4BA", "catch": "音源ひとつで化ける電子音の申し子", "genre": "", "setup": "SoundsGood Melvillei / Eloit Velvet / M5 Ultra"},
   {"id": "wuzetian-legend", "brand": "Tangzu", "name": "武則天 Legend", "rank": "BM", "ev": "listened", "axis": [], "drivers": "2Planar", "catch": "線の細い派手好きな女帝", "genre": ""},
   {
