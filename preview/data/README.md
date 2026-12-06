@@ -166,6 +166,7 @@ songs: [
 | `ZiiGaat` | `Ziigaat` |
 | `ARTPICAL` | `Artpical` |
 | `NICEHCK` | `NiceHCK` |
+| `Harmonic Empire` | `Tangzu`（サブブランドでも Harmonic Empire で登録） |
 
 新しいメーカーが出てきたら、この表に追記する。
 
