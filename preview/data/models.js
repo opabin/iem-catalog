@@ -228,7 +228,7 @@ const MODELS = [
     id:'bravery-rb-ed', brand:'SeeAudio', name:'Bravery RB Ed.', rank:'B', axis:['edge'], ev:'listened',
     drivers:'4BA',
     catch:'幾度となく姿を変えたフルBA機の代名詞',
-    lead:'SeeAudioのフルBA機。量感は控えめで、キレと分離とスピードで聴かせる軽量級。',
+    lead:'SeeAudioのフルBA機。量感より、キレと分離で聴かせる軽量級。',
     genre:'スラッシュ・シンフォニック・プログレ',
     verdict:'暴力やグルーヴは出せないけど、速弾きもシンフォも変則スラッシュも軽快に捌く。メインの畑から**ちょっと寄り道**する時の相棒。',
   },
