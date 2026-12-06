@@ -268,7 +268,7 @@ const MODELS = [
   {
     id:'canon-pro', brand:'Yanyin', name:'Canon Pro', rank:'B', axis:['edge','atmosphere'], ev:'listened',
     drivers:'1DD+6BA',
-    catch:'やんちゃを卒業した優等生',
+    catch:'大人になった鉄砲玉',
     lead:'YanyinのCanon兄弟の上位機。初代ほど荒ぶらない代わりに、残響感や女性ヴォーカルの繊細さを手に入れた。',
     genre:'正統派・プログレ・メロスピ',
     verdict:'何かに特化したわけではないが、あらゆる場面に対応する優等生。困った時の**保険の一本**。',
