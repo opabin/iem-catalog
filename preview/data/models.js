@@ -266,7 +266,7 @@ const MODELS = [
     log:[],
   },
   {"id": "canon-pro", "pending": true, "brand": "Yanyin", "name": "Canon Pro", "rank": "B", "axis": [], "drivers": "1DD+6BA", "catch": "やんちゃを卒業した優等生", "genre": ""},
-  {"id": "shell", "pending": true, "brand": "TRN", "name": "Shell", "rank": "B", "axis": [], "drivers": "3DD+1Planar", "catch": "物理的に重い強ドンシャリ", "genre": ""},
+  {"id": "shell", "brand": "TRN", "name": "Shell", "rank": "BM", "ev": "listened", "axis": [], "drivers": "3DD+1Planar", "catch": "物理的に重い強ドンシャリ", "genre": ""},
   {"id": "castor-bass", "brand": "KZ", "name": "Castor Bass", "rank": "BM", "axis": [], "drivers": "2DD", "catch": "イヤホン沼に沈めた張本人", "genre": ""},
   {"id": "vibe-x", "brand": "KZ", "name": "Vibe X", "rank": "BM", "axis": [], "drivers": "1DD+1Vib", "catch": "鼓膜より先に頭蓋が揺れる", "genre": ""},
   {"id": "wan-er-s-g-2-red-lion", "brand": "Tangzu", "name": "Wan'er S.G 2 Red Lion", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "婉児の低音マシマシ版", "genre": ""},
