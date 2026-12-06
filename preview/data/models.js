@@ -92,7 +92,7 @@ const MODELS = [
       ['明日の叙景 - 歌姫とそこにあれ','https://youtu.be/uW_ZR35oL80',true,'夏を思わせる眩しいギターの調べと、クライマックスで静から動へ転じる開放感。'],
       ['Deafheaven - Dream House','https://youtu.be/RWyVhIBmdGw',false,'温かく包み込むトレモロリフによる多幸感と、クリーントーンが生む夢心地の空間。'],
       ['Pain Of Salvation - Dryad of the Woods','https://youtu.be/ByQ1GEdUZP0',false,'どこか懐かしさを感じる澄んだギターやピアノの音色と、感情へ訴求するバンドアンサンブル。'],
-      ['Yes - Siberian Khatru','https://youtu.be/fM6Vi3fP-vs',false,'太くも軽やかに跳ねるChris Squireのベースと、Steve Howeのあまりにエモーショナルなギターソロ。'],
+      ['Yes - Siberian Khatru','https://youtu.be/fM6Vi3fP-vs',false,'太くも軽やかに跳ねるベースと、Steve Howeのあまりにエモーショナルなギターソロ。'],
     ],
     setup:'NiceHCK 5ASakura / Eloit Velvet Wide Bore / M5 Ultra',
     related:[
@@ -350,8 +350,8 @@ const MODELS = [
     },
     songs:[
       ['Anaal Nathrakh - In the Constellation of the Black Widow','https://youtu.be/eqx_IPPM_YE',true,'打ち込みによる暴力的なブラストの洪水と非人間的な叫び、それに相反する荘厳なコーラス。'],
-      ['Crown Magnetar - Godkiller','https://youtu.be/KGOuQh6co3g',false,'高速ブラストから急落するブレイクダウンの致死的圧力。'],
-      ['Alex Terrible - BFG Division (Doom)','https://youtu.be/ak8-Mpb54JM',false,'インダストリアルな不穏さと重圧。そこに乗る獣の咆哮。'],
+      ['Crown Magnetar - Godkiller','https://youtu.be/KGOuQh6co3g',false,'息つく間もない高速ブラストから奈落へ急落する、ブレイクダウンの致死的圧力。'],
+      ['Alex Terrible - BFG Division (Doom)','https://youtu.be/ak8-Mpb54JM',false,'戦場を思わせるインダストリアルな不穏さと重圧、その上で轟く人ならざる獣の咆哮。'],
       ['Sanguisugabogg - Abhorrent Contraception','https://youtu.be/moaTy4vQ2BY',false,'腐臭のするスラムリフと不協和音の坩堝。汚泥のようなガテラルの底で、キックが容赦なく頭を殴りつける。'],
     ],
     setup:'SoundsGood Nyx / Eletech BAROQUE / M5 Ultra',
@@ -386,8 +386,8 @@ const MODELS = [
     songs:[
       ['Thousand Eyes - One Thousand Eyes','https://youtu.be/A7rWTwgdW2s',true,'フック満載の爆走デスラッシュから繋がる、感情むき出しのギターソロ。'],
       ['At The Gates - Blinded By Fear','https://youtu.be/nCtjAmtIGf0',false,'泣き叫ぶ咆哮と共に、爆走するリフとドラム。R.I.P. Tomas Lindberg.'],
-      ['Testament - Over The Wall','https://youtu.be/V8Hr6S_uzCw',false,'ベイエリアの名手たちによる、分厚くクランチーなリフが壁となり押し寄せる。'],
-      ['All That Remains - This Calling','https://youtu.be/raRHUG0PkQU',false,'こもりやすい刻みも分厚いまま抜け、スクリームとクリーンがエモく切り替わる。'],
+      ['Testament - Over The Wall','https://youtu.be/V8Hr6S_uzCw',false,'ベイエリアの名手たちが築く、壁となって押し寄せる分厚くクランチーなリフ。'],
+      ['All That Remains - This Calling','https://youtu.be/raRHUG0PkQU',false,'こもりやすい刻みも分厚いまま抜ける音像と、エモく切り替わるスクリームとクリーン。'],
     ],
     setup:'TRKAPLST Ink / M5 Ultra（vol70で十分）',
     related:[
@@ -422,7 +422,7 @@ const MODELS = [
     },
     songs:[
       ['Spiritbox - Circle With Me','https://youtube.com/watch?v=I0WzT0OJ-E0',true,'潰れずに共存する、重く分厚い音の壁と気だるく神秘的な歌声。'],
-      ['Bloodywood - Gaddaar','https://youtube.com/watch?v=7iKjSCTxke8',false,'ドールが刻むインドの熱気を、重く締まったグルーヴで押し出す。'],
+      ['Bloodywood - Gaddaar','https://youtube.com/watch?v=7iKjSCTxke8',false,'ドールが刻むインドの熱気と、それを押し出す重く締まったグルーヴ。'],
       ['Opeth - The Grand Conjuration','https://youtu.be/AY5LRReFYus',false,'重く踏み込むツーバスと沈むリフ、崩れないゴシックで耽美な空気。'],
       ['Korn - Freak On A Leash','https://youtu.be/jRGrNDV2mKc',false,'7弦ダウンチューンのリフの底で、どこまでも沈み込む極太ベース。'],
     ],
@@ -458,7 +458,7 @@ const MODELS = [
     },
     songs:[
       ['Shining - Ytterligare Ett Steg Närmare Total Jävla Utfrysning','https://youtu.be/SPOTvY95vLE',true,'陰鬱で悲壮な弦楽器の重圧と、鼓膜をつんざくGhoulの痛哭。'],
-      ['人間椅子 - 相剋の家','https://youtu.be/HSOiae-xkEA',false,'和嶋・鈴木両名による激重極太酩酊リフが生む、閉塞感と圧迫感、そして無常感。'],
+      ['人間椅子 - 相剋の家','https://youtu.be/HSOiae-xkEA',false,'ギターとベースが絡み合う激重極太酩酊リフが生む、閉塞感と圧迫感、そして無常感。'],
       ['Eyehategod - Blank','https://youtu.be/SqSKTUJvFIE',false,'ブルース由来の汚く重い泥濘リフと、キック・タム回しから生まれるグルーヴ感。'],
       ['Sunn O))) - Aghartha','https://youtu.be/T5P7bo5hKgQ',false,'リズムもメロディも捨て去り、持続する低音だけが支配する暗黒重圧空間。'],
     ],
