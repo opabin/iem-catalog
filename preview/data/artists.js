@@ -3,7 +3,7 @@
 // 書いていないバンドは何も出ない。知名度の低いバンドから少しずつ足していく。
 const ARTISTS = {
   'Anaal Nathrakh': 'イギリスが生んだハイパーブラスト発狂ブラック',
-  'Crown Magnetar': 'ブルータルで正確無比なコロラドの重戦車',
+  'Crown Magnetar': '星の死骸が放つ磁力のごとく、抗えない重圧で叩き潰すコロラドの暗黒天体',
   'Alex Terrible': 'Slaughter to Prevailの顔となる野獣系ムツゴロウさん',
   'Sanguisugabogg': 'まとわりつく重圧のオハイオ産B級ホラースラミングデス',
   'Thousand Eyes': '国内屈指の実力派メロデス/デスラッシュバンド',
