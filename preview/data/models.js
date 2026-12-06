@@ -234,7 +234,7 @@ const MODELS = [
   },
   {"id": "halcyon", "brand": "Kiwi Ears", "name": "Halcyon", "rank": "BM", "axis": [], "drivers": "1DD+3BA+1MEMS", "catch": "MEMS搭載の爽やか細マッチョ", "genre": ""},
   {"id": "ember", "brand": "Kiwi Ears", "name": "Ember（× ふぐみかん）", "rank": "BM", "ev": "listened", "axis": [], "drivers": "2DD+4BA", "catch": "音源ひとつで化ける有名レビュアーの性癖", "genre": "", "setup": "SoundsGood Melvillei / Eloit Velvet / M5 Ultra"},
-  {"id": "wuzetian-legend", "brand": "Tangzu", "name": "武則天 Legend", "rank": "BM", "ev": "listened", "axis": [], "drivers": "2Planar", "catch": "線の細い派手好きな女帝", "genre": ""},
+  {"id": "wuzetian-legend", "brand": "Tangzu", "name": "武則天 Legend", "rank": "BM", "ev": "listened", "axis": [], "drivers": "2Planar", "catch": "ハイが刺さる派手好きで神経質な細身の女帝", "genre": ""},
   {
     id:'canon', tempo:{ range:[3,5], best:5 }, brand:'Yanyin', name:'Canon', rank:'BP', axis:['edge'], ev:'listened',
     drivers:'1DD+4BA', spec:'1DD+4BA / 10Ω / 108dB',
