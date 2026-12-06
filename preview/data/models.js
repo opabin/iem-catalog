@@ -323,7 +323,7 @@ const MODELS = [
   {"id": "xue-tao-ae-101", "brand": "Tangzu", "name": "Xue Tao AE-101", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
   {"id": "wan-er-s-g-2", "brand": "Tangzu", "name": "Wan'er S.G 2", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
   {"id": "edx-pro", "brand": "KZ", "name": "EDX Pro", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
-  {"id": "yuxuanji", "brand": "Tangzu", "name": "魚玄機", "rank": "D", "axis": [], "drivers": "1DD", "catch": "風通しが良すぎて何を聴いてもスカスカ", "genre": ""},
+  {"id": "yuxuanji", "brand": "Tangzu", "name": "魚玄機", "rank": "D", "axis": [], "drivers": "1DD", "catch": "あばら家に住む女流詩人", "genre": ""},
   {"id": "s08", "brand": "Letshuoer", "name": "S08", "rank": "X", "axis": [], "drivers": "1Planar", "catch": "装着感が合わず評価外", "genre": ""},
   {"id": "aurora-ultra", "brand": "RoseSelsa", "name": "Aurora Ultra", "rank": "X", "axis": [], "drivers": "1DD+1Planar", "catch": "装着感が合わず評価外", "genre": ""},
 
