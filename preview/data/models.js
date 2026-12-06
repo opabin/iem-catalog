@@ -236,7 +236,7 @@ const MODELS = [
   {"id": "ember", "brand": "Kiwi Ears", "name": "Ember（× ふぐみかん）", "rank": "BM", "ev": "listened", "axis": [], "drivers": "2DD+4BA", "catch": "音源ひとつで化ける有名レビュアーの性癖", "genre": "", "setup": "SoundsGood Melvillei / Eloit Velvet / M5 Ultra"},
   {"id": "wuzetian-legend", "brand": "Tangzu", "name": "武則天 Legend", "rank": "BM", "ev": "listened", "axis": [], "drivers": "2Planar", "catch": "線の細い派手好きで神経質な女帝", "genre": ""},
   {
-    id:'canon', tempo:{ range:[3,5], best:5 }, brand:'Yanyin', name:'Canon', rank:'BP', axis:['edge'], ev:'listened', photoPos:'45% 4%', photoZoom:1.3,
+    id:'canon', tempo:{ range:[3,5], best:5 }, brand:'Yanyin', name:'Canon', rank:'BP', axis:['edge'], ev:'listened', photoPos:'45% 65%', photoZoom:1.4,
     drivers:'1DD+4BA', spec:'1DD+4BA / 10Ω / 108dB',
     catch:'荒野に放たれた鉄砲玉',
     lead:'Yanyinの初代Canon。スイッチは101固定。走ってる姿が似合う子。',
