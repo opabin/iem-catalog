@@ -271,7 +271,7 @@ const MODELS = [
     catch:'やんちゃを卒業した優等生',
     lead:'YanyinのCanon兄弟の上位機。初代ほど荒ぶらない代わりに、残響感や女性ヴォーカルの繊細さを手に入れた。',
     genre:'正統派・プログレ・メロスピ',
-    verdict:'ハマる曲で鳥肌、とはいかないけど、外すこともない。何を聴くか決まらない日の**保険の一本**。',
+    verdict:'何かに特化したわけではないが、あらゆる場面に対応する優等生。困った時の**保険の一本**。',
     setup:'スイッチ：10',
   },
   {"id": "shell", "brand": "TRN", "name": "Shell", "rank": "BM", "ev": "listened", "axis": [], "drivers": "3DD+1Planar", "catch": "物理的に重い強ドンシャリ", "genre": ""},
