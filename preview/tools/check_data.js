@@ -64,6 +64,7 @@ for (const m of MODELS) {
   }
   if ((m.rank === 'B' || m.rank === 'BM') && !isStr(m.catch)) err(m, `${m.rank === 'BM' ? 'B-' : 'B'} なのに catch が空`);
   if (m.rank === 'C' && isStr(m.catch)) warn(m, 'C は catch を書かない決まり（一覧に出ない）');
+  if (isStr(m.catch) && /[、。]/.test(m.catch)) warn(m, `catch に句読点がある（体言止め・句読点なしの決まり）：${m.catch}`);
   if ((m.rank === 'D' || m.rank === 'X') && !isStr(m.catch)) err(m, `${m.rank} は理由のひとこと（catch）が必要`);
   if (['BM', 'C', 'D', 'X'].includes(m.rank) && m.pending) warn(m, `${m.rank === 'BM' ? 'B-' : m.rank} に pending は付けない決まり`);
   for (const k of ['catch', 'lead', 'verdict', 'genre', 'setup']) {
