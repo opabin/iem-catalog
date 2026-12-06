@@ -22,7 +22,7 @@ const warns = [];
 const err = (m, msg) => errors.push(`${m ? m.id || m.name : '-'}: ${msg}`);
 const warn = (m, msg) => warns.push(`${m ? m.id || m.name : '-'}: ${msg}`);
 
-const RANKS = ['S', 'A', 'BP', 'B', 'C', 'D', 'X'];
+const RANKS = ['S', 'A', 'BP', 'B', 'BM', 'C', 'D', 'X'];
 const FULL = ['S', 'A', 'BP'];
 const ROLES = ['power', 'edge', 'atmosphere'];
 const KEYS = new Set(['id', 'pending', 'brand', 'name', 'rank', 'axis', 'ev', 'photoPos', 'photoZoom', 'photoDim',
@@ -62,10 +62,10 @@ for (const m of MODELS) {
     if (!m.tempo) err(m, 'tempo がない');
     // tone（音の印象）は今は表示しないので必須にしない
   }
-  if (m.rank === 'B' && !isStr(m.catch)) err(m, 'B なのに catch が空');
+  if ((m.rank === 'B' || m.rank === 'BM') && !isStr(m.catch)) err(m, `${m.rank === 'BM' ? 'B-' : 'B'} なのに catch が空`);
   if (m.rank === 'C' && isStr(m.catch)) warn(m, 'C は catch を書かない決まり（一覧に出ない）');
   if ((m.rank === 'D' || m.rank === 'X') && !isStr(m.catch)) err(m, `${m.rank} は理由のひとこと（catch）が必要`);
-  if (['C', 'D', 'X'].includes(m.rank) && m.pending) warn(m, `${m.rank} に pending は付けない決まり`);
+  if (['BM', 'C', 'D', 'X'].includes(m.rank) && m.pending) warn(m, `${m.rank === 'BM' ? 'B-' : m.rank} に pending は付けない決まり`);
   for (const k of ['catch', 'lead', 'verdict', 'genre', 'setup']) {
     if (isStr(m[k]) && /TODO/.test(m[k]) && !m.pending) err(m, `${k} に TODO が残っている`);
   }
@@ -152,7 +152,7 @@ for (const w of WISHLIST) {
 }
 
 // ---- 結果 ----
-const counts = RANKS.map(r => `${r === 'BP' ? 'B+' : r === 'X' ? '評価外' : r}:${MODELS.filter(m => m.rank === r).length}`).join(' ');
+const counts = RANKS.map(r => `${r === 'BP' ? 'B+' : r === 'BM' ? 'B-' : r === 'X' ? '評価外' : r}:${MODELS.filter(m => m.rank === r).length}`).join(' ');
 console.log(`所持 ${MODELS.length} 機種（${counts}）／欲しいもの ${WISHLIST.length} 機種`);
 if (errors.length) { console.log(`\n■ エラー ${errors.length} 件`); errors.forEach(e => console.log('  - ' + e)); }
 if (warns.length) { console.log(`\n■ 注意 ${warns.length} 件`); warns.forEach(e => console.log('  - ' + e)); }

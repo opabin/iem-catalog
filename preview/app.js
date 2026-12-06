@@ -11,6 +11,7 @@
     { key: 'A',  label: 'A',    desc: 'その役割で手持ちの1番手', view: 'card' },
     { key: 'BP', label: 'B+',   desc: 'ヘビロテではないが、すぐ手が届く位置', view: 'card' },
     { key: 'B',  label: 'B',    desc: '良好。出番は少なめ', view: 'ledger' },
+    { key: 'BM', label: 'B-',   desc: '良好だが、手持ちの他の子で足りている', view: 'ledger' },
     { key: 'C',  label: 'C',    desc: '聴けるが、あえて選ぶ理由がない', view: 'mini' },
     { key: 'D',  label: 'D',    desc: '好みから明確に外れる', view: 'mini' },
     { key: 'X',  label: '評価外', desc: '装着感が合わず、音を評価できない', view: 'mini' }
@@ -34,8 +35,8 @@
   const byId = Object.fromEntries(MODELS.map(m => [m.id, m]));
   const rankOf = k => RANKS.find(r => r.key === k);
   const roleOf = m => (m.axis || []).slice(0, 2); // 役割は最大2つ（主→副）
-  // C・D・評価外は詳細を作らない（一覧の一言で完結）。B は簡易版の詳細、B+ 以上はフルの詳細
-  const NO_DETAIL = ['C', 'D', 'X'];
+  // B-・C・D・評価外は詳細を作らない（一覧の一言で完結）。B は簡易版の詳細、B+ 以上はフルの詳細
+  const NO_DETAIL = ['BM', 'C', 'D', 'X'];
   const LIGHT_DETAIL = ['B'];
   // 音の印象（tone）は表示しない（好き・気になると内容が重なるため）。データは残しているので、true に戻せば再表示できる
   const SHOW_TONE = false;

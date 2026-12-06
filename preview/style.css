@@ -154,6 +154,7 @@ h3.label{margin-bottom:14px}
 .tier__rank{font-family:var(--f-disp);font-weight:400;font-size:120px;line-height:.8;text-shadow:5px 5px 0 var(--rk,var(--power))}
 .tier--S .tier__rank{text-shadow:3px 3px 0 var(--power),6px 6px 0 var(--edge),9px 9px 0 var(--atmosphere),12px 12px 0 var(--none)}
 .tier--BP .tier__rank,.tier--B .tier__rank{font-size:88px}
+.tier--BM .tier__rank{font-size:72px;text-shadow:4px 4px 0 var(--none)}
 .tier--C .tier__rank,.tier--D .tier__rank{font-size:56px;text-shadow:3px 3px 0 var(--none)}
 .tier--X .tier__rank{font-family:var(--f-jp);font-weight:900;font-size:28px;line-height:1;text-shadow:none}
 .tier__desc{font-weight:700;font-size:16px}
@@ -463,6 +464,7 @@ button.vs__item{cursor:pointer}
   .tier__rank{font-size:72px;text-shadow:4px 4px 0 var(--rk,var(--power))}
   .tier--S .tier__rank{text-shadow:2px 2px 0 var(--power),4px 4px 0 var(--edge),6px 6px 0 var(--atmosphere),8px 8px 0 var(--none)}
   .tier--BP .tier__rank,.tier--B .tier__rank{font-size:56px;text-shadow:3px 3px 0 var(--rk)}
+  .tier--BM .tier__rank{font-size:48px;text-shadow:3px 3px 0 var(--none)}
   .tier--C .tier__rank,.tier--D .tier__rank{font-size:40px}
   .tier__desc{font-size:15px}
 
