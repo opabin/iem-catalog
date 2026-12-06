@@ -13,7 +13,7 @@ const MODELS = [
           '低域がこれだけ多いのに、音の見通しは意外と良い',
           'ヴォーカルも分厚い壁に埋もれず、ちゃんと存在感を主張してくる',
           '音の厚みと音場の広さのおかげで、シンフォゴシックも意外と◯'],
-    bad:['キックの切れは並で、細かく音数の多い曲だとややもたつきがち',
+    bad:['キックのキレは並で、細かく音数の多い曲だとややもたつきがち',
          '曲によってはベースがギターのボトムに滲む',
          '繊細な表現や分析的な聴き方は兄弟のCincotresに任せた方が良いかも'],
     verdict:'例えるなら**山のフドウ**。大きく優しく力持ち！でもパワー系！',
@@ -65,6 +65,7 @@ const MODELS = [
     related:[
       ['doscinco','包み込む力のDoscinco、切り分ける技のCincotres'],
       ['estrella','華やかさと見通しのEstrella、冷たく精密なCincotres'],
+      ['gabriel','冷たく精密なCincotres、元気で立体的なGabriel'],
     ],
     log:[],
   },
@@ -96,6 +97,7 @@ const MODELS = [
     setup:'NiceHCK 5ASakura / Velvet Wide Bore / M5 Ultra',
     related:[
       ['gabriel','温かみと残響のLuna、元気で立体的なGabriel'],
+      ['himalaya','温かみと残響のLuna、広さと力強さのHimalaya'],
     ],
     log:[],
   },
@@ -183,6 +185,7 @@ const MODELS = [
     setup:'SoundsGood Doors / Velvet / M5 Ultra（スイッチ：1011）',
     related:[
       ['estrella','広さと歌のEstrella、近さと厚みのHydro'],
+      ['canon','近さと厚みのHydro、勢いと荒削りのCanon'],
     ],
     log:[],
   },
@@ -196,13 +199,12 @@ const MODELS = [
           'それでいてスピード感も忘れないキック',
           '壮大で荘厳なシンフォニックサウンドへの対応力'],
     bad:['割と万能寄りで、特化機ほどの面白みはない',
-         '物理的に長時間の装着は厳しい',
          'アリエク福袋の常連なのは如何なものか'],
-    fit:'金属筐体でやや重め。冬場は装着時にヒヤッとする',
+    fit:'金属筐体でやや重く、長時間の装着は厳しい。冬場は装着時にヒヤッとする',
     verdict:'強く、広く、どこまでも見通せる雪の連峰。壮大さに浸りたいなら、**世界の屋根**へ登りませんか？',
     tone:{
       low:['胴鳴り感と締まりのあるキック', '太くグルーヴを感じるベースライン', '力強いタム'],
-      mid:['厚みと切れを両立したギター', '明瞭なヴォーカル', '広大なシンセ'],
+      mid:['厚みとキレを両立したギター', '明瞭なヴォーカル', '広大なシンセ'],
       stage:['箱というよりホールのような音場', '1DDなのに良好な分離感'],
     },
     songs:[
@@ -215,6 +217,7 @@ const MODELS = [
     related:[
       ['lucifer','熱さと刺激のLucifer、広さと力強さのHimalaya'],
       ['canon','広さと力強さのHimalaya、勢いと荒削りのCanon'],
+      ['luna','温かみと残響のLuna、広さと力強さのHimalaya'],
     ],
     log:[],
   },
@@ -222,7 +225,7 @@ const MODELS = [
     id:'bravery-rb-ed', brand:'SeeAudio', name:'Bravery RB Ed.', rank:'B', axis:['edge'], ev:'listened',
     drivers:'4BA',
     catch:'BAらしい、軽くて素直な鳴り',
-    lead:'SeeAudioのフルBA機。量感は控えめで、切れと分離とスピードで聴かせる軽量級。',
+    lead:'SeeAudioのフルBA機。量感は控えめで、キレと分離とスピードで聴かせる軽量級。',
     genre:'スラッシュ・シンフォニック・プログレ',
     verdict:'暴力やグルーヴは出せないけど、速弾きもシンフォも変則スラッシュも軽快に捌く。メインの畑から**ちょっと寄り道**する時の相棒。',
   },
@@ -256,11 +259,12 @@ const MODELS = [
     setup:'SoundsGood Anthracite / Radius Deep Mount Zone / M5 Ultra（スイッチ：101）',
     related:[
       ['himalaya','広さと力強さのHimalaya、勢いと荒削りのCanon'],
+      ['hydro','近さと厚みのHydro、勢いと荒削りのCanon'],
     ],
     log:[],
   },
   {"id": "canon-pro", "pending": true, "brand": "Yanyin", "name": "Canon Pro", "rank": "B", "axis": [], "drivers": "1DD+6BA", "catch": "やんちゃを卒業した優等生", "genre": ""},
-  {"id": "shell", "pending": true, "brand": "TRN", "name": "Shell", "rank": "B", "axis": [], "drivers": "3DD+1Pla", "catch": "物理的に重い強ドンシャリ", "genre": ""},
+  {"id": "shell", "pending": true, "brand": "TRN", "name": "Shell", "rank": "B", "axis": [], "drivers": "3DD+1Planar", "catch": "物理的に重い強ドンシャリ", "genre": ""},
   {"id": "castor-bass", "pending": true, "brand": "KZ", "name": "Castor Bass", "rank": "B", "axis": [], "drivers": "2DD", "catch": "イヤホン沼に沈めた張本人", "genre": ""},
   {"id": "vibe-x", "pending": true, "brand": "KZ", "name": "Vibe X", "rank": "B", "axis": [], "drivers": "1DD+1Vib", "catch": "鼓膜より先に頭蓋が揺れる", "genre": ""},
   {"id": "wan-er-s-g-2-red-lion", "pending": true, "brand": "Tangzu", "name": "Wan'er S.G 2 Red Lion", "rank": "B", "axis": [], "drivers": "1DD", "catch": "婉児の低音マシマシ版", "genre": ""},
@@ -270,7 +274,7 @@ const MODELS = [
     catch:'バランスは良いが、熱量は控えめ',
     lead:'ZiiGaatのゲーミング寄りハイブリッド。狭く密な音場で、ミックスの音量差を盛らずにそのまま出す、しっとり湿り気のある子。',
     genre:'ポストブラック・ゴシック・ブラック',
-    verdict:'派手な機種の直後だと地味に聴こえるけど、単体でじっくり聴くと真価が出る。雰囲気ものに**腰を据えて浸る**時の一本。',
+    verdict:'派手な機種の直後だと地味に聴こえるけど、単体でじっくり聴くと真価が出る。雰囲気ものを**腰を据えて味わう**時の一本。',
   },
   {"id": "nuo", "brand": "ZiiGaat", "name": "Nuo", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
   {
@@ -279,9 +283,9 @@ const MODELS = [
     catch:'重低音で踊るルンバ',
     lead:'ZiiGaatのお手頃1DD。ミッドベースにピークのある丸く豊かな量感で、低価格ながら圧の機種の系譜に入る子。',
     genre:'ドゥーム・ストーナー・グルーヴメタル',
-    verdict:'ブラストや疾走は任せられないけど、ミッドテンポのグルーヴと温かい雰囲気なら上々。**手軽に重低音に浸りたい**時に。',
+    verdict:'ブラストや疾走は任せられないけど、ミッドテンポのグルーヴと温かい雰囲気なら上々。**ゆったり重低音に揺られたい**時に。',
   },
-  {"id": "rinko", "pending": true, "brand": "SeeAudio", "name": "Rinko", "rank": "B", "axis": [], "drivers": "1DD+1Pla", "catch": "歌声をのみ込むサブウーファー", "genre": ""},
+  {"id": "rinko", "pending": true, "brand": "SeeAudio", "name": "Rinko", "rank": "B", "axis": [], "drivers": "1DD+1Planar", "catch": "歌声をのみ込むサブウーファー", "genre": ""},
   {"id": "conch-v12", "pending": true, "brand": "ivipQ", "name": "Conch V12", "rank": "B", "axis": [], "drivers": "2DD+6BA", "catch": "大きなほら貝の厚い響き", "genre": ""},
   {"id": "athena", "pending": true, "brand": "TFZ", "name": "Athena", "rank": "B", "axis": [], "drivers": "1DD", "catch": "上品にまとまっていて、メタルには大人しい", "genre": ""},
   {"id": "yaksha", "pending": true, "brand": "Kinera Celest", "name": "Yaksha", "rank": "B", "axis": [], "drivers": "2DD+1BA+1MPD", "catch": "牙を隠したV字の夜叉", "genre": ""},
@@ -304,7 +308,7 @@ const MODELS = [
   {"id": "edx-pro", "brand": "KZ", "name": "EDX Pro", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
   {"id": "yuxuanji", "brand": "Tangzu", "name": "魚玄機", "rank": "D", "axis": [], "drivers": "1DD", "catch": "風通しが良すぎて何を聴いてもスカスカ", "genre": ""},
   {"id": "s08", "brand": "Letshuoer", "name": "S08", "rank": "X", "axis": [], "drivers": "1Planar", "catch": "装着感が合わず評価外", "genre": ""},
-  {"id": "aurora-ultra", "brand": "RoseSelsa", "name": "Aurora Ultra", "rank": "X", "axis": [], "drivers": "1DD+1Pla", "catch": "装着感が合わず評価外", "genre": ""},
+  {"id": "aurora-ultra", "brand": "RoseSelsa", "name": "Aurora Ultra", "rank": "X", "axis": [], "drivers": "1DD+1Planar", "catch": "装着感が合わず評価外", "genre": ""},
 
   {
     id:'cano-cristales', tempo:{ range:[2,5], best:[2,4] }, brand:'HiSenior', name:'Cano Cristales', rank:'S', axis:['power'], ev:'listened', photoPos:'35% 55%', photoZoom:1.0,
@@ -354,7 +358,7 @@ const MODELS = [
           '曲の熱量をブーストするから、ライブ盤とかも良き。シンフォ系も行けて意外と繊細な一面も'],
     bad:['何でも派手で刺激的に鳴らすから、ドゥームやゴシック・ポストブラックは苦手疑惑',
          '一部の音源では、エッジの裏返しで金物や歯擦音の刺さりが気になることも'],
-    verdict:'リフ主体の爆走曲はこいつで決まり！疾走する**慟哭のギターソロ**は鳥肌もの！',
+    verdict:'リフ主体の爆走曲はコイツで決まり！疾走する**慟哭のギターソロ**は鳥肌もの！',
     tone:{
       low:['スピード感のあるキック', '刺激的な金物', 'ハリのあるスネア'],
       mid:['分厚くエッジーなギター', 'エモいヴォーカル', '楽器隊の一体感'],
@@ -380,7 +384,7 @@ const MODELS = [
   {
     id:'martilo', tempo:{ range:[1,3], best:2 }, brand:'Punch Audio', name:'Martilo', rank:'S', axis:['power','atmosphere'], ev:'listened',
     photoPos:'56% 55%', photoZoom:1.6,
-    drivers:'2DD+2BA+1Pla', spec:'2DD+2BA+1Planar / 9Ω / 100dB',
+    drivers:'2DD+2BA+1Planar', spec:'2DD+2BA+1Planar / 9Ω / 100dB',
     catch:'熟練職人による重撃',
     lead:'スペイン語でハンマーを意味するらしい本機。その名に恥じぬ重いローエンドと、職人気質で精密な中高域が魅力。',
     genre:'オルタナメタル・ゴシック・ニューメタル・グルーヴメタル',
@@ -473,6 +477,7 @@ const MODELS = [
     setup:'SoundsGood Bit / Eletech BAROQUE Stage / M5 Ultra',
     related:[
       ['luna','温かみと残響のLuna、元気で立体的なGabriel'],
+      ['cincotres','冷たく精密なCincotres、元気で立体的なGabriel'],
     ],
     log:[],
   },
