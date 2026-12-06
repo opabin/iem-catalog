@@ -298,7 +298,7 @@ const MODELS = [
   {"id": "vader-pro-balance", "brand": "KZ", "name": "Vader Pro Balance", "rank": "BM", "axis": [], "drivers": "3DD", "catch": "無印から一段締まった3DD", "genre": ""},
   {"id": "decet", "brand": "KZ", "name": "Decet", "rank": "BM", "axis": [], "drivers": "5DD", "catch": "10人編成のDD楽団", "genre": ""},
   {"id": "zstx", "brand": "KZ", "name": "ZSTx", "rank": "BM", "axis": [], "drivers": "1DD+1BA", "catch": "懐かしの元気なV字", "genre": ""},
-  {"id": "prx", "pending": true, "brand": "KZ", "name": "PRX", "rank": "B", "axis": [], "drivers": "1Planar", "catch": "お手頃平面の入門書", "genre": ""},
+  {"id": "prx", "brand": "KZ", "name": "PRX", "rank": "BM", "ev": "listened", "axis": [], "drivers": "1Planar", "catch": "お手頃平面の入門書", "genre": ""},
   {"id": "am16-bass", "brand": "KZ", "name": "AM16 Bass", "rank": "C", "axis": [], "drivers": "8BA", "catch": "", "genre": ""},
   {"id": "kunten", "brand": "GK", "name": "Kunten", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
   {"id": "duonic", "brand": "KZ", "name": "Duonic", "rank": "C", "axis": [], "drivers": "1DD+1Planar", "catch": "", "genre": ""},
