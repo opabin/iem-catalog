@@ -296,7 +296,7 @@ const MODELS = [
   {"id": "castor-pro-bass", "brand": "KZ", "name": "Castor Pro Bass", "rank": "BM", "axis": [], "drivers": "2DD", "catch": "Castor Bassより締まった低音", "genre": ""},
   {"id": "vader-balance", "brand": "KZ", "name": "Vader Balance", "rank": "C", "axis": [], "drivers": "3DD", "catch": "", "genre": ""},
   {"id": "vader-pro-balance", "brand": "KZ", "name": "Vader Pro Balance", "rank": "BM", "axis": [], "drivers": "3DD", "catch": "無印から一段締まった3DD", "genre": ""},
-  {"id": "decet", "brand": "KZ", "name": "Decet", "rank": "BM", "axis": [], "drivers": "5DD", "catch": "10人編成のDD楽団", "genre": ""},
+  {"id": "decet", "pending": true, "brand": "KZ", "name": "Decet", "rank": "B", "ev": "listened", "axis": [], "drivers": "5DD", "catch": "10人編成のDD楽団", "genre": ""},
   {"id": "zstx", "brand": "KZ", "name": "ZSTx", "rank": "BM", "axis": [], "drivers": "1DD+1BA", "catch": "懐かしの元気なV字", "genre": ""},
   {"id": "prx", "brand": "KZ", "name": "PRX", "rank": "BM", "ev": "listened", "axis": [], "drivers": "1Planar", "catch": "お手頃平面の入門書", "genre": ""},
   {"id": "am16-bass", "brand": "KZ", "name": "AM16 Bass", "rank": "C", "axis": [], "drivers": "8BA", "catch": "", "genre": ""},
