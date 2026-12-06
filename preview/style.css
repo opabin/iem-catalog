@@ -222,13 +222,13 @@ a.card__link:hover .name,a.srow__link:hover .name,a.lrow__link:hover .lrow__name
 
 /* B：表 */
 .ledger-list{list-style:none;border:var(--line)}
-.ledger-head,.lrow__link{display:grid;grid-template-columns:72px minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) minmax(0,2fr);gap:12px;align-items:baseline;padding:10px 32px 10px 14px} /* 右の余白は「→」の分。リンクの有無で列がずれないよう全行にとる */
+.ledger-head,.lrow__link{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) minmax(0,2fr);gap:12px;align-items:baseline;padding:10px 32px 10px 14px} /* 右の余白は「→」の分。リンクの有無で列がずれないよう全行にとる */
 .ledger-head{background:var(--ink);color:var(--bg);font-family:var(--f-en);font-weight:600;font-size:14px;letter-spacing:.01em;padding-top:9px;padding-bottom:9px}
 .lrow + .lrow,.ledger-head + .lrow{border-top:1px solid var(--rule)}
 .lrow__link{text-decoration:none}
 a.lrow__link{position:relative}
 a.lrow__link::after{content:'→';position:absolute;right:8px;top:50%;transform:translateY(-50%);font-weight:700;color:var(--ink)}
-.lrow__no,.lrow__drv{font-family:var(--f-mono);font-size:14px;color:var(--sub);font-weight:500}
+.lrow__drv{font-family:var(--f-mono);font-size:14px;color:var(--sub);font-weight:500}
 .lrow__name{font-family:var(--f-en);font-weight:600;font-size:18px;letter-spacing:.01em}
 .lrow__brand{color:var(--sub);font-weight:500;font-size:16px}
 .lrow__catch{font-weight:700;font-size:16px}
@@ -514,7 +514,7 @@ button.vs__item{cursor:pointer}
   .ledger-head{display:none}
   .lrow__link{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name drv" "catch catch";gap:0 8px;padding:10px 32px 10px 0}
   .lrow{border-top:1px solid var(--rule)}
-  .lrow__no,.lrow__brand{display:none}
+  .lrow__brand{display:none}
   .lrow__name{grid-area:name;font-size:18px}
   .lrow__drv{grid-area:drv;font-size:13px}
   .lrow__catch{grid-area:catch;font-size:15px}

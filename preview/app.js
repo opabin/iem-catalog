@@ -50,12 +50,6 @@
   const isOpenable = m => (!m.pending || isDraftOpen(m)) && !NO_DETAIL.includes(m.rank);
   const openable = MODELS.filter(isOpenable);
 
-  // 品番：ランク内の通し番号
-  const numbering = {};
-  RANKS.forEach(r => MODELS.filter(m => m.rank === r.key).forEach((m, i) => {
-    numbering[m.id] = { no: `${r.label === '評価外' ? 'X' : r.label}-${String(i + 1).padStart(2, '0')}`, total: MODELS.filter(x => x.rank === r.key).length };
-  }));
-
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
@@ -111,7 +105,6 @@
   const nameRow = m => `<div class="namerow"><h3 class="name">${nameHtml(m)}</h3>${roleOf(m).length ? `<span class="chips">${roleChips(m)}</span>` : ''}</div>`;
   const genreHtml = m => m.genre ? `<p class="genre">${esc(m.genre)}</p>` : '';
   function srowHtml(m) {
-    const n = numbering[m.id];
     const inner = `${matHtml(m, 'card', { dots: true, sizes: '(max-width:720px) 132px, 400px' })}
       <div>
         <div class="meta"><span>${esc(m.brand)}</span><span>${esc(m.drivers)}</span></div>
@@ -123,7 +116,6 @@
     return `<article class="srow item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'srow__link', inner)}</article>`;
   }
   function cardHtml(m) {
-    const n = numbering[m.id];
     const inner = `${matHtml(m, 'card', { dots: m.rank === 'A' })}
       <div class="meta"><span>${esc(m.brand)}</span><span>${esc(m.drivers)}</span></div>
       ${nameRow(m)}
@@ -132,8 +124,7 @@
     return `<article class="card item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'card__link', inner)}</article>`;
   }
   function lrowHtml(m) {
-    const n = numbering[m.id];
-    const inner = `<span class="lrow__no">${n.no}</span><span class="lrow__name">${esc(m.name)}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>`;
+    const inner = `<span class="lrow__name">${esc(m.name)}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>`;
     return `<li class="lrow item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'lrow__link', inner)}</li>`;
   }
   // C・D はメーカーとドライバ構成を出す。C はひとことなし、D は合わない理由をひとこと添える。評価外はひとことだけ
@@ -151,7 +142,7 @@
       let body = '';
       if (r.view === 'srow') body = `<div class="slist">${list.map(srowHtml).join('')}</div>`;
       else if (r.view === 'card') body = `<div class="cards">${list.map(cardHtml).join('')}</div>`;
-      else if (r.view === 'ledger') body = `<ul class="ledger-list"><li class="ledger-head" aria-hidden="true"><span>NO.</span><span>MODEL</span><span>BRAND</span><span>DRIVERS</span><span>ひとこと</span></li>${list.map(lrowHtml).join('')}</ul>`;
+      else if (r.view === 'ledger') body = `<ul class="ledger-list"><li class="ledger-head" aria-hidden="true"><span>MODEL</span><span>BRAND</span><span>DRIVERS</span><span>ひとこと</span></li>${list.map(lrowHtml).join('')}</ul>`;
       else body = `<ul class="mini">${list.map(miniHtml).join('')}</ul>`;
       return `<section class="tier tier--${r.key}" id="rank-${r.key}" data-rank="${r.key}" aria-labelledby="rh-${r.key}">
         <div class="wrap">
@@ -491,7 +482,7 @@
   function detailHtml(m) {
     // B は簡易版：キャッチ・リード・役割・ジャンル・総評だけ。それ以外の項目はデータにあっても出さない
     if (LIGHT_DETAIL.includes(m.rank)) m = { ...m, tone: null, tempo: null, good: [], bad: [], fit: null, songs: [], related: [], setup: null, log: [] };
-    const r = rankOf(m.rank), n = numbering[m.id];
+    const r = rankOf(m.rank);
     const [main] = roleOf(m);
     const prev = stepModel(m, -1), next = stepModel(m, 1);
     // おすすめ曲：色枠のカード。見出しの帯に曲名とアーティスト（イチオシはラベル）、本文に聞き所
