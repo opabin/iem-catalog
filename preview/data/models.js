@@ -303,9 +303,9 @@ const MODELS = [
   {"id": "yaksha", "brand": "Kinera Celest", "name": "Yaksha", "rank": "BM", "axis": [], "drivers": "2DD+1BA+1MPD", "catch": "牙を隠したV字の夜叉", "genre": ""},
   {"id": "night-elf", "brand": "CVJ", "name": "Night Elf", "rank": "BM", "axis": [], "drivers": "3DD", "catch": "闇夜に潜む三刀流", "genre": ""},
   {"id": "neko", "brand": "CVJ", "name": "Neko 青春版", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "気まぐれで軽快なゆる猫", "genre": ""},
-  {"id": "castor-pro-bass", "brand": "KZ", "name": "Castor Pro Bass", "rank": "BM", "axis": [], "drivers": "2DD", "catch": "Castor Bassより締まった低音", "genre": ""},
+  {"id": "castor-pro-bass", "brand": "KZ", "name": "Castor Pro Bass", "rank": "C", "axis": [], "drivers": "2DD", "catch": "", "genre": ""},
   {"id": "vader-balance", "brand": "KZ", "name": "Vader Balance", "rank": "C", "axis": [], "drivers": "3DD", "catch": "", "genre": ""},
-  {"id": "vader-pro-balance", "brand": "KZ", "name": "Vader Pro Balance", "rank": "BM", "axis": [], "drivers": "3DD", "catch": "無印から一段締まった3DD", "genre": ""},
+  {"id": "vader-pro-balance", "brand": "KZ", "name": "Vader Pro Balance", "rank": "C", "axis": [], "drivers": "3DD", "catch": "", "genre": ""},
   {
     id:'decet', brand:'KZ', name:'Decet', rank:'B', axis:['power','atmosphere'], ev:'listened',
     drivers:'5DD',
