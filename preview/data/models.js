@@ -314,7 +314,7 @@ const MODELS = [
     genre:'プログレデス・グルーヴメタル・デスコア',
     verdict:'ブラストや音数の多い曲は団子になりがち。でも重さと雰囲気が同居する曲や、ブレイクダウンの一撃なら、この**大編成の重低音**の独壇場。',
   },
-  {"id": "zstx", "brand": "KZ", "name": "ZSTx", "rank": "BM", "axis": [], "drivers": "1DD+1BA", "catch": "懐かしの元気なV字", "genre": ""},
+  {"id": "zstx", "brand": "KZ", "name": "ZSTx", "rank": "BM", "axis": [], "drivers": "1DD+1BA", "catch": "一時代を築いた中華イヤホンの申し子", "genre": ""},
   {"id": "prx", "brand": "KZ", "name": "PRX", "rank": "BM", "ev": "listened", "axis": [], "drivers": "1Planar", "catch": "平面駆動機のお手軽入門書", "genre": ""},
   {"id": "am16-bass", "brand": "KZ", "name": "AM16 Bass", "rank": "C", "axis": [], "drivers": "8BA", "catch": "", "genre": ""},
   {"id": "kunten", "brand": "GK", "name": "Kunten", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
