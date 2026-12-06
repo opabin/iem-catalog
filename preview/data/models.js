@@ -28,7 +28,7 @@ const MODELS = [
       ['Mastodon - Oblivion','https://youtu.be/amagrxXDBdk',false,'轟音バンドアンサンブルによる浮遊感と、ドラマチックな起伏をもたらすトリプルヴォーカル。'],
       ['Within Temptation - Stand My Ground','https://youtu.be/98xh5Hb9QAM',false,'重厚なバンドサウンドに支えられる、映画音楽のような壮大なオーケストラ。'],
     ],
-    setup:'SoundsGood Livyatan / Velvet Wide Bore / M5 Ultra',
+    setup:'SoundsGood Livyatan / Eloit Velvet Wide Bore / M5 Ultra',
     related:[
       ['martilo','厚く包み込むDoscinco、重さと汎用のMartilo'],
       ['cincotres','包み込む力のDoscinco、切り分ける技のCincotres'],
@@ -61,7 +61,7 @@ const MODELS = [
       ['Prong - Controller','https://youtu.be/7Fc3GC30b64',false,'ソリッドなリフとエッジーなハーモニクス、タイトなキックが織りなすメカニカルサウンド。'],
       ['Origin - The Aftermath','https://youtu.be/-sQw3J7Pu2Y',false,'超弩級のグラヴィティブラストとスウィープの嵐の中、何故か自然に聴こえてくるベースライン。'],
     ],
-    setup:'SoundsGood Livyatan / Velvet Wide Bore / M5 Ultra',
+    setup:'SoundsGood Livyatan / Eloit Velvet Wide Bore / M5 Ultra',
     related:[
       ['doscinco','包み込む力のDoscinco、切り分ける技のCincotres'],
       ['estrella','華やかさと見通しのEstrella、冷たく精密なCincotres'],
@@ -94,7 +94,7 @@ const MODELS = [
       ['Pain Of Salvation - Dryad of the Woods','https://youtu.be/ByQ1GEdUZP0',false,'どこか懐かしさを感じる澄んだギターやピアノの音色と、感情へ訴求するバンドアンサンブル。'],
       ['Yes - Siberian Khatru','https://youtu.be/fM6Vi3fP-vs',false,'太くも軽やかに跳ねるChris Squireのベースと、Steve Howeのあまりにエモーショナルなギターソロ。'],
     ],
-    setup:'NiceHCK 5ASakura / Velvet Wide Bore / M5 Ultra',
+    setup:'NiceHCK 5ASakura / Eloit Velvet Wide Bore / M5 Ultra',
     related:[
       ['gabriel','温かみと残響のLuna、元気で立体的なGabriel'],
       ['himalaya','温かみと残響のLuna、広さと力強さのHimalaya'],
@@ -126,7 +126,7 @@ const MODELS = [
       ['Electric Callboy - We Got The Moves','https://youtu.be/D1NdGBldg3w',false,'テンアゲ不可避な4つ打ちシンセと、それを支えるトリガーでガッチガチに固めたキックの暴力。'],
       ['Polyphia - Playing God','https://youtu.be/Z5NoQg8LdDk',false,'硬質かつ技巧的で空間を駆け回るクリーンギターと、加工された地鳴りのようなリズム隊。'],
     ],
-    setup:'SoundsGood Blhwt / Velvet Wide Bore / M5 Ultra',
+    setup:'SoundsGood Blhwt / Eloit Velvet Wide Bore / M5 Ultra',
     related:[
       ['cincotres','華やかさと見通しのEstrella、冷たく精密なCincotres'],
       ['lucifer','華やかさと見通しのEstrella、熱さと厚さのLucifer'],
@@ -154,7 +154,7 @@ const MODELS = [
       stage:['静から動に広がる音場', 'Arcadiaを圧倒する分離'],
     },
     songs:[],
-    setup:'Yongse Sakurple / Velvet Wide Bore / M5 Ultra',
+    setup:'Yongse Sakurple / Eloit Velvet Wide Bore / M5 Ultra',
     related:[
     ],
     log:[],
@@ -184,7 +184,7 @@ const MODELS = [
       ['Megadeth - Peace Sells','https://youtu.be/rdEupVsL07E',false,'太くグルーヴィーに跳ねる象徴的なベースラインと、スラッシュらしからぬ変則的なリズム展開。'],
       ['Voivod - Killing Technology','https://youtu.be/bAQj4r0fKPM',false,'往年SFのようなSEと、全編に渡り神経を逆撫でする不協和音リフによる異形の世界観。R.I.P. Piggy.'],
     ],
-    setup:'SoundsGood Doors / Velvet / M5 Ultra（スイッチ：1011）',
+    setup:'SoundsGood Doors / Eloit Velvet / M5 Ultra（スイッチ：1011）',
     related:[
       ['estrella','広さと歌のEstrella、近さと厚みのHydro'],
       ['canon','近さと厚みのHydro、勢いと荒削りのCanon'],
@@ -216,7 +216,7 @@ const MODELS = [
       ['Sodom - Agent Orange','https://youtu.be/CjP2HZ4-5ps',false,'ゴリゴリの単音リフと前のめりなリズム隊が織りなす、無骨でオールドスクールな疾走感。'],
       ['Manowar - Warriors of the World United','https://youtu.be/16M6ZDbZRUg',false,'筋肉ですべてを解決する雄々しいバンドアンサンブルと、魂を鼓舞する勇壮な咆哮。'],
     ],
-    setup:'SoundsGood Ehecatl / Velvet Wide Bore / M5 Ultra',
+    setup:'SoundsGood Ehecatl / Eloit Velvet Wide Bore / M5 Ultra',
     related:[
       ['lucifer','熱さと刺激のLucifer、広さと力強さのHimalaya'],
       ['canon','広さと力強さのHimalaya、勢いと荒削りのCanon'],
@@ -460,7 +460,7 @@ const MODELS = [
       ['Eyehategod - Blank','https://youtu.be/SqSKTUJvFIE',false,'ブルース由来の汚く重い泥濘リフと、キック・タム回しから生まれるグルーヴ感。'],
       ['Sunn O))) - Aghartha','https://youtu.be/T5P7bo5hKgQ',false,'リズムもメロディも捨て去り、持続する低音だけが支配する暗黒重圧空間。'],
     ],
-    setup:'SoundsGood Samael / Velvet Wide Bore',
+    setup:'SoundsGood Samael / Eloit Velvet Wide Bore',
     related:[
       ['martilo','狭く重苦しいArcadia、重さと汎用のMartilo'],
       ['doscinco','狭く重苦しいArcadia、厚く包み込むDoscinco'],
