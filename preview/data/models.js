@@ -290,7 +290,7 @@ const MODELS = [
   {
     id:'rumba', brand:'ZiiGaat', name:'RUMBA', rank:'B', axis:['power','atmosphere'], ev:'listened',
     drivers:'1DD',
-    catch:'ほの暗いフロアで踊るルンバ',
+    catch:'ほの暗いフロアに響くラテンダンス',
     lead:'ZiiGaatの1DD。ミッドベースにピークのある丸く豊かな量感に、ハイを抑えたほの暗い音色。',
     genre:'ドゥーム・ストーナー・グルーヴメタル',
     verdict:'ミッドテンポのグルーヴと、ほの暗く温かい空気ならお任せ。**ゆったり重低音に揺られたい**時に。',
