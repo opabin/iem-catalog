@@ -281,7 +281,7 @@ const MODELS = [
   {
     id:'arete', brand:'ZiiGaat', name:'Arete', rank:'B', axis:['atmosphere'], ev:'listened',
     drivers:'1DD+4BA',
-    catch:'地味に見えて、ここぞで光る隠し玉',
+    catch:'地味に見えてここぞで光る隠し玉',
     lead:'ZiiGaatのゲーミング寄りハイブリッド。狭く密な音場で、ミックスの音量差を盛らずにそのまま出す、しっとり湿り気のある子。',
     genre:'ポストブラック・ゴシック・ブラック',
     verdict:'じっくり聴くと真価が出る。雰囲気ものを**腰を据えて味わう**時の一本。',
