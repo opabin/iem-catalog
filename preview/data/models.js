@@ -135,7 +135,7 @@ const MODELS = [
     log:[],
   },
   {
-    id:'odyssey', brand:'ZiiGaat', name:'Odyssey', rank:'BM', axis:['atmosphere','edge'], ev:'listened', photoPos:'42% 12%', photoZoom:1.25,
+    id:'odyssey', brand:'ZiiGaat', name:'Odyssey', rank:'B', axis:['atmosphere','edge'], ev:'listened', photoPos:'42% 12%', photoZoom:1.25,
     drivers:'1DD+3BA', spec:'1DD+3BA / 18Ω / 104dB',
     catch:'果てなき音場を旅する航海者',
     lead:'Arcadiaの姉妹機。ローで押すArcadiaに対して、こちらは分離と音場で聴かせる万能型。',
@@ -225,7 +225,7 @@ const MODELS = [
     log:[],
   },
   {
-    id:'bravery-rb-ed', brand:'SeeAudio', name:'Bravery RB Ed.', rank:'BM', axis:['edge'], ev:'listened',
+    id:'bravery-rb-ed', brand:'SeeAudio', name:'Bravery RB Ed.', rank:'B', axis:['edge'], ev:'listened',
     drivers:'4BA',
     catch:'BAらしい、軽くて素直な鳴り',
     lead:'SeeAudioのフルBA機。量感は控えめで、キレと分離とスピードで聴かせる軽量級。',
@@ -271,7 +271,7 @@ const MODELS = [
   {"id": "vibe-x", "brand": "KZ", "name": "Vibe X", "rank": "BM", "axis": [], "drivers": "1DD+1Vib", "catch": "鼓膜より先に頭蓋が揺れる", "genre": ""},
   {"id": "wan-er-s-g-2-red-lion", "brand": "Tangzu", "name": "Wan'er S.G 2 Red Lion", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "婉児の低音マシマシ版", "genre": ""},
   {
-    id:'arete', brand:'ZiiGaat', name:'Arete', rank:'BM', axis:['atmosphere'], ev:'listened',
+    id:'arete', brand:'ZiiGaat', name:'Arete', rank:'B', axis:['atmosphere'], ev:'listened',
     drivers:'1DD+4BA',
     catch:'バランスは良いが、熱量は控えめ',
     lead:'ZiiGaatのゲーミング寄りハイブリッド。狭く密な音場で、ミックスの音量差を盛らずにそのまま出す、しっとり湿り気のある子。',
@@ -280,7 +280,7 @@ const MODELS = [
   },
   {"id": "nuo", "brand": "ZiiGaat", "name": "Nuo", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
   {
-    id:'rumba', brand:'ZiiGaat', name:'RUMBA', rank:'BM', axis:['power','atmosphere'], ev:'listened',
+    id:'rumba', brand:'ZiiGaat', name:'RUMBA', rank:'B', axis:['power','atmosphere'], ev:'listened',
     drivers:'1DD',
     catch:'重低音で踊るルンバ',
     lead:'ZiiGaatのお手頃1DD。ミッドベースにピークのある丸く豊かな量感で、低価格ながら圧の機種の系譜に入る子。',
