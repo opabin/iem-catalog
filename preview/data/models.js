@@ -31,8 +31,8 @@ const MODELS = [
     setup:'SoundsGood Livyatan / Velvet Wide Bore / M5 Ultra',
     related:[
       ['martilo','厚く包み込むDoscinco、重さと汎用のMartilo'],
-      ['cano-cristales','厚く包み込むDoscinco、暴力的なアタックのCano'],
       ['cincotres','包み込む力のDoscinco、切り分ける技のCincotres'],
+      ['arcadia','狭く重苦しいArcadia、厚く包み込むDoscinco'],
     ],
     log:[],
   },
@@ -341,7 +341,6 @@ const MODELS = [
     related:[
       ['lucifer','暴力的なアタックのCano、熱さと厚さのLucifer'],
       ['martilo','アタックで殴るCano、重さで沈めるMartilo'],
-      ['doscinco','厚く包み込むDoscinco、暴力的なアタックのCano'],
     ],
     log:[
       ['Meshuggah「Bleed」（Doscinco比較）','アタック・エッジ・ハイの出方はCanoが上、胴鳴りの量感はDoscincoが上。同じ量感型でも、サブベース型とミッドベース型で中身がまるで違う。'],
@@ -448,6 +447,7 @@ const MODELS = [
     setup:'SoundsGood Samael / Velvet Wide Bore',
     related:[
       ['martilo','狭く重苦しいArcadia、重さと汎用のMartilo'],
+      ['doscinco','狭く重苦しいArcadia、厚く包み込むDoscinco'],
     ],
     log:[],
   },
