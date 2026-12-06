@@ -281,10 +281,10 @@ const MODELS = [
   {
     id:'arete', brand:'ZiiGaat', name:'Arete', rank:'B', axis:['atmosphere'], ev:'listened',
     drivers:'1DD+4BA',
-    catch:'バランスは良いが、熱量は控えめ',
+    catch:'地味に見えて、ここぞで光る隠し玉',
     lead:'ZiiGaatのゲーミング寄りハイブリッド。狭く密な音場で、ミックスの音量差を盛らずにそのまま出す、しっとり湿り気のある子。',
     genre:'ポストブラック・ゴシック・ブラック',
-    verdict:'派手な機種の直後だと地味に聴こえるけど、単体でじっくり聴くと真価が出る。雰囲気ものを**腰を据えて味わう**時の一本。',
+    verdict:'じっくり聴くと真価が出る。雰囲気ものを**腰を据えて味わう**時の一本。',
   },
   {"id": "nuo", "brand": "ZiiGaat", "name": "Nuo", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
   {
