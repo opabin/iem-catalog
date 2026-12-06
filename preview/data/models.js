@@ -301,7 +301,7 @@ const MODELS = [
   {"id": "conch-v12", "brand": "ivipQ", "name": "Conch V12", "rank": "BM", "axis": [], "drivers": "2DD+6BA", "catch": "大きなほら貝の厚い響き", "genre": ""},
   {"id": "athena", "brand": "TFZ", "name": "Athena", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "硬質でスピーディーな戦いの女神", "genre": ""},
   {"id": "yaksha", "brand": "Kinera Celest", "name": "Yaksha", "rank": "BM", "axis": [], "drivers": "2DD+1BA+1MPD", "catch": "牙を隠したV字の夜叉", "genre": ""},
-  {"id": "night-elf", "brand": "CVJ", "name": "Night Elf", "rank": "BM", "axis": [], "drivers": "3DD", "catch": "闇夜に潜む三刀流", "genre": ""},
+  {"id": "night-elf", "brand": "CVJ", "name": "Night Elf", "rank": "BM", "axis": [], "drivers": "3DD", "catch": "分厚いリフを刻む猫耳魔女っ娘", "genre": ""},
   {"id": "neko", "brand": "CVJ", "name": "Neko 青春版", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "気まぐれで軽快なゆる猫", "genre": ""},
   {"id": "castor-pro-bass", "brand": "KZ", "name": "Castor Pro Bass", "rank": "C", "axis": [], "drivers": "2DD", "catch": "", "genre": ""},
   {"id": "vader-balance", "brand": "KZ", "name": "Vader Balance", "rank": "C", "axis": [], "drivers": "3DD", "catch": "", "genre": ""},
