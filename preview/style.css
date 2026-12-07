@@ -181,6 +181,8 @@ h3.label{margin-bottom:14px}
 
 .meta{display:flex;justify-content:space-between;gap:8px;font-family:var(--f-mono);font-size:14px;color:var(--sub);font-weight:500}
 .name{font-family:var(--f-en);font-weight:600;letter-spacing:.01em;line-height:1.2}
+.collab{font-size:.5em;font-weight:500;letter-spacing:0;white-space:nowrap;margin-left:.15em}
+.lrow__name .collab,.mini .collab,.wish .collab{font-size:.75em}
 .name .ini{color:var(--ini,var(--ink))}
 .catch{font-weight:900;line-height:1.55}
 .chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;color:var(--sub);font-weight:500}

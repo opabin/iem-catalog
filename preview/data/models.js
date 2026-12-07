@@ -184,7 +184,7 @@ const MODELS = [
       ['Megadeth - Peace Sells','https://youtu.be/rdEupVsL07E',false,'太くグルーヴィーに跳ねる象徴的なベースラインと、スラッシュらしからぬ変則的なリズム展開。'],
       ['Voivod - Killing Technology','https://youtu.be/bAQj4r0fKPM',false,'往年SFのようなSEと、全編に渡り神経を逆撫でする不協和音リフによる異形の世界観。R.I.P. Piggy.'],
     ],
-    setup:'SoundsGood Doors / Eloit Velvet / M5 Ultra（スイッチ：1011）',
+    setup:'SoundsGood Dooars / Eloit Velvet / M5 Ultra（スイッチ：1011）',
     related:[
       ['estrella','広さと歌のEstrella、近さと厚みのHydro'],
       ['canon','近さと厚みのHydro、勢いと荒削りのCanon'],

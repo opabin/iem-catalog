@@ -55,10 +55,15 @@
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
 
   // ---------- 部品 ----------
+  // コラボ表記「（× 相手）」は小さく添える（機種名の見出しを重くしないため）
+  function collabHtml(name) {
+    const mm = String(name).match(/^(.*?)(（×[^）]*）)$/);
+    return mm ? `${esc(mm[1])}<span class="collab">${esc(mm[2])}</span>` : esc(name);
+  }
   function nameHtml(m) {
     const [main] = roleOf(m);
     const ini = main ? `var(--${main}-t)` : 'var(--ink)';
-    return `<span class="ini" style="--ini:${ini}">${esc(m.name.charAt(0))}</span>${esc(m.name.slice(1))}`;
+    return `<span class="ini" style="--ini:${ini}">${esc(m.name.charAt(0))}</span>${collabHtml(m.name.slice(1))}`;
   }
   function roleChips(m) {
     return roleOf(m).map(a => `<b class="rchip" style="background:var(--${a}-l)">${ROLES[a].label}</b>`).join('');
@@ -124,7 +129,7 @@
     return `<article class="card item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'card__link', inner)}</article>`;
   }
   function lrowHtml(m) {
-    const inner = `<span class="lrow__name">${esc(m.name)}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>`;
+    const inner = `<span class="lrow__name">${collabHtml(m.name)}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>`;
     return `<li class="lrow item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'lrow__link', inner)}</li>`;
   }
   // C・D・評価外はメーカーとドライバ構成を出す。C はひとことなし、D は合わない理由、評価外は評価できない理由をひとこと添える
@@ -132,7 +137,7 @@
   function miniHtml(m) {
     const meta = MINI_META.includes(m.rank) ? ` <span class="mini__meta">${esc(m.brand)}・${esc(m.drivers)}</span>` : '';
     const reason = m.rank !== 'C' && m.catch ? ` <span>— ${esc(m.catch)}</span>` : '';
-    return `<li class="item" ${dataAttrs(m)}><b>${esc(m.name)}</b>${meta}${reason}</li>`;
+    return `<li class="item" ${dataAttrs(m)}><b>${collabHtml(m.name)}</b>${meta}${reason}</li>`;
   }
 
   function renderTiers() {
@@ -204,7 +209,7 @@
     $('#brandNav').innerHTML = brands.map(b => `<button type="button" data-target="${slug(b)}">${esc(b)}<span class="n">${groups[b].length}</span></button>`).join('');
     $('#wishList').innerHTML = brands.map(b => `<section class="wgroup" id="${slug(b)}">
       <div class="wgroup__head"><h3>${esc(b)}</h3><span>${groups[b].length}機種</span></div>
-      <ul>${groups[b].map(w => `<li><b>${esc(w.name)}</b><span>${esc(w.drivers)}</span>${w.note ? `<p class="wnote">${esc(w.note)}</p>` : ''}</li>`).join('')}</ul></section>`).join('');
+      <ul>${groups[b].map(w => `<li><b>${collabHtml(w.name)}</b><span>${esc(w.drivers)}</span>${w.note ? `<p class="wnote">${esc(w.note)}</p>` : ''}</li>`).join('')}</ul></section>`).join('');
     $('#wishMeta').textContent = `${brands.length}メーカー ／ ${WISHLIST.length}機種`;
     // メーカー名の帯の高さを測って、見出しの止まる位置に使う（折り返しても隠れない）
     const nav = $('.brandnav');
