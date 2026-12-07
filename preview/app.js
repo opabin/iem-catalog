@@ -129,7 +129,11 @@
     return `<article class="card item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'card__link', inner)}</article>`;
   }
   function lrowHtml(m) {
-    const inner = `<span class="lrow__name">${collabHtml(m.name)}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>`;
+    // 開ける機種で写真があれば、名前の横にカメラの印（表の一覧でも、開くと写真があると伝える）
+    const cam = isOpenable(m) && PHOTOS[m.id] ? '<svg class="lrow__cam" role="img" aria-label="写真あり" width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1.5 4.5h3l1.2-2h4.6l1.2 2h3v8h-13z"/><circle cx="8" cy="8.3" r="2.4"/></svg>' : '';
+    // ジャンルは検索中だけ出す（何に当たったかが分かるように）
+    const genre = m.genre ? `<span class="lrow__genre">${esc(m.genre)}</span>` : '';
+    const inner = `<span class="lrow__name">${collabHtml(m.name)}${cam}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>${genre}`;
     return `<li class="lrow item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'lrow__link', inner)}</li>`;
   }
   // C・D・評価外はメーカーとドライバ構成を出す。C はひとことなし、D は合わない理由、評価外は評価できない理由をひとこと添える
@@ -386,6 +390,7 @@
     $('#searchBtn').setAttribute('aria-expanded', 'false');
     $('#searchInput').value = '';
     $('#tiers').style.minHeight = '';
+    document.documentElement.classList.remove('is-searching');
     if (query) { query = ''; applyFilter(); }
     $('#searchBtn').focus();
   }
@@ -394,6 +399,8 @@
     $('#searchClose').addEventListener('click', closeSearch);
     $('#searchInput').addEventListener('input', e => {
       query = norm(e.target.value).trim();
+      // 検索中は、スマホで省いているジャンルも出す（何に当たったかが分かるように）
+      document.documentElement.classList.toggle('is-searching', !!query);
       applyFilter();
       // 結果が少なくてもページの高さが足りるようにして、スマホでキーボードが出ていても結果を上に寄せられるようにする
       $('#tiers').style.minHeight = query ? '100vh' : '';
@@ -555,7 +562,7 @@
       ${(m.related || []).length || m.setup || (SHOW_LOG && (m.log || []).length) ? `<div class="dlg__lists">
         ${(m.related || []).length ? `<div><h3 class="label">比べるなら</h3><div class="vs" style="margin-top:12px">${m.related.map(relatedHtml).join('')}</div></div>` : ''}
         <div>
-          ${m.setup ? `<h3 class="label">試聴環境</h3><p class="setup" style="margin-top:8px">${esc(m.setup)}</p>` : ''}
+          ${m.setup ? `<h3 class="label">試聴環境<span class="label__note">ケーブル／イヤピ／再生機器</span></h3><p class="setup" style="margin-top:8px">${esc(m.setup)}</p>` : ''}
           ${SHOW_LOG && (m.log || []).length ? `<details class="log"><summary>検証ログ（リファレンス曲での比較）</summary><div class="log__body">${m.log.map(([h, t]) => `<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}</div></details>` : ''}
         </div>
       </div>` : ''}

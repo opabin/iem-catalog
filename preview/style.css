@@ -239,6 +239,10 @@ a.lrow__link::after{content:'→';position:absolute;right:8px;top:50%;transform:
 .lrow__brand{color:var(--sub);font-weight:500;font-size:16px}
 .lrow__catch{font-weight:700;font-size:16px}
 .lrow__catch.is-empty{color:var(--sub);font-weight:400}
+.lrow__cam{display:inline-block;margin-left:7px;vertical-align:-1px;color:var(--sub)}
+.lrow__genre{display:none;grid-column:1/-1;font-size:14px;color:var(--sub);font-weight:500}
+.is-searching .lrow__genre{display:block}
+.label__note{margin-left:10px;font-size:13px;font-weight:500;color:var(--sub);letter-spacing:0}
 
 /* C / D / 評価外 */
 .mini{list-style:none;columns:2;column-gap:40px;font-size:16px}
@@ -520,6 +524,7 @@ button.vs__item{cursor:pointer}
   .tier--BP .card .name{font-size:18px}
   .tier--BP .card .catch{margin-top:2px;font-size:15px}
   .tier--BP .card .genre{display:none}
+  .is-searching .srow .genre,.is-searching .tier--A .card .genre,.is-searching .tier--BP .card .genre{display:block}
 
   .ledger-list{border:0;border-bottom:1px solid var(--rule)}
   .ledger-head{display:none}
