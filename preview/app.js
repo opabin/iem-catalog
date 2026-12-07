@@ -400,8 +400,10 @@
       // 最初の結果が見える位置まで送る（上にある場合も、画面の外にある場合も）
       const first = query && [...document.querySelectorAll('#tiers .item')].find(el => el.offsetParent);
       if (first) {
+        // ランクの見出しごと見せて、どのランクの機種かわかるようにする
+        const head = first.closest('.tier') && first.closest('.tier').querySelector('.tier__head');
         const navH = $('.ranktabs').offsetHeight;
-        window.scrollTo(0, Math.max(0, first.getBoundingClientRect().top + window.scrollY - navH - 12));
+        window.scrollTo(0, Math.max(0, (head || first).getBoundingClientRect().top + window.scrollY - navH - 12));
       } else {
         const top = $('#viewOwned').getBoundingClientRect().top + window.scrollY;
         if (window.scrollY > top) window.scrollTo(0, top);
