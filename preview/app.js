@@ -566,7 +566,7 @@
           ${pagerLink(prev, 'prev')}
           ${pagerLink(next, 'next')}
         </nav>
-        <p class="swipe-hint">左右にスワイプしても移動できます</p>
+        <p class="swipe-hint"><span class="hint-touch">左右にスワイプしても移動できます</span><span class="hint-key">← → キーでも移動できます</span></p>
       </div>`;
   }
 
@@ -597,6 +597,13 @@
     lock(true);
     panel.focus({ preventScroll: true });
     document.title = `${m.name} — メタル脳`;
+    if (wasHidden) navHintOnce();
+  }
+  // 前後の移動（スワイプ／← → キー）を、初めて詳細を開いたときに一度だけ知らせる
+  const isTouch = () => matchMedia('(pointer:coarse)').matches;
+  function navHintOnce() {
+    try { if (localStorage.getItem('navHint')) return; localStorage.setItem('navHint', '1'); } catch (_) { return; }
+    setTimeout(() => toast(isTouch() ? '左右にスワイプで、前後の機種へ' : '← → キーで、前後の機種へ', 3200), 600);
   }
   function hideModal() {
     const modal = $('#modal');
@@ -779,11 +786,11 @@
   $('#copyBoxInput').addEventListener('focus', e => e.target.select());
 
   let toastTimer;
-  function toast(msg) {
+  function toast(msg, ms = 2000) {
     const t = $('#toast');
     t.textContent = msg; t.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { t.hidden = true; }, 2000);
+    toastTimer = setTimeout(() => { t.hidden = true; }, ms);
   }
 
   // ---------- スクロール固定 ----------
