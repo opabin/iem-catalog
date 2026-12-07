@@ -4,7 +4,7 @@
 const WISHLIST = [
   { brand: 'ZiiGaat', name: 'Horizon', drivers: '1DD+2BA+2Planar' },
   { brand: 'ZiiGaat', name: 'Crescent', drivers: '2DD+2BA' },
-  { brand: 'ZiiGaat', name: 'Arete II', drivers: '1DD+4BA' },
+  { brand: 'ZiiGaat', name: 'Arete II（× Fresh Reviews）', drivers: '1DD+4BA' },
   { brand: 'ZiiGaat', name: 'Samsam（× 0DiBi）', drivers: '3DD+3BA' },
   { brand: 'ZiiGaat', name: 'Seraphim（× Jay Audio）', drivers: '2DD+3BA' },
   { brand: 'Yanyin', name: 'Carmen', drivers: '10BA' },

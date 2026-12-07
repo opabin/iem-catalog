@@ -127,8 +127,8 @@
     const inner = `<span class="lrow__name">${esc(m.name)}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>`;
     return `<li class="lrow item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'lrow__link', inner)}</li>`;
   }
-  // C・D はメーカーとドライバ構成を出す。C はひとことなし、D は合わない理由をひとこと添える。評価外はひとことだけ
-  const MINI_META = ['C', 'D'];
+  // C・D・評価外はメーカーとドライバ構成を出す。C はひとことなし、D は合わない理由、評価外は評価できない理由をひとこと添える
+  const MINI_META = ['C', 'D', 'X'];
   function miniHtml(m) {
     const meta = MINI_META.includes(m.rank) ? ` <span class="mini__meta">${esc(m.brand)}・${esc(m.drivers)}</span>` : '';
     const reason = m.rank !== 'C' && m.catch ? ` <span>— ${esc(m.catch)}</span>` : '';

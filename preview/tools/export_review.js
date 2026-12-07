@@ -111,7 +111,7 @@ for (const r of RANKS) {
       if (r.key === 'BM') p(`- **${m.name}**（${m.brand}／${m.drivers}）：${m.catch || '—'}`);
       else if (r.key === 'C') p(`- **${m.name}**（${m.brand}／${m.drivers}）`);
       else if (r.key === 'D') p(`- **${m.name}**（${m.brand}／${m.drivers}）— ${m.catch || ''}`);
-      else p(`- **${m.name}** — ${m.catch || ''}`);
+      else p(`- **${m.name}**（${m.brand}／${m.drivers}）— ${m.catch || ''}`);
     }
     p('');
     continue;

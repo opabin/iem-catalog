@@ -94,7 +94,7 @@ const MODELS = [
       ['Pain Of Salvation - Dryad of the Woods','https://youtu.be/ByQ1GEdUZP0',false,'どこか懐かしさを感じる澄んだギターやピアノの音色と、感情へ訴求するバンドアンサンブル。'],
       ['Yes - Siberian Khatru','https://youtu.be/fM6Vi3fP-vs',false,'太くも軽やかに跳ねるベースと、Steve Howeのあまりにエモーショナルなギターソロ。'],
     ],
-    setup:'NiceHCK 5ASakura / Eloit Velvet Wide Bore / M5 Ultra',
+    setup:'NICEHCK 5ASakura / Eloit Velvet Wide Bore / M5 Ultra',
     related:[
       ['gabriel','温かみと残響のLuna、元気で立体的なGabriel'],
       ['himalaya','温かみと残響のLuna、広さと力強さのHimalaya'],
@@ -121,7 +121,7 @@ const MODELS = [
       stage:['広い音場', '見通しが良い', '音数が多くても崩れない分離'],
     },
     songs:[
-      ['Earthists - HYPERHELL','https://youtu.be/KWwGSCjXQy4',true,'忙しなく駆け回る煌びやかなギター＆シンセと、ボカロ楽曲のように矢継ぎ早な展開。'],
+      ['Earthists. - HYPERHELL','https://youtu.be/KWwGSCjXQy4',true,'忙しなく駆け回る煌びやかなギター＆シンセと、ボカロ楽曲のように矢継ぎ早な展開。'],
       ['Darko US - Insects','https://youtu.be/J3xJ9cbOF_Y',false,'神経を逆撫でる不穏な電子音と、エフェクトを用いて地の底まで落とすブレイクダウン。'],
       ['Electric Callboy - We Got The Moves','https://youtu.be/D1NdGBldg3w',false,'テンアゲ不可避な4つ打ちシンセと、それを支えるトリガーでガッチガチに固めたキックの暴力。'],
       ['Polyphia - Playing God','https://youtu.be/Z5NoQg8LdDk',false,'硬質かつ技巧的で空間を駆け回るクリーンギターと、加工された地鳴りのようなリズム隊。'],
@@ -281,7 +281,7 @@ const MODELS = [
   {"id": "wan-er-s-g-2-red-lion", "brand": "Tangzu", "name": "Wan'er S.G 2 Red Lion", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "上官婉児が化けたコスパ全開の赤獅子", "genre": ""},
   {"id": "xiao-qiao", "brand": "Harmonic Empire", "name": "Xiao Qiao（小喬）", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "二喬の妹らしい軽やかなドンシャリ", "genre": ""},
   {
-    id:'arete', brand:'ZiiGaat', name:'Arete', rank:'B', axis:['atmosphere'], ev:'listened',
+    id:'arete', brand:'ZiiGaat', name:'Arete（× Fresh Reviews）', rank:'B', axis:['atmosphere'], ev:'listened',
     drivers:'1DD+4BA',
     catch:'地味なようでキラッと光る隠し玉',
     lead:'ZiiGaatのゲーミング寄りハイブリッド。狭く密な音場で、ミックスの音量差を盛らずにそのまま出す、しっとり湿り気のある子。',
@@ -290,7 +290,7 @@ const MODELS = [
   },
   {"id": "nuo", "brand": "ZiiGaat", "name": "Nuo", "rank": "C", "axis": [], "drivers": "1DD", "catch": "", "genre": ""},
   {
-    id:'rumba', brand:'ZiiGaat', name:'RUMBA', rank:'B', axis:['power','atmosphere'], ev:'listened',
+    id:'rumba', brand:'ZiiGaat', name:'RUMBA（× Vivir Digital）', rank:'B', axis:['power','atmosphere'], ev:'listened',
     drivers:'1DD',
     catch:'夕暮れに揺れるラテンダンス',
     lead:'ZiiGaatの1DD。ミッドベースにピークのある丸く豊かな量感に、ハイを抑えたほの暗い音色。',
@@ -333,7 +333,7 @@ const MODELS = [
     id:'cano-cristales', tempo:{ range:[2,5], best:[2,4] }, brand:'HiSenior', name:'Cano Cristales', rank:'S', axis:['power'], ev:'listened', photoPos:'35% 55%', photoZoom:1.0,
     drivers:'2DD+8BA', spec:'2DD+8BA / 15Ω / 113dB',
     catch:'荒ぶる暴力の大洪水',
-    lead:'実在する鮮やかな川がモチーフの本機。見た目は幻想的だけど、実は極彩色な水が鉄砲水の如く押し寄せるウルトラバイオレンスな子。',
+    lead:'実在する鮮やかな川がモチーフの本機。見た目は幻想的だけど、実は極彩色の水が鉄砲水の如く押し寄せるウルトラバイオレンスな子。',
     genre:'スラム・デスコア・極悪ハードコア・インダストリアル',
     good:['スラム感も量感も弩級なのに、もたつかないキックの衝撃力。このアタック感は他じゃちょっと味わえないかも',
           '電子音が混ざると本領発揮。インダストリアルな打ち込みが、より凶悪に化ける',
