@@ -389,7 +389,7 @@ const MODELS = [
       ['Testament - Over The Wall','https://youtu.be/V8Hr6S_uzCw',false,'ベイエリアの名手たちが築く、壁となって押し寄せる分厚くクランチーなリフ。'],
       ['All That Remains - This Calling','https://youtu.be/raRHUG0PkQU',false,'こもりやすい刻みも分厚いまま抜ける音像と、エモく切り替わるスクリームとクリーン。'],
     ],
-    setup:'TRKAPLST Ink / M5 Ultra（vol70で十分）',
+    setup:'TRKAPLST Ink / Eloit Velvet Wide Bore / M5 Ultra（vol70で十分）',
     related:[
       ['cano-cristales','暴力的なアタックのCano、熱さと厚さのLucifer'],
       ['himalaya','熱さと刺激のLucifer、広さと力強さのHimalaya'],
@@ -426,7 +426,7 @@ const MODELS = [
       ['Opeth - The Grand Conjuration','https://youtu.be/AY5LRReFYus',false,'重く踏み込むツーバスと沈むリフ、崩れないゴシックで耽美な空気。'],
       ['Korn - Freak On A Leash','https://youtu.be/jRGrNDV2mKc',false,'7弦ダウンチューンのリフの底で、どこまでも沈み込む極太ベース。'],
     ],
-    setup:'SoundsGood Tyrfing / M5 Ultra（vol80〜85）',
+    setup:'SoundsGood Tyrfing / Eletech BAROQUE Stage / M5 Ultra（vol80〜85）',
     related:[
       ['cano-cristales','アタックで殴るCano、重さで沈めるMartilo'],
       ['doscinco','厚く包み込むDoscinco、重さと汎用のMartilo'],
