@@ -19,7 +19,7 @@ const ARTISTS = {
   'Eyehategod': 'ニューオリンズ発、苦悶と退廃のスラッジマスター',
   'Sunn O)))': 'ローブをまとい、轟音で空間を震わすドローンの司祭',
   'Isis': '鬼才Aaron Turner率いるポストメタルの立役者',
-  'Gojira': 'パリ五輪でも演奏したフランスのVIPメタルバンド',
+  'Gojira': 'パリ五輪開会式を飾った、フランスの至宝',
   'Mastodon': 'アトランタ発、変幻自在なスタイルの曲芸師',
   'Within Temptation': 'オランダの歌姫が率いる耽美系ゴシックバンド',
   'The Dillinger Escape Plan': 'マスコアの何たるかを世に示したニュージャージーの狂犬',
