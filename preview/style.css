@@ -525,6 +525,7 @@ button.vs__item{cursor:pointer}
   .tier--BP .card .catch{margin-top:2px;font-size:15px}
   .tier--BP .card .genre{display:none}
   .is-searching .srow .genre,.is-searching .tier--A .card .genre,.is-searching .tier--BP .card .genre{display:block}
+  .is-searching .tier--A .card .genre,.is-searching .tier--BP .card .genre{grid-column:2;margin-top:4px;font-size:14px}
 
   .ledger-list{border:0;border-bottom:1px solid var(--rule)}
   .ledger-head{display:none}
