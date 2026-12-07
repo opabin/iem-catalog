@@ -11,6 +11,7 @@ const WISHLIST = [
   { brand: 'Yanyin', name: 'Baker', drivers: '6BA+2Planar' },
   { brand: 'RoseSelsa', name: 'CJ20（× AAV）', drivers: '1Planar' },
   { brand: 'Night Oblivion', name: 'Longinus', drivers: '12BA' },
+  { brand: 'Night Oblivion', name: 'Hermes', drivers: '2BC+12BA' },
   { brand: 'ARTPICAL', name: 'Lunar Ring', drivers: '1DD+1BA+2MPD' },
   { brand: 'ARTPICAL', name: 'Satan', drivers: '2DD+4BA+4MPD' },
   { brand: 'FlipEars', name: 'Aegis', drivers: '1DD+1BC' },
@@ -24,6 +25,6 @@ const WISHLIST = [
   { brand: '7Hz', name: 'Diablo（× Crinacle）', drivers: '1Planar' },
   { brand: 'FATfreq', name: 'Deuce（× HBB）', drivers: '2DD' },
   { brand: 'FATfreq', name: 'Scarlet Mini', drivers: '1DD+2BA' },
-  { brand: 'Thieaudio', name: 'Hype 4（初代）', drivers: '2DD+4BA' },
+  { brand: 'Thieaudio', name: 'Hype 10', drivers: '2DD+10BA' },
   { brand: 'Thieaudio', name: 'Origin', drivers: '1DD+1BC+4BA' }
 ];
