@@ -8,7 +8,7 @@
   // ---------- 定義 ----------
   const RANKS = [
     { key: 'S',  label: 'S',    desc: '鳥肌が立つレベル。末永く付き合う主力', view: 'srow' },
-    { key: 'A',  label: 'A',    desc: 'その役割で手持ちの1番手', view: 'card' },
+    { key: 'A',  label: 'A',    desc: 'その役割で手持ちの1番手。得意分野が違えば並ぶことも', view: 'card' },
     { key: 'BP', label: 'B+',   desc: 'ヘビロテではないが、すぐ手が届く位置', view: 'card' },
     { key: 'B',  label: 'B',    desc: '良好。出番は少なめ', view: 'ledger' },
     { key: 'BM', label: 'B-',   desc: '良好だが、手持ちの他の子で足りている', view: 'ledger' },
@@ -485,11 +485,14 @@
     return list.includes(m) ? list : openable;
   }
   function stepModel(m, dir) {
-    const list = navList(m), i = list.indexOf(m);
-    return list[(i + dir + list.length) % list.length];
+    // 端で止める（S の先頭から B の最後へ一周しないように）
+    // B の簡易版は機種データの写しで描くので、同じ物かではなく id で位置を探す
+    const list = navList(byId[m.id] || m), i = list.findIndex(x => x.id === m.id);
+    return i < 0 ? null : list[i + dir] || null;
   }
   // 前後の機種へのリンク。番号やランクは出さず、行き先の役割を色（影と札）で伝える
   function pagerLink(t, dir) {
+    if (!t) return '<span aria-hidden="true"></span>'; // 端では空けて、反対側の位置を保つ
     const [main] = roleOf(t);
     const label = dir === 'prev' ? '← 前' : '次 →';
     const chips = roleOf(t).length ? `<span class="p-roles">${roleChips(t)}</span>` : '';
@@ -676,9 +679,10 @@
           $('#lightbox').hidden && $('#sheet').hidden && $('#copyBox').hidden &&
           !e.altKey && !e.metaKey && !e.ctrlKey && !/^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || ''))) {
         const cur = byId[location.hash.slice(1)];
-        if (cur) {
+        const to = cur && stepModel(cur, e.key === 'ArrowRight' ? 1 : -1);
+        if (to) {
           e.preventDefault();
-          gotoModel(stepModel(cur, e.key === 'ArrowRight' ? 1 : -1).id, e.key === 'ArrowRight' ? 1 : -1);
+          gotoModel(to.id, e.key === 'ArrowRight' ? 1 : -1);
         }
         return;
       }
@@ -696,7 +700,8 @@
       const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
       if (Date.now() - st > 600 || Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx) * 0.6) return;
       const m = byId[location.hash.slice(1)]; if (!m) return;
-      gotoModel(stepModel(m, dx < 0 ? 1 : -1).id, dx < 0 ? 1 : -1);
+      const to = stepModel(m, dx < 0 ? 1 : -1); if (!to) return;
+      gotoModel(to.id, dx < 0 ? 1 : -1);
     }, { passive: true });
   }
 

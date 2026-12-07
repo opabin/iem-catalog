@@ -37,7 +37,7 @@ const SHOW_LOG = flag('SHOW_LOG');
 // ---- app.js と同じ定義 ----
 const RANKS = [
   { key: 'S',  label: 'S',    desc: '鳥肌が立つレベル。末永く付き合う主力' },
-  { key: 'A',  label: 'A',    desc: 'その役割で手持ちの1番手' },
+  { key: 'A',  label: 'A',    desc: 'その役割で手持ちの1番手。得意分野が違えば並ぶことも' },
   { key: 'BP', label: 'B+',   desc: 'ヘビロテではないが、すぐ手が届く位置' },
   { key: 'B',  label: 'B',    desc: '良好。出番は少なめ' },
   { key: 'BM', label: 'B-',   desc: '良好だが、手持ちの他の子で足りている' },
