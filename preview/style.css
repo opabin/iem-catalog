@@ -104,6 +104,9 @@ h3.label{margin-bottom:14px}
 .about__roles dt:nth-of-type(2){background:var(--edge-l)}
 .about__roles dt:nth-of-type(3){background:var(--atmosphere-l)}
 .about__roles dt:nth-of-type(4){background:var(--none-l)}
+.about__body h3{margin:10px 0 2px;font-size:13px;font-weight:900;color:var(--ink)}
+.about__terms dt{font-weight:700;color:var(--ink);margin-top:6px}
+.about__terms dd{margin:0}
 .about__note{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
 
 .ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:var(--line);width:auto}

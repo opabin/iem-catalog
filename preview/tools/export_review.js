@@ -74,6 +74,7 @@ function aboutText() {
   return m[0]
     .replace(/<summary>[\s\S]*?<\/summary>/, '')
     .replace(/<h2[^>]*>([\s\S]*?)<\/h2>/g, '\n### $1\n')
+    .replace(/<h3[^>]*>([\s\S]*?)<\/h3>/g, '\n#### $1\n')
     .replace(/<dt>([\s\S]*?)<\/dt>\s*<dd>([\s\S]*?)<\/dd>/g, '\n- **$1**：$2')
     .replace(/<(li)[^>]*>/g, '\n- ')
     .replace(/<\/(p|div|ul|ol|dl|summary)>/g, '\n')
