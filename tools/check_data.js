@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// データの点検スクリプト。preview/ で `node tools/check_data.js` を実行する。
+// データの点検スクリプト。リポジトリ直下で `node tools/check_data.js` を実行する。
 // 入力ミス（ID・ランク・役割・テンポ・比較・曲・写真・項目名の誤記など）を一覧で出す。問題がなければ「問題なし」と表示する。
 'use strict';
 const fs = require('fs');

@@ -2,7 +2,7 @@
 /* ==========================================================
    レビュー用の書き出し（画面に表示される文章だけ）
    使い方：node tools/export_review.js [出力先]
-   出力先を省略すると preview/review-export.md に書き出す
+   出力先を省略すると review-export.md に書き出す
 
    公開用の index.html と同じ表示ルールで、表示される項目だけを Markdown に並べる。
    - 音の印象（tone）・検証ログ（log）は、app.js の SHOW_TONE / SHOW_LOG が false なら出さない

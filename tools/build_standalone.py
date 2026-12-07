@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""preview/ を1ファイルの HTML にまとめる（CSS・JS・データ・写真を埋め込み）。
+"""サイト一式を1ファイルの HTML にまとめる（CSS・JS・データ・写真を埋め込み）。
 
-使い方:  python3 preview/tools/build_standalone.py [出力先.html]
-既定の出力先: preview/dist/metal-nou.html
+使い方:  python3 tools/build_standalone.py [出力先.html]
+既定の出力先: dist/metal-nou.html
 """
 import base64
 import json

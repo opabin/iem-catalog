@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""claude.ai アーティファクトで確認するための preview/artifact.html を作る（リポジトリには入れない）。
+"""claude.ai アーティファクトで確認するための artifact.html を作る（リポジトリには入れない）。
 アーティファクト側が <head> を自動で付けるため、index.html の head の中身と body の中身だけを並べる。
 公開（GitHub Pages）に使うのは index.html のほう。"""
 import pathlib, re
