@@ -28,7 +28,8 @@ const ROOT=path.join(__dirname,'..');
 const D=path.resolve(process.argv[2]||path.join(ROOT,'persona-out'))+path.sep;fs.mkdirSync(D,{recursive:true});
 const URL=pathToFileURL(path.join(ROOT,'index.html')).href;
 const vis=p=>p.evaluate(()=>{const root=document.querySelector('#modal:not([hidden])')||document.body;const out=[];const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const t=n.textContent.trim();if(!t)continue;const el=n.parentElement;if(el.closest('details:not([open]) > :not(summary)'))continue;const r=el.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight&&r.width>0&&!el.closest('[hidden]'))out.push(t)}return out.join(' / ')});
-const VP={sp:{width:375,height:740},pc:{width:1280,height:800}};
+// スマホはタッチ端末として開く（スワイプの案内など、タッチ向けの表示を確かめるため）
+const VP={sp:{viewport:{width:375,height:740},isMobile:true,hasTouch:true},pc:{viewport:{width:1280,height:800}}};
 const wheel=async(p,n,dy)=>{const v=p.viewportSize();await p.mouse.move(v.width/2,v.height/2);await p.mouse.wheel(0,dy||v.height-80);await p.waitForTimeout(300)};
 const P={
  'p1-beginner':async(p,s)=>{await s('着地');await p.click('#about summary');await p.waitForTimeout(300);await s('はじめにを開く');for(let k=0;k<5;k++){await wheel(p);await s('はじめにを読む')}
@@ -44,7 +45,7 @@ const P={
    await p.locator('#modalPanel .pager a.next').click();await p.waitForTimeout(600);await s('次へ→Lucifer')},
 };
 (async()=>{const b=await chromium.launch();const sum=[];
-for(const [name,fn] of Object.entries(P))for(const [dev,vp] of Object.entries(VP)){const p=await b.newPage({viewport:vp});const errs=[];p.on('pageerror',e=>errs.push(e.message));const log=[];let i=0;
+for(const [name,fn] of Object.entries(P))for(const [dev,vp] of Object.entries(VP)){const p=await b.newPage(vp);const errs=[];p.on('pageerror',e=>errs.push(e.message));const log=[];let i=0;
  await p.goto(URL);await p.waitForTimeout(600);
  const s=async l=>{i++;const f=`${name}-${dev}-${i}.png`;await p.screenshot({path:D+f});log.push(`## ${i}. ${l}\n[${f}]\n${await vis(p)}\n`)};
  try{await fn(p,s)}catch(e){errs.push('STEP FAIL: '+e.message.split('\n')[0])}
