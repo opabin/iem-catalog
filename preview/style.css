@@ -235,10 +235,12 @@ a.card__link:hover .name,a.srow__link:hover .name,a.lrow__link:hover .lrow__name
 a.lrow__link{position:relative}
 a.lrow__link::after{content:'→';position:absolute;right:8px;top:50%;transform:translateY(-50%);font-weight:700;color:var(--ink)}
 .lrow__drv{font-family:var(--f-mono);font-size:14px;color:var(--sub);font-weight:500}
+.lrow__meta{display:none} /* スマホだけ：メーカーとドライバ構成を1つに並べる */
 .lrow__name{font-family:var(--f-en);font-weight:600;font-size:18px;letter-spacing:.01em}
 .lrow__brand{color:var(--sub);font-weight:500;font-size:16px}
 .lrow__catch{font-weight:700;font-size:16px}
 .lrow__catch.is-empty{color:var(--sub);font-weight:400}
+.nowrap{white-space:nowrap}
 .lrow__cam{display:inline-block;margin-left:7px;vertical-align:-1px;color:var(--sub)}
 .lrow__genre{display:none;grid-column:1/-1;font-size:14px;color:var(--sub);font-weight:500}
 .is-searching .lrow__genre{display:block}
@@ -533,7 +535,8 @@ button.vs__item{cursor:pointer}
   .lrow{border-top:1px solid var(--rule)}
   .lrow__brand{display:none}
   .lrow__name{grid-area:name;font-size:18px}
-  .lrow__drv{grid-area:drv;font-size:13px}
+  .lrow__drv{display:none}
+  .lrow__meta{display:block;grid-area:drv;font-family:var(--f-mono);font-size:13px;color:var(--sub);font-weight:500;text-align:right}
   .lrow__catch{grid-area:catch;font-size:15px}
 
   .mini{columns:1}

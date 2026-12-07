@@ -128,12 +128,16 @@
       ${genreHtml(m)}`;
     return `<article class="card item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'card__link', inner)}</article>`;
   }
+  // カメラの印を、名前の最後（コラボ表記があればその中）にくっつけて、印だけが次の行に落ちないようにする
+  function withCam(nameHtml, cam) {
+    return /<\/span>$/.test(nameHtml) ? nameHtml.replace(/<\/span>$/, cam + '</span>') : `<span class="nowrap">${nameHtml}${cam}</span>`;
+  }
   function lrowHtml(m) {
     // 開ける機種で写真があれば、名前の横にカメラの印（表の一覧でも、開くと写真があると伝える）
     const cam = isOpenable(m) && PHOTOS[m.id] ? '<svg class="lrow__cam" role="img" aria-label="写真あり" width="16" height="14" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1.5 4.5h3l1.2-2h4.6l1.2 2h3v8h-13z"/><circle cx="8" cy="8.3" r="2.4"/></svg>' : '';
     // ジャンルは検索中だけ出す（何に当たったかが分かるように）
     const genre = m.genre ? `<span class="lrow__genre">${esc(m.genre)}</span>` : '';
-    const inner = `<span class="lrow__name">${collabHtml(m.name)}${cam}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>${genre}`;
+    const inner = `<span class="lrow__name">${cam ? withCam(collabHtml(m.name), cam) : collabHtml(m.name)}</span><span class="lrow__brand">${esc(m.brand)}</span><span class="lrow__drv">${esc(m.drivers)}</span><span class="lrow__meta">${esc(m.brand)}・${esc(m.drivers)}</span><span class="lrow__catch${m.catch ? '' : ' is-empty'}">${esc(m.catch || '—')}</span>${genre}`;
     return `<li class="lrow item${m.pending ? ' is-pending' : ''}" ${dataAttrs(m)}>${wrapLink(m, 'lrow__link', inner)}</li>`;
   }
   // C・D・評価外はメーカーとドライバ構成を出す。C はひとことなし、D は合わない理由、評価外は評価できない理由をひとこと添える
