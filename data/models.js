@@ -330,7 +330,7 @@ const MODELS = [
   {"id": "aurora-ultra", "brand": "RoseSelsa", "name": "Aurora Ultra", "rank": "X", "axis": [], "drivers": "1DD+1Planar", "catch": "装着感が合わず評価外", "genre": ""},
 
   {
-    id:'cano-cristales', tempo:{ range:[2,5], best:[2,4] }, brand:'HiSenior', name:'Cano Cristales', rank:'S', axis:['power'], ev:'listened', photoPos:'35% 55%', photoZoom:1.0,
+    id:'cano-cristales', tempo:{ range:[2,5], best:[2,4] }, brand:'Hisenior', name:'Cano Cristales', rank:'S', axis:['power'], ev:'listened', photoPos:'35% 55%', photoZoom:1.0,
     drivers:'2DD+8BA',
     catch:'荒ぶる暴力の大洪水',
     lead:'実在する鮮やかな川がモチーフの本機。見た目は幻想的だけど、実は極彩色の水が鉄砲水の如く押し寄せるウルトラバイオレンスな子。',
