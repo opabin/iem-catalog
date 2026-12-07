@@ -130,7 +130,7 @@ const MODELS = [
     related:[
       ['cincotres','華やかさと見通しのEstrella、冷たく精密なCincotres'],
       ['lucifer','華やかさと見通しのEstrella、熱さと厚さのLucifer'],
-      ['hydro','広さと歌のEstrella、近さと厚みのHydro'],
+      ['hydro','広さと華やかさのEstrella、近さと厚みのHydro'],
     ],
     log:[],
   },
@@ -186,7 +186,7 @@ const MODELS = [
     ],
     setup:'SoundsGood Dooars / Eloit Velvet / M5 Ultra（スイッチ：1011）',
     related:[
-      ['estrella','広さと歌のEstrella、近さと厚みのHydro'],
+      ['estrella','広さと華やかさのEstrella、近さと厚みのHydro'],
       ['canon','近さと厚みのHydro、勢いと荒削りのCanon'],
     ],
     log:[],
