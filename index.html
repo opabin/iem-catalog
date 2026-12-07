@@ -205,6 +205,18 @@
   <filter id="lift-soft" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="table" tableValues="0 0.095 0.23 0.36 0.47 0.57 0.67 0.76 0.85 0.93 1"/><feFuncG type="table" tableValues="0 0.095 0.23 0.36 0.47 0.57 0.67 0.76 0.85 0.93 1"/><feFuncB type="table" tableValues="0 0.095 0.23 0.36 0.47 0.57 0.67 0.76 0.85 0.93 1"/></feComponentTransfer></filter>
 </svg>
 
+<script>
+  // アクセス解析（GoatCounter）。公開URLのときだけ読み込む。?v=2 などの付け足しは除いて数える。
+  if (location.hostname === 'opabin.github.io') {
+    window.goatcounter = { path: function (p) { return p.replace(/\?.*$/, ''); } };
+    var gc = document.createElement('script');
+    gc.async = true;
+    gc.src = 'https://gc.zgo.at/count.js';
+    gc.dataset.goatcounter = 'https://GOATCOUNTER_CODE.goatcounter.com/count';
+    gc.onload = function () { (window.goatcounter.queue || []).forEach(function (v) { window.goatcounter.count(v); }); };
+    document.body.appendChild(gc);
+  }
+</script>
 <script src="data/models.js"></script>
 <script src="data/wishlist.js"></script>
 <script src="data/artists.js"></script>

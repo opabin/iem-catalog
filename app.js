@@ -584,6 +584,18 @@
   // 動きを減らす設定の人には、開閉のアニメーションを付けない（閉じるのも待たない）
   const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let modalCloseTimer = 0;
+  // ---------- アクセス解析（GoatCounter） ----------
+  // 読み込みは index.html（公開URLのときだけ）。トップの表示は count.js が自動で数え、
+  // 機種の詳細と「欲しいもの」は開くたびにここで数える（同じ詳細を開いたままの再描画は数えない）。
+  let lastTracked = '';
+  function track(path, title) {
+    const gc = window.goatcounter;
+    if (!gc || path === lastTracked) return; // 公開URL以外（gc なし）では何もしない
+    lastTracked = path;
+    // 詳細のURLで直接来たときは count.js の読み込みが間に合わないので、読み込み後に送る
+    if (typeof gc.count === 'function') gc.count({ path, title, event: false });
+    else (gc.queue = gc.queue || []).push({ path, title, event: false });
+  }
   function showModal(m) {
     const modal = $('#modal'), panel = $('#modalPanel');
     // 閉じるアニメーションの途中で開き直したら、閉じる処理を取り消す
@@ -608,6 +620,7 @@
     lock(true);
     panel.focus({ preventScroll: true });
     document.title = `${m.name} — メタル脳`;
+    track(`${location.pathname}#${m.id}`, m.name);
     if (wasHidden) navHintOnce();
   }
   // 前後の移動（スワイプ／← → キー）を、初めて詳細を開いたときに一度だけ知らせる
@@ -621,6 +634,7 @@
     if (modal.hidden || modal.classList.contains('is-closing')) return;
     const id = location.hash.slice(1);
     document.title = 'メタル脳 — オパビのイヤホン帳';
+    lastTracked = '';
     const back = (id && $(`[data-open="${CSS.escape(id)}"]`)) || lastFocus;
     const done = () => {
       modal.classList.remove('is-closing');
@@ -821,6 +835,7 @@
     const wish = which === 'wish';
     const show = wish ? $('#viewWish') : $('#viewOwned');
     const switched = show.hidden; // 実際に切り替わるときだけ動かす（詳細の開閉などで呼ばれたときは何もしない）
+    if (wish && switched) track(`${location.pathname}#wish`, '欲しいもの');
     $('#viewOwned').hidden = wish;
     $('#viewWish').hidden = !wish;
     if (switched && !reduceMotion()) {
