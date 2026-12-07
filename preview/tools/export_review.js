@@ -124,7 +124,7 @@ for (const r of RANKS) {
       : m0;
     p(`### ${m.name}`);
     p('');
-    p(`- メーカー／構成：${m.brand}／${m.spec || m.drivers}`);
+    p(`- メーカー／構成：${m.brand}／${m.drivers}`);
     if (roles(m)) p(`- 役割：${roles(m)}`);
     p(`- キャッチ：${m.catch || ''}`);
     if (m.lead) p(`- 紹介：${m.lead}`);

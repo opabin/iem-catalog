@@ -5,7 +5,7 @@ const PHOTOS = {"arete": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "
 const MODELS = [
   {
     id:'doscinco', tempo:{ range:[1,3], best:2 }, brand:'ZiiGaat', name:'Doscinco', rank:'A', axis:['power'], ev:'listened', photoPos:'62% 45%', photoZoom:1.6,
-    drivers:'2DD+3BA', spec:'2DD+3BA',
+    drivers:'2DD+3BA',
     catch:'分厚く包み込む音の壁',
     lead:'ZiiGaatが放つチューニング違いの双子の片割れ、力のDoscinco。',
     genre:'ポストメタル・グルーヴメタル・シンフォゴシック',
@@ -38,7 +38,7 @@ const MODELS = [
   },
   {
     id:'cincotres', tempo:{ range:[3,5], best:4 }, brand:'ZiiGaat', name:'Cincotres', rank:'A', axis:['edge'], ev:'listened', photoPos:'48% 14%', photoZoom:1.25,
-    drivers:'2DD+3BA', spec:'2DD+3BA',
+    drivers:'2DD+3BA',
     catch:'冷徹で精密な機械兵器',
     lead:'ZiiGaatが放つチューニング違いの双子の片割れ、技のCincotres。',
     genre:'マスコア・インダストリアル・Djent・テクデス',
@@ -71,7 +71,7 @@ const MODELS = [
   },
   {
     id:'luna', tempo:{ range:[2,4], best:3 }, brand:'ZiiGaat', name:'Luna', rank:'A', axis:['atmosphere'], ev:'listened', photoPos:'47% 10%', photoZoom:1.25,
-    drivers:'6BA', spec:'6BA / 26Ω / 103dB',
+    drivers:'6BA',
     catch:'森の散策で見つけた陽だまり',
     lead:'ZiiGaat唯一のフルBA機。食わず嫌いは勿体なかった。',
     genre:'ポストブラック・プログレ',
@@ -103,7 +103,7 @@ const MODELS = [
   },
   {
     id:'estrella', tempo:{ range:[3,5], best:4 }, brand:'ZiiGaat', name:'Estrella', rank:'BP', axis:['edge','power'], ev:'listened', photoPos:'50% 8%', photoZoom:1.25,
-    drivers:'2DD+4BA', spec:'2DD+4BA / 7Ω / 108dB',
+    drivers:'2DD+4BA',
     catch:'夜空に煌々と輝くミラーボール',
     lead:'ZiiGaatを集めるきっかけになった一台。技のCincotres、力のDoscincoに続くV3。',
     genre:'メタルコア・シンセ系デスコア・テクニカル系ギターインスト',
@@ -136,7 +136,7 @@ const MODELS = [
   },
   {
     id:'odyssey', brand:'ZiiGaat', name:'Odyssey', rank:'B', axis:['atmosphere','edge'], ev:'listened',
-    drivers:'1DD+3BA', spec:'1DD+3BA / 18Ω / 104dB',
+    drivers:'1DD+3BA',
     catch:'果てなき音場を旅する航海者',
     lead:'Arcadiaの姉妹機。ローで押すArcadiaに対して、こちらは分離と音場で聴かせる。弱い音まで拾い上げる、見通しの良い子。',
     genre:'メロデス・ブラック・ポストブラック',
@@ -161,7 +161,7 @@ const MODELS = [
   },
   {
     id:'hydro', tempo:{ range:[3,5], best:5 }, brand:'CCA', name:'Hydro', rank:'BP', axis:['edge','power'], ev:'listened', photoPos:'50% 12%', photoZoom:1.25,
-    drivers:'2DD+8BA', spec:'2DD+8BA',
+    drivers:'2DD+8BA',
     catch:'鋭い刃を振りかざす突撃兵',
     lead:'KZ・CCA到達点の一つ。8mmと7mmの異径2DDに8BAを載せたマシマシ10ドライバー機。物量で押すかと思いきや、一点突破の突撃が持ち味の子。',
     genre:'ファストブラック・オールドスクールデス・スラッシュ',
@@ -193,7 +193,7 @@ const MODELS = [
   },
   {
     id:'himalaya', tempo:{ range:[2,4], best:3 }, brand:'NICEHCK', name:'Himalaya', rank:'BP', axis:['atmosphere','power'], ev:'listened', photoPos:'50% 12%', photoZoom:1.25,
-    drivers:'1DD', spec:'1DD / 22Ω / 110dB',
+    drivers:'1DD',
     catch:'白銀を戴く雄々しき山脈',
     lead:'NICEHCK山脈シリーズ第一弾。山の如くどっしりとしたベースに、見通しの良い音場が魅力。ノズルは別売りのステンレスを使用。',
     genre:'スラッシュ・メロデス・シンフォニック・正統派',
@@ -237,7 +237,7 @@ const MODELS = [
   {"id": "wuzetian-legend", "brand": "Tangzu", "name": "武則天 Legend", "rank": "BM", "ev": "listened", "axis": [], "drivers": "2Planar", "catch": "線の細い派手好きで神経質な女帝", "genre": ""},
   {
     id:'canon', tempo:{ range:[3,5], best:5 }, brand:'Yanyin', name:'Canon', rank:'BP', axis:['edge'], ev:'listened', photoPos:'45% 65%', photoZoom:1.4,
-    drivers:'1DD+4BA', spec:'1DD+4BA / 10Ω / 108dB',
+    drivers:'1DD+4BA',
     catch:'荒野に放たれた鉄砲玉',
     lead:'Yanyinの初代Canon。スイッチは101固定。走ってる姿が似合う子。',
     genre:'スラッシュ・グラインド・スウェディッシュデス・初期ブラック',
@@ -331,7 +331,7 @@ const MODELS = [
 
   {
     id:'cano-cristales', tempo:{ range:[2,5], best:[2,4] }, brand:'HiSenior', name:'Cano Cristales', rank:'S', axis:['power'], ev:'listened', photoPos:'35% 55%', photoZoom:1.0,
-    drivers:'2DD+8BA', spec:'2DD+8BA / 15Ω / 113dB',
+    drivers:'2DD+8BA',
     catch:'荒ぶる暴力の大洪水',
     lead:'実在する鮮やかな川がモチーフの本機。見た目は幻想的だけど、実は極彩色の水が鉄砲水の如く押し寄せるウルトラバイオレンスな子。',
     genre:'スラム・デスコア・極悪ハードコア・インダストリアル',
@@ -367,7 +367,7 @@ const MODELS = [
   {
     id:'lucifer', tempo:{ range:[3,5], best:4 }, brand:'ARTPICAL', name:'Lucifer', rank:'S', axis:['power','edge'], ev:'listened',
     photoPos:'55% 55%',
-    drivers:'1DD', spec:'1DD / 10mm チタン振動板 / 64Ω',
+    drivers:'1DD',
     catch:'悪魔の激情増幅装置',
     lead:'エッジーでマッシブでエモーショナルな情熱の堕天使。君、実はベリアルって名前だったりしない？',
     genre:'メロデス・メタルコア・デスラッシュ・スラッシュ',
@@ -403,7 +403,7 @@ const MODELS = [
   {
     id:'martilo', tempo:{ range:[1,3], best:2 }, brand:'Punch Audio', name:'Martilo', rank:'S', axis:['power','atmosphere'], ev:'listened',
     photoPos:'56% 55%', photoZoom:1.6,
-    drivers:'2DD+2BA+1Planar', spec:'2DD+2BA+1Planar / 9Ω / 100dB',
+    drivers:'2DD+2BA+1Planar',
     catch:'熟練職人による重撃',
     lead:'スペイン語のハンマー（martillo）が名の由来らしい本機。その名に恥じぬ重いローエンドと、職人気質で精密な中高域が魅力。',
     genre:'オルタナメタル・ゴシック・ニューメタル・グルーヴメタル',
@@ -440,7 +440,7 @@ const MODELS = [
   {
     id:'arcadia', tempo:{ range:[1,3], best:1 }, brand:'ZiiGaat', name:'Arcadia', rank:'A', axis:['power'], ev:'listened', photoPos:'55% 60%', photoZoom:1.3,
     photoDim:0.96, // 明るさのギャップを活かすため補正は最低限
-    drivers:'1DD+2BA', spec:'1DD+2BA / 12Ω / 106dB',
+    drivers:'1DD+2BA',
     catch:'重く押し潰す底無し沼',
     lead:'派手なルックスで一見パリピ系かと思いきや、ローの量感で重く陰鬱にどっぷり沈めてくる子。',
     genre:'ドゥーム・スラッジ・デプレブラック・ドローン',
@@ -471,7 +471,7 @@ const MODELS = [
   },
   {
     id:'gabriel', tempo:{ range:[3,5], best:4 }, brand:'ARTPICAL', name:'Gabriel', rank:'A', axis:['edge','atmosphere'], ev:'listened', photoPos:'50% 30%', photoZoom:1.45,
-    drivers:'3MPD+2BA', spec:'3 Micro Planar + 2BA',
+    drivers:'3MPD+2BA',
     catch:'意外とやんちゃな大天使',
     lead:'MPDとBAを組み合わせる機種は数あれど、MPDを2基、低域にあててる個性的な子。',
     genre:'Djent・インダストリアル・プログレ・メロスピ',

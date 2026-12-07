@@ -385,6 +385,7 @@
     $('#searchRow').hidden = true;
     $('#searchBtn').setAttribute('aria-expanded', 'false');
     $('#searchInput').value = '';
+    $('#tiers').style.minHeight = '';
     if (query) { query = ''; applyFilter(); }
     $('#searchBtn').focus();
   }
@@ -394,9 +395,17 @@
     $('#searchInput').addEventListener('input', e => {
       query = norm(e.target.value).trim();
       applyFilter();
-      // 結果が上にある場合に備えて、一覧の先頭へ寄せる
-      const top = $('#viewOwned').getBoundingClientRect().top + window.scrollY;
-      if (window.scrollY > top) window.scrollTo(0, top);
+      // 結果が少なくてもページの高さが足りるようにして、スマホでキーボードが出ていても結果を上に寄せられるようにする
+      $('#tiers').style.minHeight = query ? '100vh' : '';
+      // 最初の結果が見える位置まで送る（上にある場合も、画面の外にある場合も）
+      const first = query && [...document.querySelectorAll('#tiers .item')].find(el => el.offsetParent);
+      if (first) {
+        const navH = $('.ranktabs').offsetHeight;
+        window.scrollTo(0, Math.max(0, first.getBoundingClientRect().top + window.scrollY - navH - 12));
+      } else {
+        const top = $('#viewOwned').getBoundingClientRect().top + window.scrollY;
+        if (window.scrollY > top) window.scrollTo(0, top);
+      }
     });
     $('#searchInput').addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); closeSearch(); } if (e.key === 'Enter') e.target.blur(); });
   }
@@ -515,7 +524,7 @@
         <div class="dlg__info">
           <div class="dlg__rankrow">
             <div class="dlg__rank${m.rank === 'S' ? ' is-S' : ''}${r.label.length > 2 ? ' is-sm' : ''}" style="--rk:var(--${main || 'none'})">${r.label}</div>
-            <div class="dlg__spec">${esc(m.brand)}<br>${esc(m.spec || m.drivers)}${roleOf(m).length ? `<span class="chips">${roleChips(m)}</span>` : ''}</div>
+            <div class="dlg__spec">${esc(m.brand)}<br>${esc(m.drivers)}${roleOf(m).length ? `<span class="chips">${roleChips(m)}</span>` : ''}</div>
           </div>
           <h2 class="name dlg__name" id="dlgTitle">${nameHtml(m)}</h2>
           <p class="dlg__catch">${esc(m.catch)}</p>
@@ -604,22 +613,31 @@
   }
   // 先に画面を閉じてから履歴を整える（埋め込み表示などで back が外側に吸われても1回で閉じる）
   const clearHash = () => history.replaceState(null, '', location.pathname + location.search);
+  // 「比べるなら」で移った回数。ブラウザの「戻る」で前の機種へ帰れるよう、その分だけ履歴に積む
+  let pushDepth = 0;
+  let pendingClear = false;
   function closeModal() {
-    const id = location.hash.slice(1);
     hideModal();
-    if (openedInPage) {
-      openedInPage = false;
-      history.back();
-      // back が効かなかった（ハッシュが残った）ときは直接消す
-      setTimeout(() => { if (location.hash.slice(1) === id) clearHash(); }, 350);
+    // 積んだ履歴と、一覧から開いた1回分をまとめて戻す
+    const n = pushDepth + (openedInPage ? 1 : 0);
+    pendingClear = !openedInPage; // URL から直接開いたときは、戻った先のハッシュも消す
+    openedInPage = false;
+    pushDepth = 0;
+    if (n > 0) {
+      history.go(-n);
+      // 戻れなかった（ハッシュが残った）ときは直接消す
+      setTimeout(() => { if (byId[location.hash.slice(1)]) { pendingClear = false; clearHash(); hideModal(); } }, 350);
     } else {
+      pendingClear = false;
       clearHash();
     }
   }
   let navDir = 0; // 前後の移動の向き（次へ＝1、前へ＝-1、比較リンクなど向きのない移動＝0）
   function gotoModel(id, dir = 0) {
     navDir = dir;
-    history.replaceState(null, '', '#' + id);
+    // 前後の送りは履歴に積まない。比較リンクは積んで「戻る」で帰れるようにする
+    if (dir === 0) history.pushState({ d: ++pushDepth }, '', '#' + id);
+    else history.replaceState(history.state, '', '#' + id);
     route();
   }
   function bindModal() {
@@ -805,6 +823,8 @@
       else { history.pushState(null, '', location.pathname + location.search); route(); }
     });
     window.addEventListener('hashchange', () => {
+      if (pendingClear) { pendingClear = false; clearHash(); hideModal(); return; }
+      pushDepth = (history.state && history.state.d) || 0;
       if (!byId[location.hash.slice(1)]) openedInPage = false;
       route();
     });

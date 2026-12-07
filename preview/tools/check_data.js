@@ -26,7 +26,7 @@ const RANKS = ['S', 'A', 'BP', 'B', 'BM', 'C', 'D', 'X'];
 const FULL = ['S', 'A', 'BP'];
 const ROLES = ['power', 'edge', 'atmosphere'];
 const KEYS = new Set(['id', 'pending', 'brand', 'name', 'rank', 'axis', 'ev', 'photoPos', 'photoZoom', 'photoDim',
-  'drivers', 'spec', 'catch', 'lead', 'genre', 'good', 'bad', 'fit', 'verdict', 'tone', 'tempo', 'songs', 'setup', 'related', 'log']);
+  'drivers', 'catch', 'lead', 'genre', 'good', 'bad', 'fit', 'verdict', 'tone', 'tempo', 'songs', 'setup', 'related', 'log']);
 const isStr = v => typeof v === 'string' && v.trim() !== '';
 const byId = {};
 
