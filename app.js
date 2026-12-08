@@ -489,9 +489,9 @@
       const on = i >= lo && i <= hi, best = bests.includes(i);
       return `<span class="tempo__cell${on ? ' is-on' : ''}${best ? ' is-best' : ''}"></span>`;
     }).join('');
-    const label = ['', '遅い', 'やや遅い', '中くらい', 'やや速い', '速い'];
+    const label = ['', '遅い', 'やや遅い', '中くらいの', 'やや速い', '速い'];
     const bestWord = bests.length > 1 ? '特に合う' : 'いちばん合う';
-    const desc = `合う速さ：${label[lo]}〜${label[hi]}${bests.length ? `（${bestWord}のは${bests.map(n => label[n]).join('と')}曲）` : ''}`;
+    const desc = `合う速さ：${label[lo].replace(/の$/, '')}〜${label[hi].replace(/の$/, '')}${bests.length ? `（${bestWord}のは${bests.map(n => label[n]).join('と')}曲）` : ''}`;
     return `<section class="dsec"><h3 class="label">合う曲の速さ</h3>
       <div class="tempo" role="img" aria-label="${desc}">
         <div class="tempo__bar">${cells}</div>

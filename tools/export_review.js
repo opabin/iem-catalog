@@ -63,7 +63,7 @@ function tempoText(t) {
   const lo = Math.max(1, Math.min(...t.range)), hi = Math.min(5, Math.max(...t.range));
   const bests = (Array.isArray(t.best) ? t.best : t.best ? [t.best] : []).filter(n => n >= 1 && n <= 5);
   const word = bests.length > 1 ? '特に合う' : 'いちばん合う';
-  return `${TEMPO_LABEL[lo]}〜${TEMPO_LABEL[hi]}${bests.length ? `（${word}のは${bests.map(n => TEMPO_LABEL[n]).join('と')}曲）` : ''}`;
+  return `${TEMPO_LABEL[lo]}〜${TEMPO_LABEL[hi]}${bests.length ? `（${word}のは${bests.map(n => TEMPO_LABEL[n] + (n === 3 ? 'の' : '')).join('と')}曲）` : ''}`;
 }
 
 // はじめに（index.html の about）の文章
