@@ -7,8 +7,8 @@
 
   // ---------- 定義 ----------
   const RANKS = [
-    { key: 'S',  label: 'S',    desc: '鳥肌が立つレベル。末永く付き合う主力', view: 'srow' },
-    { key: 'A',  label: 'A',    desc: 'その役割で手持ちの1番手。得意分野が違えば並ぶことも', view: 'card' },
+    { key: 'S',  label: 'S',    desc: '鳥肌が立つレベル。末永く付き合う別格の主力', view: 'srow' },
+    { key: 'A',  label: 'A',    desc: 'その役割の主力。同じ役割でも得意分野が違えば、複数いることも', view: 'card' },
     { key: 'BP', label: 'B+',   desc: 'ヘビロテではないが、すぐ手が届く位置', view: 'card' },
     { key: 'B',  label: 'B',    desc: '良好。出番は少なめ', view: 'ledger' },
     { key: 'BM', label: 'B-',   desc: '良好だが、手持ちの他の子で足りている', view: 'ledger' },
