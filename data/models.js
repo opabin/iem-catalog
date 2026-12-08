@@ -297,7 +297,7 @@ const MODELS = [
     genre:'ドゥーム・ストーナー・グルーヴメタル',
     verdict:'ミッドテンポのグルーヴと、ほの暗く温かい空気ならお任せ。**ゆったり重低音に揺られたい**時に。',
   },
-  {"id": "rinko", "brand": "SeeAudio", "name": "Rinko", "rank": "BM", "ev": "listened", "axis": [], "drivers": "1DD+1Planar", "catch": "SeeAudioの看板娘が回すミラーボール", "genre": ""},
+  {"id": "rinko", "brand": "SeeAudio", "name": "Rinko", "rank": "BM", "ev": "listened", "axis": [], "drivers": "1DD+1Planar", "catch": "スポットライトを浴びて踊るSeeAudioの看板娘", "genre": ""},
   {"id": "conch-v12", "brand": "ivipQ", "name": "Conch V12", "rank": "BM", "axis": [], "drivers": "2DD+6BA", "catch": "大きなほら貝の厚い響き", "genre": ""},
   {"id": "athena", "brand": "TFZ", "name": "Athena（× Angelears）", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "硬質でスピーディーな戦いの女神", "genre": ""},
   {"id": "yaksha", "brand": "Kinera Celest", "name": "Yaksha", "rank": "BM", "axis": [], "drivers": "2DD+1BA+1MPD", "catch": "牙を隠したV字の夜叉", "genre": ""},
