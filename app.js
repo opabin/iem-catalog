@@ -60,11 +60,20 @@
     const mm = String(name).match(/^(.*?)(（×[^）]*）)$/);
     return mm ? `${esc(mm[1])}<span class="collab">${esc(mm[2])}</span>` : esc(name);
   }
-  function nameHtml(m) {
+  // 「名前（× 相手）」を [名前, 相手] に分ける
+  function splitCollab(name) {
+    const mm = String(name).match(/^(.*?)（×\s*([^）]*)）$/);
+    return mm ? [mm[1], mm[2]] : [String(name), ''];
+  }
+  // plain: コラボ表記を外す（一覧カードでは相手名をブランド行に回すため）
+  function nameHtml(m, plain) {
     const [main] = roleOf(m);
     const ini = main ? `var(--${main}-t)` : 'var(--ink)';
-    return `<span class="ini" style="--ini:${ini}">${esc(m.name.charAt(0))}</span>${collabHtml(m.name.slice(1))}`;
+    const rest = plain ? esc(splitCollab(m.name)[0].slice(1)) : collabHtml(m.name.slice(1));
+    return `<span class="ini" style="--ini:${ini}">${esc(m.name.charAt(0))}</span>${rest}`;
   }
+  // 一覧カードのブランド行。コラボ機は「ブランド × 相手」にする（名前の横に置くと役割ラベルが次の行に落ちるため）
+  const brandHtml = m => { const partner = splitCollab(m.name)[1]; return esc(m.brand) + (partner ? ` × ${esc(partner)}` : ''); };
   function roleChips(m) {
     return roleOf(m).map(a => `<b class="rchip" style="background:var(--${a}-l)">${ROLES[a].label}</b>`).join('');
   }
@@ -107,12 +116,12 @@
 
   // ---------- 一覧の描画 ----------
   // 機種名の右に役割ラベル、ジャンルは独立した行にする（ラベルとジャンルの横並びで行がガタつかないように）
-  const nameRow = m => `<div class="namerow"><h3 class="name">${nameHtml(m)}</h3>${roleOf(m).length ? `<span class="chips">${roleChips(m)}</span>` : ''}</div>`;
+  const nameRow = m => `<div class="namerow"><h3 class="name">${nameHtml(m, true)}</h3>${roleOf(m).length ? `<span class="chips">${roleChips(m)}</span>` : ''}</div>`;
   const genreHtml = m => m.genre ? `<p class="genre">${esc(m.genre)}</p>` : '';
   function srowHtml(m) {
     const inner = `${matHtml(m, 'card', { dots: true, sizes: '(max-width:720px) 132px, 400px' })}
       <div>
-        <div class="meta"><span>${esc(m.brand)}</span><span>${esc(m.drivers)}</span></div>
+        <div class="meta"><span>${brandHtml(m)}</span><span>${esc(m.drivers)}</span></div>
         ${nameRow(m)}
         <p class="catch">${esc(m.catch)}</p>
         ${m.lead ? `<p class="srow__lead">${esc(m.lead)}</p>` : ''}
@@ -122,7 +131,7 @@
   }
   function cardHtml(m) {
     const inner = `${matHtml(m, 'card', { dots: m.rank === 'A' })}
-      <div class="meta"><span>${esc(m.brand)}</span><span>${esc(m.drivers)}</span></div>
+      <div class="meta"><span>${brandHtml(m)}</span><span>${esc(m.drivers)}</span></div>
       ${nameRow(m)}
       <p class="catch">${esc(m.catch || '（ひとこと未記入）')}</p>
       ${genreHtml(m)}`;
