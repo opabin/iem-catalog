@@ -73,7 +73,7 @@ const MODELS = [
     id:'luna', tempo:{ range:[2,4], best:3 }, brand:'ZiiGaat', name:'Luna', rank:'A', axis:['atmosphere'], ev:'listened', photoPos:'47% 10%', photoZoom:1.25,
     drivers:'6BA',
     catch:'森の散策で見つけた陽だまり',
-    lead:'ZiiGaat唯一のフルBA機。食わず嫌いは勿体なかった。',
+    lead:'ZiiGaatが贈る初のフルBA機。食わず嫌いは勿体なかった。',
     genre:'ポストブラック・プログレ',
     good:['フルBAとは思えない、量感のあるベースライン',
           '程よい残響感で、空間系のかかったクリーンアルペジオが映える。どこか懐かしい温かさも良き',
