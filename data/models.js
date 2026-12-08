@@ -299,7 +299,7 @@ const MODELS = [
   },
   {"id": "rinko", "brand": "SeeAudio", "name": "Rinko", "rank": "BM", "ev": "listened", "axis": [], "drivers": "1DD+1Planar", "catch": "SeeAudioの看板娘が回すミラーボール", "genre": ""},
   {"id": "conch-v12", "brand": "ivipQ", "name": "Conch V12", "rank": "BM", "axis": [], "drivers": "2DD+6BA", "catch": "大きなほら貝の厚い響き", "genre": ""},
-  {"id": "athena", "brand": "TFZ", "name": "Athena", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "硬質でスピーディーな戦いの女神", "genre": ""},
+  {"id": "athena", "brand": "TFZ", "name": "Athena（× Angelears）", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "硬質でスピーディーな戦いの女神", "genre": ""},
   {"id": "yaksha", "brand": "Kinera Celest", "name": "Yaksha", "rank": "BM", "axis": [], "drivers": "2DD+1BA+1MPD", "catch": "牙を隠したV字の夜叉", "genre": ""},
   {"id": "night-elf", "brand": "CVJ", "name": "Night Elf", "rank": "BM", "axis": [], "drivers": "3DD", "catch": "分厚いリフを刻む猫耳魔女っ娘", "genre": ""},
   {"id": "neko", "brand": "CVJ", "name": "Neko 青春版", "rank": "BM", "axis": [], "drivers": "1DD", "catch": "気まぐれで軽快なゆる猫", "genre": ""},
