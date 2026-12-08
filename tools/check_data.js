@@ -119,7 +119,8 @@ for (const m of MODELS) {
     const back = (t.related || []).find(r => r[0] === m.id);
     if (!back) err(m, `${id} 側にこの機種への比較がない（片道）`);
     else if (back[1] !== text) err(m, `${id} との比較文が両側で違う「${text}」／「${back[1]}」`);
-    if (!text.includes(m.name.split(' ')[0]) || !text.includes(t.name.split(' ')[0])) warn(m, `比較文に両方の機種名が入っていない（${text}）`);
+    const sn = x => x.name.replace(/（×[^）]*）/, '').split(' ')[0];
+    if (!text.includes(sn(m)) || !text.includes(sn(t))) warn(m, `比較文に両方の機種名が入っていない（${text}）`);
   });
 
   // ---- 写真 ----

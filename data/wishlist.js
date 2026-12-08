@@ -6,7 +6,7 @@ const WISHLIST = [
   { brand: 'ZiiGaat', name: 'Crescent', drivers: '2DD+2BA' },
   { brand: 'ZiiGaat', name: 'Arete II（× Fresh Reviews）', drivers: '1DD+4BA' },
   { brand: 'ZiiGaat', name: 'Samsam（× 0DiBi）', drivers: '3DD+3BA' },
-  { brand: 'ZiiGaat', name: 'Seraphim（× Jay Audio）', drivers: '2DD+3BA' },
+  { brand: 'ZiiGaat', name: 'Seraphim（× Jays Audio）', drivers: '2DD+3BA' },
   { brand: 'Yanyin', name: 'Carmen', drivers: '10BA' },
   { brand: 'Yanyin', name: 'Baker', drivers: '6BA+2Planar' },
   { brand: 'RoseSelsa', name: 'CJ20（× AAV）', drivers: '1Planar' },
@@ -26,5 +26,5 @@ const WISHLIST = [
   { brand: 'FATfreq', name: 'Deuce（× HBB）', drivers: '2DD' },
   { brand: 'FATfreq', name: 'Scarlet Mini', drivers: '1DD+2BA' },
   { brand: 'Thieaudio', name: 'Hype 10', drivers: '2DD+10BA' },
-  { brand: 'Thieaudio', name: 'Origin', drivers: '1DD+1BC+4BA' }
+  { brand: 'Thieaudio', name: 'Origin', drivers: '1DD+4BA+2EST+1BC' }
 ];

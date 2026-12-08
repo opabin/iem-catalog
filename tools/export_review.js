@@ -159,7 +159,7 @@ for (const r of RANKS) {
     }
     if ((m.related || []).length) {
       p('**比べるなら**');
-      for (const [id, text] of m.related) p(`- ${byId[id] ? byId[id].name : id}：${text}`);
+      for (const [id, text] of m.related) p(`- ${byId[id] ? byId[id].name.replace(/（×[^）]*）/, '') : id}：${text}`);
       p('');
     }
     if (m.setup) { p(`**試聴環境**：${m.setup}`); p(''); }

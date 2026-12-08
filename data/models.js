@@ -102,7 +102,7 @@ const MODELS = [
     log:[],
   },
   {
-    id:'estrella', tempo:{ range:[3,5], best:4 }, brand:'ZiiGaat', name:'Estrella', rank:'BP', axis:['edge','power'], ev:'listened', photoPos:'50% 8%', photoZoom:1.25,
+    id:'estrella', tempo:{ range:[3,5], best:4 }, brand:'ZiiGaat', name:'Estrella（× Jays Audio）', rank:'BP', axis:['edge','power'], ev:'listened', photoPos:'50% 8%', photoZoom:1.25,
     drivers:'2DD+4BA',
     catch:'夜空に煌々と輝くミラーボール',
     lead:'ZiiGaatを集めるきっかけになった一台。技のCincotres、力のDoscincoに続くV3。',
@@ -438,7 +438,7 @@ const MODELS = [
     ],
   },
   {
-    id:'arcadia', tempo:{ range:[1,3], best:1 }, brand:'ZiiGaat', name:'Arcadia', rank:'A', axis:['power'], ev:'listened', photoPos:'55% 60%', photoZoom:1.3,
+    id:'arcadia', tempo:{ range:[1,3], best:1 }, brand:'ZiiGaat', name:'Arcadia（× HBB）', rank:'A', axis:['power'], ev:'listened', photoPos:'55% 60%', photoZoom:1.3,
     photoDim:0.96, // 明るさのギャップを活かすため補正は最低限
     drivers:'1DD+2BA',
     catch:'重く押し潰す底無し沼',
@@ -489,7 +489,7 @@ const MODELS = [
       stage:['高さのある立体感', '解像感は十分', '定位はやや甘め'],
     },
     songs:[
-      ['Born Of Osiris - Follow The Sign','https://youtu.be/jy2MLw_JMJk',true,'スペーシーで浮遊感のある神秘的なシンセと、Djent由来の硬質で細く刻むリフ。'],
+      ['Born Of Osiris - Follow The Signs','https://youtu.be/jy2MLw_JMJk',true,'スペーシーで浮遊感のある神秘的なシンセと、Djent由来の硬質で細く刻むリフ。'],
       ['Cynic - Veil of Maya','https://youtu.be/-p0X7_zQEng',false,'ボコーダーによる幻惑的な空気感と、綿密に組まれたバンドアンサンブル。'],
       ['Fear Factory - Replica','https://youtu.be/7RJsRQOneMY',false,'冷徹でマシーナリーなリフとビート、それに呼応する有機的なクリーンヴォーカルのコントラスト。'],
       ['DragonForce - Through The Fire And Flames','https://youtu.be/0jgrCKhxE1s',false,'みんな大好き8bit的ピコピコギターソロ、タイトに激走するツーバスの疾走感。'],
