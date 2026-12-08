@@ -616,6 +616,8 @@ button.vs__item{cursor:pointer}
 .song > a:hover .song__title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 @media (max-width:720px){.songs__list{grid-template-columns:minmax(0,1fr);gap:12px}}
 .nobr{white-space:nowrap}
+/* 文節ごとのまとまり。改行は文節の切れ目でだけ起きる（画面幅で単語の途中が割れないように） */
+.phr{display:inline-block}
 
 /* ランク見出しの「?」：押すと「はじめに」のランクの説明へ */
 .tier__help{display:inline-grid;place-items:center;width:22px;height:22px;margin-left:8px;padding:0;border:1.5px solid var(--ink);border-radius:50%;background:var(--bg);color:var(--ink);font-family:var(--f-en);font-weight:700;font-size:13px;line-height:1;cursor:pointer;vertical-align:2px}
