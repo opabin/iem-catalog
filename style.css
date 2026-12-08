@@ -483,7 +483,9 @@ button.vs__item{cursor:pointer}
   .tier--BP .tier__rank,.tier--B .tier__rank{font-size:56px;text-shadow:3px 3px 0 var(--rk)}
   .tier--BM .tier__rank{font-size:48px;text-shadow:3px 3px 0 var(--none)}
   .tier--C .tier__rank,.tier--D .tier__rank{font-size:40px}
-  .tier__desc{font-size:15px}
+  .tier__desc{font-size:15px;order:3;flex-basis:100%}
+  /* 機種数はランク文字と同じ行の右端に置く（説明が2行になると、数だけ次の行に落ちて間延びするため） */
+  .tier__count{order:2}
 
   /* S：サムネイル＋文字の行 */
   .srow__link{grid-template-columns:132px minmax(0,1fr);gap:14px;padding:14px 0}
