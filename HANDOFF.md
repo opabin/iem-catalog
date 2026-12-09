@@ -9,6 +9,33 @@
 - 2026-12-09 公開。noindex は外し済み。X の告知ポストは固定済み（@opabin666）
 - 素の HTML / CSS / JavaScript だけの静的サイト。ビルドなし
 
+## よく使うリンク（所有者がチャットで聞いたら、ここから答える）
+
+| 用途 | URL |
+|---|---|
+| アクセス解析（GoatCounter の管理画面） | https://metal-nou.goatcounter.com |
+| フォームの回答を見る（Google フォームの「回答」タブ） | https://docs.google.com/forms/d/1gf41mpp2l0Dz15B-pqKRrlsyTUVpxgI_Us3ZOHvgNtY/edit#responses |
+| フォーム（訪問者が使う公開リンク） | https://forms.gle/ynwt7bfH5A2tWJQp6 |
+| 公開サイト | https://opabin.github.io/iem-catalog/ |
+
+- どちらの管理画面も、所有者のアカウントでログインしているときだけ開ける。
+- フォームに回答が来るとメールで通知される。回答の一覧は、上の URL の「回答」タブで「概要」「個別」を切り替えて見る。
+
+### アクセス解析の見方（GoatCounter）
+
+- 数える場所（`index.html` と `app.js` の `track()`）
+  - トップ：`/iem-catalog/`（ページを開くたびに、自動で数える）
+  - 機種の詳細：`/iem-catalog/#lucifer` のように、機種の id ごとに数える。タイトルは機種名
+  - ほしいもの：`/iem-catalog/#wish`
+  - 数えるのは公開 URL で見られたときだけ。手元やプレビューでの表示は数えない
+- 管理画面で見るところ
+  - 上の期間：12/8 以前はテスト訪問が混ざるので、**12/9 以降**にして見る
+  - Pages：どの詳細がよく開かれているか（`#id` ごと）
+  - Referrers：どこから来たか（`t.co` は X から）
+  - Sizes：スマホ（〜 Phones）とパソコンの割合
+  - Browsers / Systems / Locations：ブラウザ・OS・国
+- Claude は管理画面にログインできないので、数字を一緒に見たいときは、画面のスクリーンショットか数字を貼ってもらう
+
 ## ファイル
 
 | ファイル | 中身 |
@@ -46,8 +73,8 @@
 
 ## 公開後に入れた仕組み
 
-- アクセス解析：GoatCounter（metal-nou）。12/8 以前はテスト訪問が混ざるので、12/9 以降で見る
-- 感想・バグ報告フォーム：https://forms.gle/ynwt7bfH5A2tWJQp6 （Google フォーム、匿名、メール通知オン）。はじめにとフッターにリンク
+- アクセス解析：GoatCounter（metal-nou）。URL と見方は「よく使うリンク」
+- 感想・バグ報告フォーム：Google フォーム（匿名、メール通知オン）。はじめにとフッターにリンク。URL は「よく使うリンク」
 - スマホでは、画面下に出すもの（絞り込み・お知らせ・コピー欄）をすべて上寄せにしている。X のアプリ内ブラウザが画面下にパネルを重ねるため
 - 絞り込みの件数は、もう一方の項目の選択に連動。0件の選択肢は薄くして押せなくする
 
