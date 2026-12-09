@@ -588,8 +588,8 @@ button.vs__item{cursor:pointer}
   /* 「表示」「リセット」はタイトルのすぐ下に置き、スクロールしても上に残す。
      X などのアプリ内ブラウザは画面下に自前のパネルを重ねるため、下端のボタンが隠れてしまう */
   .sheet__panel{display:flex;flex-direction:column}
-  /* スマホでは画面の中央に出す（アプリ内ブラウザが画面下に重ねるパネルと被りにくくする） */
-  .sheet__panel{top:50%;bottom:auto;transform:translate(-50%,-50%);width:calc(100% - 24px);max-height:84vh;max-height:84dvh;border-bottom:var(--line);box-shadow:6px 6px 0 var(--ink)}
+  /* スマホでは画面の上寄せで出す（アプリ内ブラウザが画面下に重ねるパネルと被らないように） */
+  .sheet__panel{top:12px;bottom:auto;transform:translateX(-50%);width:calc(100% - 24px);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);border-bottom:var(--line);box-shadow:6px 6px 0 var(--ink)}
   .sheet__handle{display:none}
   .sheet__panel > *{order:3}
   .sheet__handle{order:0}
@@ -706,5 +706,5 @@ button.vs__item{cursor:pointer}
   .sheet:not([hidden]) .sheet__panel{animation:sheet-pop .2s ease-out}
   .sheet.is-closing .sheet__panel{animation:sheet-unpop .18s ease-in forwards}
 }
-@keyframes sheet-pop{from{opacity:0;transform:translate(-50%,-46%)}to{opacity:1;transform:translate(-50%,-50%)}}
-@keyframes sheet-unpop{from{opacity:1;transform:translate(-50%,-50%)}to{opacity:0;transform:translate(-50%,-46%)}}
+@keyframes sheet-pop{from{opacity:0;transform:translate(-50%,-12px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes sheet-unpop{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-12px)}}
