@@ -588,9 +588,13 @@ button.vs__item{cursor:pointer}
   /* 「表示」「リセット」はタイトルのすぐ下に置き、スクロールしても上に残す。
      X などのアプリ内ブラウザは画面下に自前のパネルを重ねるため、下端のボタンが隠れてしまう */
   .sheet__panel{display:flex;flex-direction:column}
+  /* スマホでは画面の中央に出す（アプリ内ブラウザが画面下に重ねるパネルと被りにくくする） */
+  .sheet__panel{top:50%;bottom:auto;transform:translate(-50%,-50%);width:calc(100% - 24px);max-height:84vh;max-height:84dvh;border-bottom:var(--line);box-shadow:6px 6px 0 var(--ink)}
+  .sheet__handle{display:none}
   .sheet__panel > *{order:3}
   .sheet__handle{order:0}
   .sheet__head{order:1}
+  .sheet__head{padding-top:6px}
   .sheet__actions{order:2;position:sticky;top:-10px;z-index:1;margin:6px -16px 0;padding:10px 16px 12px;background:var(--bg);border-bottom:1px solid var(--rule)}
 }
 
@@ -698,3 +702,9 @@ button.vs__item{cursor:pointer}
 /* 開閉ボタンの＋／－：文字だとフォントによって中心がずれるので、線で描く */
 .about summary::after{content:'';background:linear-gradient(#141414,#141414) center/12px 2px no-repeat,linear-gradient(#141414,#141414) center/2px 12px no-repeat,var(--power-l)}
 .about[open] summary::after{content:'';background:linear-gradient(#141414,#141414) center/12px 2px no-repeat,var(--power-l)}
+@media (max-width:720px) and (prefers-reduced-motion:no-preference){
+  .sheet:not([hidden]) .sheet__panel{animation:sheet-pop .2s ease-out}
+  .sheet.is-closing .sheet__panel{animation:sheet-unpop .18s ease-in forwards}
+}
+@keyframes sheet-pop{from{opacity:0;transform:translate(-50%,-46%)}to{opacity:1;transform:translate(-50%,-50%)}}
+@keyframes sheet-unpop{from{opacity:1;transform:translate(-50%,-50%)}to{opacity:0;transform:translate(-50%,-46%)}}
