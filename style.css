@@ -597,6 +597,10 @@ button.vs__item{cursor:pointer}
   .sheet__handle{order:0}
   .sheet__head{order:1}
   .sheet__head{padding-top:6px}
+  /* お知らせ（操作ナビ・コピー完了）とコピー欄も上に出す。画面下はアプリ内ブラウザのパネルで隠れることがあるため。
+     詳細の上部バー（60px）にかからない位置 */
+  .toast{top:calc(72px + env(safe-area-inset-top,0px));bottom:auto}
+  .copybox{top:calc(72px + env(safe-area-inset-top,0px));bottom:auto}
   .sheet__actions{order:2;position:sticky;top:-10px;z-index:1;margin:6px -16px 0;padding:10px 16px 12px;background:var(--bg);border-bottom:1px solid var(--rule)}
 }
 
