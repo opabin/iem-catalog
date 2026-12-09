@@ -585,6 +585,13 @@ button.vs__item{cursor:pointer}
   .playlist b{font-size:16px}
   .playlist .by{display:block;font-size:14px}
   .sheet__panel{padding:10px 16px 22px}
+  /* 「表示」「リセット」はタイトルのすぐ下に置き、スクロールしても上に残す。
+     X などのアプリ内ブラウザは画面下に自前のパネルを重ねるため、下端のボタンが隠れてしまう */
+  .sheet__panel{display:flex;flex-direction:column}
+  .sheet__panel > *{order:3}
+  .sheet__handle{order:0}
+  .sheet__head{order:1}
+  .sheet__actions{order:2;position:sticky;top:-10px;z-index:1;margin:6px -16px 0;padding:10px 16px 12px;background:var(--bg);border-bottom:1px solid var(--rule)}
 }
 
 @media (prefers-reduced-motion:no-preference){
