@@ -307,3 +307,7 @@ Google Drive の「メタル脳 カタログ／バックアップ」に、節目
 - `metal-nou-site-YYYYMMDD.zip`：main の中身一式。解凍して `index.html` を開けばそのまま見られる。
 - `metal-nou-history-YYYYMMDD.bundle`：変更履歴を含む Git リポジトリ。`git clone -b main ファイル名 iem-catalog` で復元できる。
 - 復元の手順は同じフォルダの「復元方法.txt」にもある。古いものは直近2〜3回分を残して消してよい。
+
+## 11. 公開後の更新とキャッシュ
+
+`index.html` の中で `style.css` / `app.js` / `data/*.js` を読み込む行には `?v=20261209b` のような版番号が付いている。CSS や JS、データを変えて公開するときは、この番号を新しくする（日付＋英字など）。番号が変わると、X のアプリ内ブラウザなどが古いファイルを使い回さず、新しいものを読み込む。
