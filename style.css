@@ -421,6 +421,8 @@ button.vs__item{cursor:pointer}
 .ropt[aria-pressed="true"] .sw{display:none}
 .mopt{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;background:var(--bg);border:var(--line);font-family:var(--f-en);font-weight:600;font-size:16px;cursor:pointer}
 .mopt[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+/* 今の条件では0件になる選択肢 */
+.ropt:disabled,.mopt:disabled{opacity:.35;cursor:default;border-style:dashed}
 .mmore{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 6px;background:none;border:0;border-bottom:var(--line);font-weight:700;font-size:15px;cursor:pointer}
 .sheet__note{margin-top:14px;font-size:14px;color:var(--sub);font-weight:500}
 .sheet__note span{display:block}

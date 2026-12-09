@@ -307,7 +307,6 @@
     MODELS.forEach(m => { c[m.brand] = (c[m.brand] || 0) + 1; });
     return Object.entries(c).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en', { sensitivity: 'base' }));
   })();
-  const roleCount = r => MODELS.filter(m => (m.axis || []).includes(r)).length;
   const matches = (m, f) =>
     (!f.roles.size || (m.axis || []).some(a => f.roles.has(a))) &&
     (!f.makers.size || f.makers.has(m.brand));
@@ -321,11 +320,16 @@
   const visible = m => matches(m, filter) && qmatch(m);
   const narrowing = () => activeCount(filter) > 0 || !!query;
 
+  // 件数は、もう一方の項目で選んでいる条件に合わせて数える（圧を選べば、メーカー側は「圧の中での件数」）。
+  // 0件になった選択肢は薄くして押せなくする。並びがずれないよう、消さずに残す（選択中のものは外せるよう押せるまま）
+  const roleCountIn = r => MODELS.filter(m => (m.axis || []).includes(r) && (!draft.makers.size || draft.makers.has(m.brand))).length;
+  const makerCountIn = b => MODELS.filter(m => m.brand === b && (!draft.roles.size || (m.axis || []).some(a => draft.roles.has(a)))).length;
+  const zeroAttr = (n, on) => n === 0 && !on ? ' disabled' : '';
   function renderSheet() {
-    $('#roleOpts').innerHTML = ROLE_ORDER.map(r => `<button type="button" class="ropt" data-role="${r}" aria-pressed="${draft.roles.has(r)}" style="--c:var(--${r});--cl:var(--${r}-l)"><span class="sw" aria-hidden="true"></span>${ROLES[r].label}<span class="n">${roleCount(r)}</span></button>`).join('');
+    $('#roleOpts').innerHTML = ROLE_ORDER.map(r => { const n = roleCountIn(r), on = draft.roles.has(r); return `<button type="button" class="ropt" data-role="${r}" aria-pressed="${on}"${zeroAttr(n, on)} style="--c:var(--${r});--cl:var(--${r}-l)"><span class="sw" aria-hidden="true"></span>${ROLES[r].label}<span class="n">${n}</span></button>`; }).join('');
     const list = makersExpanded ? makerCounts : makerCounts.slice(0, MAKER_TOP);
     const rest = makerCounts.length - MAKER_TOP;
-    $('#makerOpts').innerHTML = list.map(([b, n]) => `<button type="button" class="mopt" data-maker="${esc(b)}" aria-pressed="${draft.makers.has(b)}">${esc(b)}<span class="n">${n}</span></button>`).join('') +
+    $('#makerOpts').innerHTML = list.map(([b]) => { const n = makerCountIn(b), on = draft.makers.has(b); return `<button type="button" class="mopt" data-maker="${esc(b)}" aria-pressed="${on}"${zeroAttr(n, on)}>${esc(b)}<span class="n">${n}</span></button>`; }).join('') +
       (rest > 0 ? `<button type="button" class="mmore" data-more aria-expanded="${makersExpanded}">${makersExpanded ? '閉じる' : `ほか${rest}社`}</button>` : '');
     const n = MODELS.filter(m => matches(m, draft)).length;
     $('#filterApply').textContent = `${n}機種を表示`;
