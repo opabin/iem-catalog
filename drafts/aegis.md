@@ -32,13 +32,14 @@ bad:['テクデスのような速すぎる曲は厳しい',
 ```js
 songs:[
   ['Harm\'s Way - Call My Name','https://youtu.be/HfvmoNen3DE',true,'刻みもブレイクダウンも、ひたすら異様に重い一曲。キック・タム・ベースが一体となり、足元から地面ごと揺さぶる凶悪な重さ。'],
-  ['Sabaton - Sparta','https://youtu.be/hm-PT_FdAJU',false,'戦場に轟く屈強なスパルタ兵の雄叫びと、堂々たる行進のようなバンドサウンド。'],
+  ['Sabaton - Sparta','https://youtu.be/hm-PT_FdAJU',false,'果てなき戦場に轟き渡る屈強なスパルタ兵の鬨の声と、威風堂々たる進軍のごときバンドサウンド。'],
   ['Stone Sour - Come What(ever) May','https://youtu.be/EE53uEbRkFg',false,'泥臭く歪んだリフに、Roy Mayorgaの跳ねるドラムが絡む小気味よいグルーヴ。'],
 ],
 ```
 
 - 4曲目は任意（候補：Gojira。ただし Flying Whales は Doscinco で使用済みなので別の曲）
 - Stone Sour の Through Glass はクリーン主体のバラードで、bad と矛盾するので見送り
+- good との対応：触覚的なロー・ブレイクダウン（Call My Name）、泥臭いリフ・跳ねるグルーヴ（Come What(ever) May）、雄々しさ・広い音場・厚い男声（Sparta）。3曲で完成とする
 
 ### ARTISTS に追加（確定）
 
