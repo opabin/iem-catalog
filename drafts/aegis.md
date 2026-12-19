@@ -86,7 +86,11 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
 
 - setup（試聴環境）：形は `ケーブル / イヤピ / M5 Ultra（備考）`
   - イヤピ：Eloit Velvet Wide Bore（付属の BAROQUE より音の抜けがよい）
-  - ケーブル：検討中（付属は 4.4mm のみ）
+  - ケーブル：NICEHCK DuskSky（見た目重視。銅系と黒系の中間で、フェイスプレートの銅と彫りの黒をつなぐ）
+    - 感想は NICEHCK Acecomet で聴いたもの。DuskSky で一度聴き、good・bad の印象が変わらないか確認してから確定
+    - 候補にしたもの：Acecomet（銅に紫み）、SoundsGood Ehecatl（黄金色で赤銅とぶつかる。Himalaya で使用中）
+    - 理想は SoundsGood Octavia（黒とブロンズの2色撚り）だが、高価なので見送り
+  - 案：`setup:'NICEHCK DuskSky / Eloit Velvet Wide Bore / M5 Ultra（vol○○）'`
   - 音量：いつもより少し低めで足りる（vol の数字が決まれば備考に）
   - M5 Ultra は基本的に真空管モード（全機種共通なので setup には書かない）。通常モードとの違いを試してから確定
 - related（最大3件、B+ 以上どうし）と呼び名
