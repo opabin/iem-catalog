@@ -29,19 +29,20 @@ bad:['テクデスのような速すぎる曲は厳しい',
 - シンセ（EDM寄りのメタルコア）や Alcest のような雰囲気系でローが過多になるのも同じ構図なので、3点目にまとめた
 - 3点目に合わせて、good の音場の項目を「雄々しい大合唱や行進曲」に書き直した
 
-### songs（確定・3曲）
+### songs（確定・3曲。ほかの機種は4曲なので4曲目を検討中）
 
 ```js
 songs:[
   ['Harm\'s Way - Call My Name','https://youtu.be/HfvmoNen3DE',true,'刻みもブレイクダウンも、ひたすら異様に重い一曲。キック・タム・ベースが一体となり、足元から地面ごと揺さぶる凶悪な重さ。'],
   ['Sabaton - Sparta','https://youtu.be/hm-PT_FdAJU',false,'果てなき戦場に轟き渡る屈強なスパルタ兵の鬨の声と、威風堂々たる進軍のごときバンドサウンド。'],
-  ['Stone Sour - Come What(ever) May','https://youtu.be/EE53uEbRkFg',false,'泥臭く歪んだリフに、Roy Mayorgaの跳ねるドラムが絡む小気味よいグルーヴ。'],
+  ['Stone Sour - Through Glass','https://youtu.be/3phsIEmKWbw',false,'息遣いまで近いCorey Taylorのハスキーな歌声が、クランチなギターとともに情熱を増していくバラード。'],
 ],
 ```
 
 - 4曲目は任意（候補：Gojira。ただし Flying Whales は Doscinco で使用済みなので別の曲）
-- Stone Sour の Through Glass はクリーン主体のバラードで、bad と矛盾するので見送り
-- good との対応：触覚的なロー・ブレイクダウン（Call My Name）、泥臭いリフ・跳ねるグルーヴ（Come What(ever) May）、雄々しさ・広い音場・厚い男声（Sparta）。3曲で完成とする
+- Through Glass：いったん見送ったが、クリーントーンの件の訂正を受けて採用。前半アコースティックはローに埋もれず、後半はクランチなギター
+- Come What(ever) May は Through Glass と入れ替えて外した（同じアーティスト2曲を避けるため）。控え：`['Stone Sour - Come What(ever) May','https://youtu.be/EE53uEbRkFg',false,'泥臭く歪んだリフに、Roy Mayorgaの跳ねるドラムが絡む小気味よいグルーヴ。']`
+- good との対応：触覚的なロー・ブレイクダウン（Call My Name）、雄々しさ・広い音場（Sparta）、近く厚い男声（Through Glass）。泥臭いリフ・グルーヴを見せる曲が抜けたので、4曲目の候補（Gojira など）
 
 ### ARTISTS に追加（確定）
 
