@@ -90,7 +90,12 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
     - 感想は NICEHCK Acecomet で聴いたもの。DuskSky で一度聴き、good・bad の印象が変わらないか確認してから確定
     - 候補にしたもの：Acecomet（銅に紫み）、SoundsGood Ehecatl（黄金色で赤銅とぶつかる。Himalaya で使用中）
     - 理想は SoundsGood Octavia（黒とブロンズの2色撚り）だが、高価なので見送り
-  - 案：`setup:'NICEHCK DuskSky / Eloit Velvet Wide Bore / M5 Ultra（vol○○）'`
+  - **SGENE Kaze（風）を購入予定**（SoundsGood の姉妹ブランド。黒一色で金具はグレー）。届くまでの候補は DuskSky
+    - 端子は 0.78mm CIEM 2Pin／FLAT 2Pin／MMCX。Aegis の差し込み口は奥まっているので、合うほうを店に確認して選ぶ
+    - 公式は「低音の響き重視」。ただ X の初期の感想では「低音が引き締まり、抜けが良くなる」との声が多い（又聞きの情報）
+    - 届いたら Kaze で聴き、bad の「ローが繊細なパートを塗りつぶす」が強まらないか確認。重すぎれば DuskSky に戻す
+    - 写真は Kaze が届いてから撮る
+  - 案：`setup:'SGENE Kaze / Eloit Velvet Wide Bore / M5 Ultra（vol○○）'`（DuskSky なら `NICEHCK DuskSky`）
   - 音量：いつもより少し低めで足りる（vol の数字が決まれば備考に）
   - M5 Ultra は基本的に真空管モード（全機種共通なので setup には書かない）。通常モードとの違いを試してから確定
 - related（最大3件、B+ 以上どうし）と呼び名
