@@ -53,7 +53,7 @@ songs:[
 'Sepultura': '部族の血をメタルに注いだブラジルの開拓者',
 ```
 
-### related・呼び名（案。所有者の確認待ち）
+### related・呼び名（確定）
 
 ```js
 related:[
