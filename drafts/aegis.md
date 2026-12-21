@@ -86,16 +86,10 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
 
 - setup（試聴環境）：形は `ケーブル / イヤピ / M5 Ultra（備考）`
   - イヤピ：Eloit Velvet Wide Bore（付属の BAROQUE より音の抜けがよい）
-  - ケーブル：NICEHCK DuskSky（見た目重視。銅系と黒系の中間で、フェイスプレートの銅と彫りの黒をつなぐ）
-    - 感想は NICEHCK Acecomet で聴いたもの。DuskSky で一度聴き、good・bad の印象が変わらないか確認してから確定
-    - 候補にしたもの：Acecomet（銅に紫み）、SoundsGood Ehecatl（黄金色で赤銅とぶつかる。Himalaya で使用中）
-    - 理想は SoundsGood Octavia（黒とブロンズの2色撚り）だが、高価なので見送り
-  - **SGENE Kaze（風）を購入予定**（SoundsGood の姉妹ブランド。黒一色で金具はグレー）。届くまでの候補は DuskSky
-    - 端子は 0.78mm CIEM 2Pin／FLAT 2Pin／MMCX。Aegis の差し込み口は奥まっているので、合うほうを店に確認して選ぶ
-    - 公式は「低音の響き重視」。ただ X の初期の感想では「低音が引き締まり、抜けが良くなる」との声が多い（又聞きの情報）
-    - 届いたら Kaze で聴き、bad の「ローが繊細なパートを塗りつぶす」が強まらないか確認。重すぎれば DuskSky に戻す
-    - 写真は Kaze が届いてから撮る
-  - 案：`setup:'SGENE Kaze / Eloit Velvet Wide Bore / M5 Ultra（vol○○）'`（DuskSky なら `NICEHCK DuskSky`）
+  - ケーブル：**Angelears Phoenix（確定）**。銅色に銀の筋が混じる編み込みで、フェイスプレートと同系色。黒いプラグに金のロゴ
+    - Phoenix で聴き直して、good・bad の印象に問題がないことを所有者が確認済み（2026-12-21）
+    - ほかに検討したもの：NICEHCK Acecomet（最初に聴いていたケーブル）、NICEHCK DuskSky、SoundsGood Ehecatl、SoundsGood Octavia（高価で見送り）、SGENE Kaze
+  - 案：`setup:'Angelears Phoenix / Eloit Velvet Wide Bore / M5 Ultra（vol○○）'`
   - 音量：いつもより少し低めで足りる（vol の数字が決まれば備考に）
   - M5 Ultra は基本的に真空管モード（全機種共通なので setup には書かない）。通常モードとの違いを試してから確定
 - related（最大3件、B+ 以上どうし）と呼び名
