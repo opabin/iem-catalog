@@ -113,11 +113,11 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
 ## 未着手
 
 - setup（試聴環境）：形は `ケーブル / イヤピ / M5 Ultra（備考）`
-  - イヤピ：Eloit Velvet Wide Bore（付属の BAROQUE より音の抜けがよい）
+  - イヤピ：**NICEHCK D12**（2026-12-21 に変更）。それまでは Eloit Velvet Wide Bore（付属の BAROQUE より音の抜けがよい）
   - ケーブル：**Angelears Phoenix（確定）**。銅色に銀の筋が混じる編み込みで、フェイスプレートと同系色。黒いプラグに金のロゴ
     - Phoenix で聴き直して、good・bad の印象に問題がないことを所有者が確認済み（2026-12-21）
     - ほかに検討したもの：NICEHCK Acecomet（最初に聴いていたケーブル）、NICEHCK DuskSky、SoundsGood Ehecatl、SoundsGood Octavia（高価で見送り）、SGENE Kaze
-  - **確定**：`setup:'Angelears Phoenix / Eloit Velvet Wide Bore / M5 Ultra（vol60で十分）'`
+  - **確定**：`setup:'Angelears Phoenix / NICEHCK D12 / M5 Ultra（vol60で十分）'`
   - 音量：能率が高く、vol60 で十分すぎるほど（2026-12-21）。書き方は既存の「vol70で十分」に揃えた
   - M5 Ultra は**真空管モードで確定**（2026-12-21、全機種共通なので setup には書かない）。通常モードと聴き比べたうえでの判断
 - 写真（S なので撮影ボックス）：方向性は「神殿に安置された盾」
@@ -131,7 +131,7 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
 
 ## 確認用アーティファクト（非公開・所有者のみ）
 
-- URL：https://claude.ai/artifact/81QLxHf9pzPGMft9DGeZ1r（slug `38be5b5c-c1ff-4d5c-ba6e-707a0bc70769`、版 `1797871278-53f9`、2026-12-21）
+- URL：https://claude.ai/artifact/81QLxHf9pzPGMft9DGeZ1r（slug `38be5b5c-c1ff-4d5c-ba6e-707a0bc70769`、版 `1797871342-3232`、2026-12-21）
 - リポジトリの一時コピーに確定内容（MODELS・ARTISTS・Cano/Arcadia の related・ほしいものから削除）を入れて作成。アクセス解析のスクリプトは外してある
 - 写真はまだないので「NO PHOTO」表示。撮れたら同じアーティファクトを更新する
 
