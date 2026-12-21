@@ -113,8 +113,8 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
   - ケーブル：**Angelears Phoenix（確定）**。銅色に銀の筋が混じる編み込みで、フェイスプレートと同系色。黒いプラグに金のロゴ
     - Phoenix で聴き直して、good・bad の印象に問題がないことを所有者が確認済み（2026-12-21）
     - ほかに検討したもの：NICEHCK Acecomet（最初に聴いていたケーブル）、NICEHCK DuskSky、SoundsGood Ehecatl、SoundsGood Octavia（高価で見送り）、SGENE Kaze
-  - 案：`setup:'Angelears Phoenix / Eloit Velvet Wide Bore / M5 Ultra（vol○○）'`
-  - 音量：いつもより少し低めで足りる（vol の数字が決まれば備考に）
+  - **確定**：`setup:'Angelears Phoenix / Eloit Velvet Wide Bore / M5 Ultra（vol60で十分）'`
+  - 音量：能率が高く、vol60 で十分すぎるほど（2026-12-21）。書き方は既存の「vol70で十分」に揃えた
   - M5 Ultra は**真空管モードで確定**（2026-12-21、全機種共通なので setup には書かない）。通常モードと聴き比べたうえでの判断
 - 写真（S なので撮影ボックス）：方向性は「神殿に安置された盾」
   - 構成案：奥に外箱を縦に立てる（金の紋章が見える壁）／中央に柱4本＋大理石の板の祭壇、天面に雷文のドールハウスシート／本体は Phoenix を挿して祭壇の上
