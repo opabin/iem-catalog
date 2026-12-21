@@ -35,7 +35,7 @@ bad:['テクデスのような速すぎる曲は厳しい',
 
 ```js
 songs:[
-  ['Harm\'s Way - Call My Name','https://youtu.be/HfvmoNen3DE',true,'刻みもブレイクダウンも、ひたすら異様に重い一曲。キック・タム・ベースが一体となり、足元から地面ごと揺さぶる凶悪な重さ。'],
+  ['Harm\'s Way - Call My Name','https://youtu.be/HfvmoNen3DE',true,'刻みもブレイクダウンも、ひたすらに重い一曲。キック・タム・ベースが一体となり、足元から地面ごと揺さぶる凶悪な重量感。'],
   ['Sabaton - Sparta','https://youtu.be/hm-PT_FdAJU',false,'果てなき戦場に轟き渡る屈強なスパルタ兵の鬨の声と、威風堂々たる進軍のごときバンドサウンド。'],
   ['Stone Sour - Through Glass','https://youtu.be/3phsIEmKWbw',false,'息遣いまで近いCorey Taylorのハスキーな歌声が、クランチなギターとともに情熱を増していくバラード。'],
   ['Sepultura - Roots Bloody Roots','https://youtu.be/F_6IjeprfEs',false,'大地を踏み鳴らすような土着のリズムと、地を這う極太リフが生む原始的なグルーヴ。'],
