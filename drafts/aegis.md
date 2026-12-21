@@ -53,6 +53,19 @@ songs:[
 'Sepultura': '部族の血をメタルに注いだブラジルの開拓者',
 ```
 
+### related・呼び名（案。所有者の確認待ち）
+
+```js
+related:[
+  ['cano-cristales','雄大で触覚的なAegis、暴力的なアタックのCano'],
+  ['arcadia','雄大で触覚的なAegis、狭く重苦しいArcadia'],
+],
+```
+
+- 呼び名：雄大で触覚的な（他の機種の呼び名と重ならない）
+- 公開時、Cano Cristales と Arcadia の related にも同じ文を足す（どちらも2件→3件。外す比較なし）
+- 公開時、README の呼び名の表（4章）に `| Aegis | 雄大で触覚的な | 雄大で触覚的なAegis |` を追加
+
 ## 下書き（未確定）
 
 
@@ -103,10 +116,6 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
   - 案：`setup:'Angelears Phoenix / Eloit Velvet Wide Bore / M5 Ultra（vol○○）'`
   - 音量：いつもより少し低めで足りる（vol の数字が決まれば備考に）
   - M5 Ultra は基本的に真空管モード（全機種共通なので setup には書かない）。通常モードとの違いを試してから確定
-- related（最大3件、B+ 以上どうし）と呼び名
-  - 呼び名は「重さ」（Martilo）「厚さ」（Lucifer・Hydro）と重ならない言葉にする
-  - 比べる相手は所有者が選ぶ
-  - 比較文でも、catch・lead・verdict・曲で使った言葉（雷鳴・盾・揺らす・行進・大地など）は避ける
 - 写真（S なので撮影ボックス）
 
 ## 参考：Head-Fi のレビュー5件との照合（2026-12-19）
