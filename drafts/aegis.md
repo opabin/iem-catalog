@@ -131,7 +131,7 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
 
 ## 確認用アーティファクト（非公開・所有者のみ）
 
-- URL：https://claude.ai/artifact/81QLxHf9pzPGMft9DGeZ1r（slug `38be5b5c-c1ff-4d5c-ba6e-707a0bc70769`、版 `1797870864-99e5`、2026-12-21）
+- URL：https://claude.ai/artifact/81QLxHf9pzPGMft9DGeZ1r（slug `38be5b5c-c1ff-4d5c-ba6e-707a0bc70769`、版 `1797871278-53f9`、2026-12-21）
 - リポジトリの一時コピーに確定内容（MODELS・ARTISTS・Cano/Arcadia の related・ほしいものから削除）を入れて作成。アクセス解析のスクリプトは外してある
 - 写真はまだないので「NO PHOTO」表示。撮れたら同じアーティファクトを更新する
 
