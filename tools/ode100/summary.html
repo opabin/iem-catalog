@@ -39,7 +39,7 @@ if (tiers.reduce((s, t) => s + t[1], 0) !== total) throw new Error('ランク別
 const sa = wired.filter(m => ['S', 'A'].includes(m.cat?.rank));
 const saN = sa.reduce((s, m) => s + m.n, 0);
 const kinds = new Set(wired.map(m => m.cable.join(' '))).size;
-document.querySelector('#app').innerHTML = head('道具の内訳') +
+document.querySelector('#app').innerHTML = head('それぞれの内訳') +
   `<section><h2>メーカー<small>全${makers.length}社・${total}回</small></h2>${bars(makerRows, total, 820, 'power')}</section>` +
   `<section><h2>ケーブルのブランド<small>有線${wiredN}回（ほかワイヤレス${total - wiredN}回）</small></h2>${bars(cables, wiredN, 820, 'edge')}
    <p style="font-size:28px;font-weight:900;margin-top:10px">有線${wired.length}機種 × ケーブル${kinds}種。どの機種も、相方は1本に固定でした。</p></section>` +
