@@ -1,0 +1,18 @@
+/* X は画像2枚を縦長（7:8）で並べるので、1400×1600 で作る */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fbfaf7;--ink:#141414;--sub:#575550;--rule:#d8d5cf;--rest:#aaa69d;
+  --power:#e2408f;--power-t:#d6337f;--edge:#2fbfc4;--atmosphere:#8b6fd6;--none:#c9a03f}
+body{position:relative;width:1400px;height:1600px;overflow:hidden;background:var(--bg);color:var(--ink);
+  font-family:'Zen Kaku Gothic New',sans-serif;font-weight:700;padding:56px 64px 0;font-feature-settings:"palt"}
+h1{font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:76px;line-height:1.15;white-space:nowrap}
+h1 em{font-style:normal;color:var(--power-t);text-shadow:5px 5px 0 var(--edge)}
+.kicker{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:900;margin-bottom:8px}
+.draft{padding:2px 14px;border:3px solid var(--ink);font-size:24px}
+.en{font-family:'Jost','Zen Kaku Gothic New',sans-serif;font-weight:600}
+.bar{height:100%;border-radius:0 4px 4px 0;background:var(--c,var(--rest))}
+.foot{position:absolute;left:64px;right:64px;bottom:28px;display:flex;justify-content:space-between;align-items:baseline;font-size:22px;color:var(--sub)}
+.foot b{font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:26px;color:var(--ink)}
+.foot b i{font-style:normal;color:var(--power-t)}
+.inks{position:absolute;left:0;right:0;bottom:0;height:12px;display:grid;grid-template-columns:repeat(4,1fr)}
+.inks i:nth-child(1){background:var(--power)}.inks i:nth-child(2){background:var(--edge)}
+.inks i:nth-child(3){background:var(--atmosphere)}.inks i:nth-child(4){background:var(--none)}

@@ -1,0 +1,45 @@
+<!-- 画像2：メーカー・ケーブル・DAP・場面の内訳。render.js で撮影する -->
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Jost:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+section{margin-top:46px;border-top:4px solid var(--ink);padding-top:20px}
+h2{font-weight:900;font-size:40px;line-height:1.2;display:flex;align-items:baseline;gap:18px;margin-bottom:12px}
+h2 small{font-size:24px;font-weight:700;color:var(--sub)}
+.r{display:grid;grid-template-columns:270px 1fr;align-items:center;height:68px}
+.r .k{font-size:36px;white-space:nowrap}
+.r .t{display:flex;align-items:center;gap:14px;height:30px}
+.r .v{font-size:40px;line-height:1;white-space:nowrap}
+.r .v small{font-size:23px;font-weight:500;color:var(--sub);margin-left:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.two .r{grid-template-columns:170px 1fr}
+.wait{display:grid;place-items:center;height:180px;border:3px dashed var(--rest);color:var(--sub);font-size:28px}
+</style></head><body>
+<div id="app"></div>
+<script src="../../data/models.js"></script><script src="data.js"></script><script src="common.js"></script>
+<script>
+const wired = rows.filter(m => m.cable);
+const wiredN = wired.reduce((s, m) => s + m.n, 0);
+const makers = sumBy(rows, m => m.brand);
+const MAX = 5; // これより下のメーカーは「その他」にまとめる
+const rest = makers.slice(MAX);
+const makerRows = [...makers.slice(0, MAX), [`その他${rest.length}社`, rest.reduce((s, x) => s + x[1], 0), true]];
+const cables = sumBy(wired, m => m.cable[0]);
+const bars = (list, base, width, color) => {
+  const max = Math.max(...list.map(x => x[1]));
+  return list.map(([k, n, other]) => `<div class="r"><span class="k en">${k}</span><div class="t">
+    <div class="bar" style="width:${n / max * width}px;--c:var(--${other ? 'rest' : color})"></div>
+    <span class="v en">${n}<small>${Math.round(n / base * 100)}%</small></span></div></div>`).join('');
+};
+const opt = (title, list, color) => {
+  const n = (list || []).reduce((s, x) => s + x[1], 0);
+  return `<section><h2>${title}${list ? `<small>${n}回</small>` : ''}</h2>${list ? bars(list, n, 260, color) : '<div class="wait">データ待ち</div>'}</section>`;
+};
+const kinds = new Set(wired.map(m => m.cable.join(' '))).size;
+document.querySelector('#app').innerHTML = kicker + `<h1>道具の<em>内訳</em></h1>` +
+  `<section><h2>メーカー<small>全${makers.length}社・${total}回</small></h2>${bars(makerRows, total, 820, 'power')}</section>` +
+  `<section><h2>ケーブルのブランド<small>有線${wiredN}回（ほかワイヤレス${total - wiredN}回）</small></h2>${bars(cables, wiredN, 820, 'edge')}
+   <p style="font-size:28px;font-weight:900;margin-top:10px">有線${wired.length}機種 × ケーブル${kinds}種。どの機種も、相方は1本に固定でした。</p></section>` +
+  `<div class="two">${opt('再生機器', ODE.dap, 'atmosphere')}${opt('ジム／散歩', ODE.scene, 'none')}</div>` +
+  foot('%は四捨五入');
+</script></body></html>
