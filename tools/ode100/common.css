@@ -4,8 +4,10 @@
   --power:#e2408f;--power-t:#d6337f;--edge:#2fbfc4;--atmosphere:#8b6fd6;--none:#c9a03f}
 body{position:relative;width:1400px;height:1600px;overflow:hidden;background:var(--bg);color:var(--ink);
   font-family:'Zen Kaku Gothic New',sans-serif;font-weight:700;padding:56px 64px 0;font-feature-settings:"palt"}
-h1{font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:76px;line-height:1.15;white-space:nowrap}
+h1{font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:84px;line-height:1.12;white-space:nowrap}
 h1 em{font-style:normal;color:var(--power-t);text-shadow:5px 5px 0 var(--edge)}
+h1 small{display:block;font-size:52px}
+.lead{margin-top:12px;padding-left:14px;border-left:10px solid var(--power);font-weight:900;font-size:33px;line-height:1.2}
 .kicker{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:900;margin-bottom:8px}
 .draft{padding:2px 14px;border:3px solid var(--ink);font-size:24px}
 .en{font-family:'Jost','Zen Kaku Gothic New',sans-serif;font-weight:600}
