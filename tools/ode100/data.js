@@ -1,7 +1,7 @@
-// 〇〇オデ 100回記念画像のデータ。100回目の投稿が終わったら、ここの数字だけ直して render.js を実行する
+// 日々オデ 100回記念画像のデータ。100回目の投稿が終わったら、ここの数字だけ直して render.js を実行する
 // id があるものは、ランクとキャッチを data/models.js から読む（ない機種はカタログ未掲載の扱い）
 const ODE = {
-  title: '〇〇オデ',
+  title: '日々オデ',
   goal: 100, // 合計がこの数に届くまで「途中集計」と表示する
   models: [
     { id:'lucifer',        brand:'ARTPICAL',    name:'Lucifer',          n:16, cable:['TRKAPLST','Ink'] },
