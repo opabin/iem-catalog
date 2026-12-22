@@ -26,7 +26,4 @@ const ODE = {
     { id:'hydro',          brand:'CCA',         name:'Hydro',            n:1,  cable:['SoundsGood','Dooars'] },
     {                      brand:'Shokz',       name:'OpenDots 2',       n:1 },
   ],
-  // [名前, 回数] の並び。null の間は「データ待ち」と表示する
-  dap: null,   // 例 [['M5 Ultra', 0], ['BTR17', 0]]
-  scene: null, // 例 [['ジム', 0], ['散歩', 0]]
 };
