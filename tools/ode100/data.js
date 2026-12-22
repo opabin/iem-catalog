@@ -12,7 +12,7 @@ const ODE = {
     { id:'arcadia',        brand:'ZiiGaat',     name:'Arcadia',          n:6,  cable:['SoundsGood','Samael'] },
     { id:'doscinco',       brand:'ZiiGaat',     name:'Doscinco',         n:5,  cable:['SoundsGood','Livyatan'] },
     {                      brand:'Sennheiser',  name:'Momentum TW4',     n:5 },
-    { id:'cincotres',      brand:'ZiiGaat',     name:'Cincotres',        n:4,  cable:['SoundsGood','Livyatan'] },
+    { id:'cincotres',      brand:'ZiiGaat',     name:'Cincotres',        n:5,  cable:['SoundsGood','Livyatan'] },
     { id:'estrella',       brand:'ZiiGaat',     name:'Estrella',         n:4,  cable:['SoundsGood','Blhwt'] },
     {                      brand:'Heavys',      name:'H1H',              n:3 },
     { id:'ember',          brand:'Kiwi Ears',   name:'Ember',            n:2,  cable:['SoundsGood','Melvillei'] },
