@@ -4,7 +4,7 @@ const ODE = {
   title: '日々オデ',
   goal: 100, // 合計がこの数に届くまで「途中集計」と表示する
   models: [
-    { id:'lucifer',        brand:'ARTPICAL',    name:'Lucifer',          n:16, cable:['TRKAPLST','Ink'] },
+    { id:'lucifer',        brand:'ARTPICAL',    name:'Lucifer',          n:17, cable:['TRKAPLST','Ink'] },
     { id:'cano-cristales', brand:'Hisenior',    name:'Cano Cristales',   n:14, cable:['SoundsGood','Nyx'] },
     { id:'martilo',        brand:'Punch Audio', name:'Martilo',          n:10, cable:['SoundsGood','Tyrfing'] },
     { id:'gabriel',        brand:'ARTPICAL',    name:'Gabriel',          n:8,  cable:['SoundsGood','Bit'] },
