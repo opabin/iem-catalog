@@ -37,12 +37,13 @@ bad:['テクデスのような速すぎる曲は厳しい',
 ```js
 songs:[
   ['Harm\'s Way - Call My Name','https://youtu.be/HfvmoNen3DE',true,'刻みもブレイクダウンも、ひたすらに重い一曲。キック・タム・ベースが一体となり、足元から地面ごと揺さぶる凶悪な重量感。'],
-  ['Sabaton - Sparta','https://youtu.be/hm-PT_FdAJU',false,'果てなき戦場に轟き渡る屈強なスパルタ兵の鬨の声と、威風堂々たる進軍のごときバンドサウンド。'],
+  ['Sabaton - Sparta','https://youtu.be/p1SlBlB5pzU',false,'果てなき戦場に轟き渡る屈強なスパルタ兵の鬨の声と、威風堂々たる進軍のごときバンドサウンド。'],
   ['Stone Sour - Through Glass','https://youtu.be/3phsIEmKWbw',false,'息遣いまで近いCorey Taylorのハスキーな歌声が、クランチなギターとともに情熱を増していくバラード。'],
   ['Sepultura - Roots Bloody Roots','https://youtu.be/F_6IjeprfEs',false,'大地を踏み鳴らすような土着のリズムと、地を這う極太リフが生む原始的なグルーヴ。'],
 ],
 ```
 
+- Sparta の動画（2026-12-23 差し替え）：所有者の指定で Nuclear Blast Records 公式のリリックビデオに。共有リンクの `?si=` は外した
 - Through Glass：いったん見送ったが、クリーントーンの件の訂正を受けて採用。前半アコースティックはローに埋もれず、後半はクランチなギター
 - Come What(ever) May は Through Glass と入れ替えて外した（同じアーティスト2曲を避けるため）。控え：`['Stone Sour - Come What(ever) May','https://youtu.be/EE53uEbRkFg',false,'泥臭く歪んだリフに、Roy Mayorgaの跳ねるドラムが絡む小気味よいグルーヴ。']`
 - good との対応：触覚的なロー・ブレイクダウン（Call My Name）、雄々しさ・広い音場（Sparta）、近く厚い男声（Through Glass）、土臭いリフ・グルーヴ（Roots Bloody Roots）
@@ -134,7 +135,7 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
 
 ## 確認用アーティファクト（非公開・所有者のみ）
 
-- URL：https://claude.ai/artifact/81QLxHf9pzPGMft9DGeZ1r（slug `38be5b5c-c1ff-4d5c-ba6e-707a0bc70769`、版 `1797874313-3a37`、2026-12-21）
+- URL：https://claude.ai/artifact/81QLxHf9pzPGMft9DGeZ1r（slug `38be5b5c-c1ff-4d5c-ba6e-707a0bc70769`、版 `1798056302-0045`、2026-12-23）
 - リポジトリの一時コピーに確定内容（MODELS・ARTISTS・Cano/Arcadia の related・ほしいものから削除）を入れて作成。アクセス解析のスクリプトは外してある
 - 写真はまだないので「NO PHOTO」表示。撮れたら同じアーティファクトを更新する
 
