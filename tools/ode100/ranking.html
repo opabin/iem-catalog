@@ -32,13 +32,10 @@
 const label = { BP:'B+', BM:'B-', X:'評価外' };
 // TOP3 の棒も下の行と同じ目盛り・同じ左端にするため、1回あたりの幅を px で固定する
 const unit = 640 / rows[0].n;
-// カタログの S 全機種が、S 以外のどれよりも多いときだけ、小見出しに「そのまま TOP」と書く
-const S = rows.filter(m => m.cat?.rank === 'S');
-const sWins = rows.slice(0, S.length).every(m => m.cat?.rank === 'S') && S.at(-1).n > rows[S.length].n;
 const tag = `<b class="tag">${ODE.year}</b>`;
 const rank = m => rows.findIndex(x => x.n === m.n) + 1;
 document.querySelector('#app').innerHTML =
-  head(sWins ? `Sランクの${S.length}機種が、そのままTOP${S.length}でした。` : '') +
+  head('TOP3は案の定の結果でした。') +
   `<div class="list">` + rows.map((m, i) => {
     const r = m.cat ? (label[m.cat.rank] || m.cat.rank) : '–';
     const s = m.cat?.rank === 'S';
