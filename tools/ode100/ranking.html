@@ -6,8 +6,9 @@
 .list{margin-top:18px}
 .row{display:grid;grid-template-columns:50px 58px 382px 1fr;align-items:center;height:40px;border-top:1px solid var(--rule)}
 .no{font-size:24px;color:var(--sub)}
-.rk{font-size:26px;text-align:center;line-height:1}
+.rk{font-size:26px;line-height:1}
 .rk.none{color:var(--sub)}
+.rk.a{padding-left:2px} /* A は字の左の余白がほぼないので、ほかの文字と頭を揃える */
 .nm{font-size:27px;white-space:nowrap;line-height:1.1}
 .nm small{font-size:19px;font-weight:500;color:var(--sub);margin-left:10px}
 .tag{display:inline-block;margin-left:12px;padding:0 9px;background:var(--edge);color:var(--ink);font-family:'Jost',sans-serif;font-weight:700;font-size:19px;line-height:25px;vertical-align:3px}
@@ -40,7 +41,7 @@ document.querySelector('#app').innerHTML =
     const r = m.cat ? (label[m.cat.rank] || m.cat.rank) : '–';
     const s = m.cat?.rank === 'S';
     const track = `<div class="track"><div class="bar" style="width:${m.n * unit}px;${s ? '--c:var(--power)' : ''}"></div><span class="val en">${m.n}${i < 3 ? '<i>回</i>' : ''}</span></div>`;
-    const no = `<span class="no en">${rank(m)}</span><span class="rk en${m.cat ? '' : ' none'}">${r}</span>`;
+    const no = `<span class="no en">${rank(m)}</span><span class="rk en${m.cat ? '' : ' none'}${r === 'A' ? ' a' : ''}">${r}</span>`;
     const nm = `<p class="nm en">${m.name}<small>${m.brand}</small>${m.isNew ? tag : ''}</p>`;
     return i < 3
       ? `<div class="row top">${no}<img src="../../img/${m.id}-card-800.webp" style="object-position:${m.cat.photoPos || '50% 50%'}" alt=""><div>${nm}<p class="catch">${m.cat.catch}</p>${track}</div></div>`
