@@ -3,7 +3,7 @@
 const ODE = {
   title: '日々オデ',
   goal: 100, // 合計がこの数に届くまで「途中集計」と表示する
-  year: 2026, // isNew:true（この年に買った機種）に付ける札の文字
+  year: 2026, // isNew:true（この年に入手した機種。買った日ではなく、手元に届いた日で決める）に付ける札の文字
   models: [
     { id:'lucifer',        brand:'ARTPICAL',    name:'Lucifer',          n:17, isNew:true, cable:['TRKAPLST','Ink'] },
     { id:'cano-cristales', brand:'Hisenior',    name:'Cano Cristales',   n:14, cable:['SoundsGood','Nyx'] },
@@ -20,7 +20,7 @@ const ODE = {
     { id:'halcyon',        brand:'Kiwi Ears',   name:'Halcyon',          n:2, isNew:true,  cable:['SoundsGood','Anthracite'] },
     { id:'himalaya',       brand:'NICEHCK',     name:'Himalaya',         n:2, isNew:true,  cable:['SoundsGood','Ehecatl'] },
     { id:'canon',          brand:'Yanyin',      name:'Canon',            n:2,  cable:['SoundsGood','Anthracite'] },
-    {                      brand:'Huawei',      name:'FreeClip 2',       n:2 },
+    {                      brand:'Huawei',      name:'FreeClip 2',       n:2, isNew:true },
     {                      brand:'Bose',        name:'QC Ultra',         n:2 },
     { id:'canon-pro',      brand:'Yanyin',      name:'Canon Pro',        n:1,  cable:['NICEHCK','Dual God'] },
     { id:'bravery-rb-ed',  brand:'SeeAudio',    name:'Bravery RB Ed.',   n:1,  cable:['SoundsGood','Bit'] },
