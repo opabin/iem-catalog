@@ -10,6 +10,9 @@
 .rk.none{color:var(--sub)}
 .nm{font-size:27px;white-space:nowrap;line-height:1.1}
 .nm small{font-size:19px;font-weight:500;color:var(--sub);margin-left:10px}
+.tag{display:inline-block;margin-left:12px;padding:0 9px;background:var(--edge);color:var(--ink);font-family:'Jost',sans-serif;font-weight:700;font-size:19px;line-height:25px;vertical-align:3px}
+.top .tag{font-size:25px;line-height:33px;vertical-align:5px}
+.foot .tag{margin:0 10px 0 0;font-family:'Jost',sans-serif;font-weight:700;font-size:19px;vertical-align:1px}
 .track{display:flex;align-items:center;gap:12px;height:20px}
 .val{font-size:26px;line-height:1}
 .top{grid-template-columns:50px 74px 366px 1fr;height:151px;position:relative}
@@ -32,6 +35,7 @@ const unit = 640 / rows[0].n;
 // カタログの S 全機種が、S 以外のどれよりも多いときだけ、小見出しに「そのまま TOP」と書く
 const S = rows.filter(m => m.cat?.rank === 'S');
 const sWins = rows.slice(0, S.length).every(m => m.cat?.rank === 'S') && S.at(-1).n > rows[S.length].n;
+const tag = `<b class="tag">${ODE.year}</b>`;
 const rank = m => rows.findIndex(x => x.n === m.n) + 1;
 document.querySelector('#app').innerHTML =
   head(sWins ? `Sランクの${S.length}機種が、そのままTOP${S.length}でした。` : '') +
@@ -40,9 +44,9 @@ document.querySelector('#app').innerHTML =
     const s = m.cat?.rank === 'S';
     const track = `<div class="track"><div class="bar" style="width:${m.n * unit}px;${s ? '--c:var(--power)' : ''}"></div><span class="val en">${m.n}${i < 3 ? '<i>回</i>' : ''}</span></div>`;
     const no = `<span class="no en">${rank(m)}</span><span class="rk en${m.cat ? '' : ' none'}">${r}</span>`;
-    const nm = `<p class="nm en">${m.name}<small>${m.brand}</small></p>`;
+    const nm = `<p class="nm en">${m.name}<small>${m.brand}</small>${m.isNew ? tag : ''}</p>`;
     return i < 3
       ? `<div class="row top">${no}<img src="../../img/${m.id}-card-800.webp" style="object-position:${m.cat.photoPos || '50% 50%'}" alt=""><div>${nm}<p class="catch">${m.cat.catch}</p>${track}</div></div>`
       : `<div class="row">${no}${nm}${track}</div>`;
-  }).join('') + `</div>` + foot('S〜B- はカタログでのランク、– はカタログ未掲載');
+  }).join('') + `</div>` + foot(`${tag}今年買った機種　　S〜B- はカタログでのランク、– はカタログ未掲載`);
 </script></body></html>
