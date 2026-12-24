@@ -30,10 +30,10 @@ const bars = (list, base, width, color) => {
     <span class="v en">${n}<small>${Math.round(n / base * 100)}%${note ? `　${note}` : ''}</small></span></div></div>`).join('');
 };
 // カタログのランク別。B と B- は数が少ないのでまとめる
-const tiers = [['S', ['S']], ['A', ['A']], ['B+', ['BP']], ['B／B-', ['B', 'BM']], ['未掲載', [undefined]]].map(([k, keys]) => {
+const tiers = [['S', ['S']], ['A', ['A']], ['B+', ['BP']], ['B／B-', ['B', 'BM']], ['評価なし', [undefined]]].map(([k, keys]) => {
   const ms = rows.filter(m => keys.includes(m.cat?.rank));
   const n = ms.reduce((s, m) => s + m.n, 0);
-  return [`${k}<small>${ms.length}機種</small>`, n, k === '未掲載', `1機種あたり${(n / ms.length).toFixed(1)}回`];
+  return [`${k}<small>${ms.length}機種</small>`, n, k === '評価なし', `1機種あたり${(n / ms.length).toFixed(1)}回`];
 });
 if (tiers.reduce((s, t) => s + t[1], 0) !== total) throw new Error('ランク別の合計が全体と合わない（C・D・評価外の機種がある？）');
 const sa = wired.filter(m => ['S', 'A'].includes(m.cat?.rank));
@@ -43,6 +43,6 @@ document.querySelector('#app').innerHTML = head('それぞれの内訳') +
   `<section><h2>メーカー<small>全${makers.length}社・${total}回</small></h2>${bars(makerRows, total, 820, 'power')}</section>` +
   `<section><h2>ケーブルのブランド<small>有線${wiredN}回（ほかワイヤレス${total - wiredN}回）</small></h2>${bars(cables, wiredN, 820, 'edge')}
    <p style="font-size:28px;font-weight:900;margin-top:10px">有線${wired.length}機種 × ケーブル${kinds}種。どの機種も、相方は1本に固定でした。</p></section>` +
-  `<section><h2>カタログのランク<small>S・Aの${sa.length}機種で、有線${wiredN}回のうち${saN}回（${Math.round(saN / wiredN * 100)}%）</small></h2>${bars(tiers, total, 620, 'atmosphere')}</section>` +
-  foot('%と平均は四捨五入。未掲載はワイヤレス機');
+  `<section><h2>自分の評価ランク<small>S・Aの${sa.length}機種で、有線${wiredN}回のうち${saN}回（${Math.round(saN / wiredN * 100)}%）</small></h2>${bars(tiers, total, 620, 'atmosphere')}</section>` +
+  foot('%と平均は四捨五入。評価なしはワイヤレス機');
 </script></body></html>
