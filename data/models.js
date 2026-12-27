@@ -1,6 +1,6 @@
 // 所持IEMデータ（sample_preview.html から移植）
 // 写真は img/<id>-card-<w>.webp / img/<id>-full-<w>.webp
-const PHOTOS = {"arete": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.46}, "bravery-rb-ed": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.48}, "arcadia": {"w": 2212, "h": 1657, "card": [800], "full": [1600], "lum": 0.6}, "cano-cristales": {"w": 1536, "h": 971, "card": [800], "full": [800], "lum": 0.07}, "canon": {"w": 2298, "h": 1790, "card": [800], "full": [1600], "lum": 0.21}, "canon-pro": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.44}, "cincotres": {"w": 2304, "h": 1824, "card": [800], "full": [1600], "lum": 0.2}, "decet": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.49}, "doscinco": {"w": 2400, "h": 1792, "card": [800], "full": [1600], "lum": 0.13}, "estrella": {"w": 1920, "h": 1440, "card": [800], "full": [1600], "lum": 0.25}, "gabriel": {"w": 2400, "h": 1792, "card": [800], "full": [1600], "lum": 0.24}, "himalaya": {"w": 1920, "h": 1440, "card": [800], "full": [1600], "lum": 0.26}, "hydro": {"w": 1920, "h": 1440, "card": [800], "full": [1600], "lum": 0.24}, "lucifer": {"w": 2590, "h": 1632, "card": [800], "full": [1600], "lum": 0.19}, "luna": {"w": 1920, "h": 1440, "card": [800], "full": [1600], "lum": 0.18}, "martilo": {"w": 2177, "h": 1456, "card": [800], "full": [1600], "lum": 0.18}, "odyssey": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.49}, "rumba": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.53}};
+const PHOTOS = {"aegis": {"w": 2304, "h": 1726, "card": [800], "full": [1600], "lum": 0.54}, "arete": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.46}, "bravery-rb-ed": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.48}, "arcadia": {"w": 2212, "h": 1657, "card": [800], "full": [1600], "lum": 0.6}, "cano-cristales": {"w": 1536, "h": 971, "card": [800], "full": [800], "lum": 0.07}, "canon": {"w": 2298, "h": 1790, "card": [800], "full": [1600], "lum": 0.21}, "canon-pro": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.44}, "cincotres": {"w": 2304, "h": 1824, "card": [800], "full": [1600], "lum": 0.2}, "decet": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.49}, "doscinco": {"w": 2400, "h": 1792, "card": [800], "full": [1600], "lum": 0.13}, "estrella": {"w": 1920, "h": 1440, "card": [800], "full": [1600], "lum": 0.25}, "gabriel": {"w": 2400, "h": 1792, "card": [800], "full": [1600], "lum": 0.24}, "himalaya": {"w": 1920, "h": 1440, "card": [800], "full": [1600], "lum": 0.26}, "hydro": {"w": 1920, "h": 1440, "card": [800], "full": [1600], "lum": 0.24}, "lucifer": {"w": 2590, "h": 1632, "card": [800], "full": [1600], "lum": 0.19}, "luna": {"w": 1920, "h": 1440, "card": [800], "full": [1600], "lum": 0.18}, "martilo": {"w": 2177, "h": 1456, "card": [800], "full": [1600], "lum": 0.18}, "odyssey": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.49}, "rumba": {"w": 4096, "h": 3072, "card": [800], "full": [1600], "lum": 0.53}};
 
 const MODELS = [
   {
@@ -330,6 +330,35 @@ const MODELS = [
   {"id": "aurora-ultra", "brand": "RoseSelsa", "name": "Aurora Ultra", "rank": "X", "axis": [], "drivers": "1DD+1Planar", "catch": "装着感が合わず評価外", "genre": ""},
 
   {
+    id:'aegis', tempo:{ range:[1,4], best:2 }, brand:'FlipEars', name:'Aegis', rank:'S', axis:['power'], ev:'listened', photoPos:'49% 53%', photoZoom:2.2,
+    drivers:'1DD+1BC',
+    catch:'雷鳴轟く主神の重盾',
+    lead:'フィリピンの名門FlipEarsが送り出す、骨伝導ドライバー搭載のハイブリッド機。そのルックスに恥じぬ重低音が貴方の脳髄を震撼させる。',
+    genre:'グルーヴメタル・メタリックハードコア・エピックメタル・オルタナメタル',
+    good:['他では味わえない触覚的なロー。キックやタムの胴鳴りが物理的に鼓膜を揺らしてくる',
+          '音場は広く、雄々しい大合唱や行進曲のような壮大さがよく映える',
+          '音の押し出しが全体的に力強く、ヴォーカルも近くて男性なら厚みたっぷり',
+          'ギターは粗めだが、歪んだリフではその泥臭さが味になる'],
+    bad:['テクデスのような速すぎる曲は厳しい',
+         '音を俯瞰して分析的に聴くタイプではなく、繊細な表現もやや苦手',
+         '曲によってはローが過多になり、ストリングスやクリーントーンを塗りつぶす',
+         '長時間聴いていると、骨伝導のせいか妙な疲労感が生まれる'],
+    fit:'見た目より装着感は良好。ただし骨伝導の効き方は耳への収まり次第なので、合わない人は魅力を引き出しきれないかも',
+    verdict:'頭蓋に響く爆音は正に**イヤークエイク**。激震とともに己が内に潜む憤懣を吹きとばせ！',
+    songs:[
+      ['Harm\'s Way - Call My Name','https://youtu.be/HfvmoNen3DE',true,'刻み、ブレイクダウンともにただただ重く、キック・タム・ベースが一体となって足元から地面ごと突き上げる凶悪な重量感。'],
+      ['Sabaton - Sparta','https://youtu.be/p1SlBlB5pzU',false,'果てなき戦場に轟き渡る屈強なスパルタ兵の鬨の声と、威風堂々たる進軍のごときバンドサウンド。'],
+      ['Stone Sour - Through Glass','https://youtu.be/3phsIEmKWbw',false,'息遣いまで近いCorey Taylorのハスキーな歌声が、クランチなギターとともに情熱を増していくバラード。'],
+      ['Sepultura - Roots Bloody Roots','https://youtu.be/F_6IjeprfEs',false,'大地を踏み鳴らすような土着のリズムと、地を這う極太リフが生む原始的なグルーヴ。'],
+    ],
+    setup:'Angelears Phoenix / NICEHCK D12 / M5 Ultra（vol60で十分）',
+    related:[
+      ['cano-cristales','雄大で触覚的なAegis、暴力的なアタックのCano'],
+      ['arcadia','雄大で触覚的なAegis、狭く重苦しいArcadia'],
+    ],
+    log:[],
+  },
+  {
     id:'cano-cristales', tempo:{ range:[2,5], best:[2,4] }, brand:'Hisenior', name:'Cano Cristales', rank:'S', axis:['power'], ev:'listened', photoPos:'35% 55%', photoZoom:1.0,
     drivers:'2DD+8BA',
     catch:'荒ぶる暴力の大洪水',
@@ -358,6 +387,7 @@ const MODELS = [
     related:[
       ['lucifer','暴力的なアタックのCano、熱さと厚さのLucifer'],
       ['martilo','アタックで殴るCano、重さで沈めるMartilo'],
+      ['aegis','雄大で触覚的なAegis、暴力的なアタックのCano'],
     ],
     log:[
       ['Meshuggah「Bleed」（Doscinco比較）','アタック・エッジ・ハイの出方はCanoが上、胴鳴りの量感はDoscincoが上。同じ量感型でも、サブベース型とミッドベース型で中身がまるで違う。'],
@@ -466,6 +496,7 @@ const MODELS = [
     related:[
       ['martilo','狭く重苦しいArcadia、重さと汎用のMartilo'],
       ['doscinco','狭く重苦しいArcadia、厚く包み込むDoscinco'],
+      ['aegis','雄大で触覚的なAegis、狭く重苦しいArcadia'],
     ],
     log:[],
   },

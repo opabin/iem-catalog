@@ -14,7 +14,6 @@ const WISHLIST = [
   { brand: 'Night Oblivion', name: 'Hermes', drivers: '2BC+12BA' },
   { brand: 'ARTPICAL', name: 'Lunar Ring', drivers: '1DD+1BA+2MPD' },
   { brand: 'ARTPICAL', name: 'Satan', drivers: '2DD+4BA+4MPD' },
-  { brand: 'FlipEars', name: 'Aegis', drivers: '1DD+1BC' },
   { brand: 'MYER-AUDIO', name: 'SLIIVO SLT6', drivers: '6BA' },
   { brand: 'Letshuoer', name: 'Astralis', drivers: '1Planar' },
   { brand: 'Kinera Imperial', name: 'Verdandi', drivers: '1DD+2BA+2EST+1BC' },
