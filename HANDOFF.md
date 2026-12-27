@@ -61,7 +61,7 @@
 1. 編集する
 2. `node tools/check_data.js`（「問題なし」になること）
 3. `python3 tools/build_artifact.py`
-4. CSS・JS・データを変えたら、`index.html` の `?v=20261227a` の版番号を新しくする（README の 11 章）
+4. CSS・JS・データを変えたら、`index.html` の `?v=20261227b` の版番号を新しくする（README の 11 章）
 5. コミットして、作業ブランチと `main` の両方に push する（`main` への push ＝公開。所有者の了承済み）
 6. GitHub Actions の Pages のデプロイが success になるのを確認する
 
