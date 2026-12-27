@@ -37,7 +37,7 @@ bad:['テクデスのような速すぎる曲は厳しい',
 
 ```js
 songs:[
-  ['Harm\'s Way - Call My Name','https://youtu.be/HfvmoNen3DE',true,'刻みもブレイクダウンもひたすらに重く、キック・タム・ベースが一体となって足元から地面ごと突き上げる凶悪な重量感。'],
+  ['Harm\'s Way - Call My Name','https://youtu.be/HfvmoNen3DE',true,'刻み、ブレイクダウンともにただただ重く、キック・タム・ベースが一体となって足元から地面ごと突き上げる凶悪な重量感。'],
   ['Sabaton - Sparta','https://youtu.be/p1SlBlB5pzU',false,'果てなき戦場に轟き渡る屈強なスパルタ兵の鬨の声と、威風堂々たる進軍のごときバンドサウンド。'],
   ['Stone Sour - Through Glass','https://youtu.be/3phsIEmKWbw',false,'息遣いまで近いCorey Taylorのハスキーな歌声が、クランチなギターとともに情熱を増していくバラード。'],
   ['Sepultura - Roots Bloody Roots','https://youtu.be/F_6IjeprfEs',false,'大地を踏み鳴らすような土着のリズムと、地を這う極太リフが生む原始的なグルーヴ。'],
@@ -141,7 +141,7 @@ genre:'グルーヴメタル・メタリックハードコア・エピックメ�
 
 ## 確認用アーティファクト（非公開・所有者のみ）
 
-- URL：https://claude.ai/artifact/81QLxHf9pzPGMft9DGeZ1r（slug `38be5b5c-c1ff-4d5c-ba6e-707a0bc70769`、版 `1798368826-b759`、2026-12-27）
+- URL：https://claude.ai/artifact/81QLxHf9pzPGMft9DGeZ1r（slug `38be5b5c-c1ff-4d5c-ba6e-707a0bc70769`、版 `1798368917-5899`、2026-12-27）
 - リポジトリの一時コピーに確定内容（MODELS・ARTISTS・Cano/Arcadia の related・ほしいものから削除）を入れて作成。アクセス解析のスクリプトは外してある
 - 写真も反映済み（2026-12-27）
 
