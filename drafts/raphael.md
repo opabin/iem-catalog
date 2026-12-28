@@ -36,7 +36,7 @@
   - メタルの外でも、ギターロック全般と好相性。結束バンドとかも合う
 - bad
   - ハイ寄りで金物が目立つぶん、曲によっては刺さることも
-  - サブベースは並ほどでギターの厚みも控えめ。重さがほしい曲は圧の機種へ行きましょう
+  - 疾走曲なら何でも来いではない。メロデスのように重さも要る曲だと圧倒的に物足りないので、圧の機種へ行きましょう
 - verdict：「泣きたい曲は切なく、晴れやかな曲は清々しく。小細工なしの**ど直球**で、走る曲の感情を届けてくれる大天使。」
 - songs：ROSSO - シャロン（イチオシ）／The Killers - Mr. Brightside／陰陽座 - 醒／Motörhead - On Your Feet Or On Your Knees
 - songs の控え：Skid Row - Forever、Led Zeppelin - Communication Breakdown、Judas Priest - Freewheel Burning、Iron Maiden - Aces High、Boris - Pink、Trouble - Come Touch The Sky
@@ -80,6 +80,7 @@
 - 醒の猫様（黒猫）の声は問題なし
 - ちょっと畑が外れすぎるのでアレだが、結束バンドとかも合う。青春コンプレックス・光の中へ あたり（songs には入れず、good で軽く触れる案）
 - 音量とか装着感はまんま Lucifer
+- チルボド（Children Of Bodom）はアウト。圧倒的に重さが足りない
 
 ### メモからの覚え書き（所有者の言葉ではない）
 
