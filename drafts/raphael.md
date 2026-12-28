@@ -33,6 +33,12 @@
 - 目立つのは金物。ただ Lucifer のように強烈な金属音ではなく、やや細めな感じ
 - 曲によっては刺さりあり
 - ギターも厚みよりは軽快さ重視
+- 挙がった曲（気持ちよかった曲の候補と受け取った。所有者に確認する）
+  - ROSSO - シャロン
+  - Boris - Pink
+  - Skid Row - Forever
+  - Led Zeppelin - Communication Breakdown
+  - Trouble - Come Touch The Sky
 
 ### メモからの覚え書き（所有者の言葉ではない）
 
