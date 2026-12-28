@@ -14,21 +14,27 @@
 | drivers | `1DD`（10mm、PUエッジ＋LCP振動板。PHILE WEB の記事と販売ページで確認。所有者への確認は不要） |
 | setup | `NICEHCK MixDNA / NICEHCK D12 / M5 Ultra（vol70で十分）`（音量は Lucifer と同じ。メーカー表記は README に合わせて NICEHCK） |
 | fit | 書かない（装着感は Lucifer と同じで、Lucifer にも欄がない） |
+| rank | `B`（簡易版。2026-12-28） |
+| axis | `['edge']` |
+| genre | ガレージロック・ロックンロール・ハードロック・正統派 |
+
+### catch・lead・verdict（確定 2026-12-28）
+
+```js
+catch:'初心な旅路を導く風の天使',
+lead:'ARTPICALの1DD。線は細めでドライ、ボトムの刻みよりも、ラフなストロークをジャギジャギと軽快に響かせる子。',
+verdict:'重厚さや邪悪さは出せないけど、儚さも爽快感も小細工なしで伝わってくる。メタルの合間に**風を通したい**時に。',
+```
+
+- catch は所有者の案。トビト記で、ラファエルが若者トビアの旅に同行する逸話が元。「軽快な」は lead と重なるので削った
 
 ## 未確定
 
-- rank：今のところ B 寄り（2026-12-28）。B なら簡易版で、画面に出るのは catch・lead・axis・genre・verdict だけ。good・bad・songs などはデータに残し、B+ に上げたら使う
-- axis / tempo
-- catch / lead / genre / good / bad / verdict
-- songs（3〜4曲、イチオシ1曲）と ARTISTS への追加
-- related・呼び名（同じメーカーの Lucifer・Gabriel が候補。B+ 以上のときだけ、最大3件）
-  - Lucifer はすでに related が3件あるので、足すなら1件外す必要がある
-- 写真
+- tempo / good / bad / songs / related・呼び名（B では画面に出ない。B+ に上げるときに詰める。Lucifer の related はすでに3件なので、足すなら1件外す）
+- 写真（B なのでスナップでよい）
 
-## 仮案（Claude の案。所有者の確認待ち）
+## 仮案（Claude の案。B では画面に出ない項目。B+ に上げるとき用）
 
-- lead（B の簡易版）：「ARTPICALの1DD。線は細めでドライ、ボトムの刻みよりも、ラフなストロークをジャギジャギと軽快に響かせる子。」
-- genre：ガレージロック・ロックンロール・ハードロック・正統派（初期スラッシュは鳴らせるが Lucifer の方が合うので書かない）
 - tempo：`{ range:[3,4], best:4 }`
 - good
   - ギターはドライで軽快。ラフな歪みのジャギジャギ・ザクザク感がたまらない
@@ -38,7 +44,6 @@
 - bad
   - ハイ寄りで金物が目立つぶん、曲によっては刺さることも
   - 速ければ何でも来いではなく、重厚さや邪悪さが売りの曲は圧倒的に重さが足りない。そこは大天使なので、圧の機種へ行きましょう
-- verdict（B の簡易版）：「重厚さや邪悪さは出せないけど、儚さも爽快感も小細工なしで伝わってくる。メタルの合間に**風を通したい**時に。」
 - songs：ROSSO - シャロン（イチオシ）／The Killers - Mr. Brightside／陰陽座 - 醒／Motörhead - On Your Feet Or On Your Knees
 - songs の控え：Skid Row - Forever、Led Zeppelin - Communication Breakdown、Judas Priest - Freewheel Burning、Iron Maiden - Aces High、Boris - Pink、Trouble - Come Touch The Sky
 - 比較文（B+ の場合）：「激情を増幅するLucifer、感情をまっすぐ届けるRaphael」または「むき出しの激情のLucifer、胸の奥の哀愁のRaphael」
@@ -87,7 +92,7 @@
 - ランクは、今の所 B より
 - 傾向的に、メジャーコードの曲が合う？（所有者の仮説。検証中）
 - ボトムを刻むよりはストロークの曲が多い（合う曲の共通点）。アルペジオとかも悪くない
-- キャッチの所有者案：初心な旅路を導く軽快な風の天使（トビト記でラファエルが若者トビアの旅に同行する話が元。「軽快な」を削る案を提案中）
+- キャッチの所有者案：初心な旅路を導く軽快な風の天使（トビト記でラファエルが若者トビアの旅に同行する話が元）
 
 ### メモからの覚え書き（所有者の言葉ではない）
 
