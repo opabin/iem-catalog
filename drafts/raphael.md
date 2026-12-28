@@ -17,7 +17,8 @@
 
 ## 未確定
 
-- rank / axis / tempo
+- rank：今のところ B 寄り（2026-12-28）。B なら簡易版で、画面に出るのは catch・lead・axis・genre・verdict だけ。good・bad・songs などはデータに残し、B+ に上げたら使う
+- axis / tempo
 - catch / lead / genre / good / bad / verdict
 - songs（3〜4曲、イチオシ1曲）と ARTISTS への追加
 - related・呼び名（同じメーカーの Lucifer・Gabriel が候補。B+ 以上のときだけ、最大3件）
@@ -83,6 +84,8 @@
 - チルボド（Children Of Bodom）はアウト。圧倒的に重さが足りない
 - スラッシュ：最初期の Metallica や Megadeth はあり。重厚なジャーマン勢や邪悪な Slayer はイマイチ
 - 合うとは言ったが、初期の Metallica や Megadeth も恐らく Lucifer の方が適正度は高い（推測）
+- ランクは、今の所 B より
+- 傾向的に、メジャーコードの曲が合う？（所有者の仮説。検証中）
 
 ### メモからの覚え書き（所有者の言葉ではない）
 
