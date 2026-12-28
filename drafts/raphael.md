@@ -12,13 +12,14 @@
 | id | `raphael` |
 | brand / name | `ARTPICAL` / `Raphael` |
 | drivers | `1DD`（10mm、PUエッジ＋LCP振動板。PHILE WEB の記事と販売ページで確認。所有者への確認は不要） |
+| setup | `NICEHCK MixDNA / NICEHCK D12 / M5 Ultra（vol70で十分）`（音量は Lucifer と同じ。メーカー表記は README に合わせて NICEHCK） |
+| fit | 書かない（装着感は Lucifer と同じで、Lucifer にも欄がない） |
 
 ## 未確定
 
 - rank / axis / tempo
-- catch / lead / genre / good / bad / fit / verdict
+- catch / lead / genre / good / bad / verdict
 - songs（3〜4曲、イチオシ1曲）と ARTISTS への追加
-- setup（ケーブル / イヤピ / M5 Ultra）
 - related・呼び名（同じメーカーの Lucifer・Gabriel が候補。B+ 以上のときだけ、最大3件）
   - Lucifer はすでに related が3件あるので、足すなら1件外す必要がある
 - 写真
@@ -78,6 +79,7 @@
 - 感情を「解き放つ」というよりは、ストレートに伝える
 - 醒の猫様（黒猫）の声は問題なし
 - ちょっと畑が外れすぎるのでアレだが、結束バンドとかも合う。青春コンプレックス・光の中へ あたり（songs には入れず、good で軽く触れる案）
+- 音量とか装着感はまんま Lucifer
 
 ### メモからの覚え書き（所有者の言葉ではない）
 
