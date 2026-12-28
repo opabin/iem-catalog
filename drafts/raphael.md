@@ -1,0 +1,35 @@
+# ARTPICAL Raphael レビュー下書き
+
+レビューが固まるまで、`data/models.js` などには入れずにここで積み上げる。
+このファイルは `main` には入れない（`main` は GitHub Pages でそのまま公開されるため）。公開時に削除する。
+
+最終更新：2026-12-28
+
+## 確定
+
+| 項目 | 内容 |
+|---|---|
+| id | `raphael` |
+| brand / name | `ARTPICAL` / `Raphael` |
+
+## 未確定
+
+- drivers（Web 検索では確認できず。所有者に確認する）
+- rank / axis / tempo
+- catch / lead / genre / good / bad / fit / verdict
+- songs（3〜4曲、イチオシ1曲）と ARTISTS への追加
+- setup（ケーブル / イヤピ / M5 Ultra）
+- related・呼び名（同じメーカーの Lucifer・Gabriel が候補。B+ 以上のときだけ、最大3件）
+  - Lucifer はすでに related が3件あるので、足すなら1件外す必要がある
+- 写真
+
+## 感想メモ（所有者の言葉）
+
+（まだなし）
+
+## 公開時の作業
+
+- `MODELS`・`PHOTOS`・`ARTISTS` に追加（ほしいものリストには載っていないので、削除は不要）
+- 比べる相手の related にも同じ文を足し、README の呼び名の表（4章）に追記
+- `index.html` の更新日と `?v=` の版番号を新しくする
+- 告知リンクは `?utm_campaign=raphael#raphael`。ハッシュタグを付ける（Aegis で付け忘れた）
