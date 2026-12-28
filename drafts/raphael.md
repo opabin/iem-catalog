@@ -39,6 +39,8 @@
   - Skid Row - Forever
   - Led Zeppelin - Communication Breakdown
   - Trouble - Come Touch The Sky
+  - Motörhead - On Your Feet Or On Your Knees（「とかもいい感じ」）
+- 録音の荒さは好みの問題で、個人的にはマイナスではない（bad には書かない）
 
 ### メモからの覚え書き（所有者の言葉ではない）
 
